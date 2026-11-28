@@ -1786,10 +1786,13 @@
       "planned": "2026-11-12T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af61f262c1841db6ffa0cf9",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-12T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7707384965217914144?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-28T20:48:31.973Z",
+      "checks": 1,
+      "at": "2026-11-12T20:31:51.262Z"
     },
     "2026-11-12-peter-character-7-slides-fb": {
       "platform": "fb",
@@ -1797,10 +1800,13 @@
       "planned": "2026-11-12T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af61f2748a8bf93e421f8c6",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-12T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122108824473534302",
+      "checkedAt": "2026-11-28T20:48:32.102Z",
+      "checks": 1,
+      "at": "2026-11-12T23:45:32.987Z"
     },
     "2026-11-12-story-jesus-calms-storm-fb": {
       "platform": "fb",
@@ -1808,10 +1814,13 @@
       "planned": "2026-11-12T18:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af61f278c9b36f601b554a8",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-12T20:21:47.372Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1435141855464240/",
+      "checkedAt": "2026-11-28T20:48:32.237Z",
+      "checks": 1,
+      "at": "2026-11-12T20:22:16.526Z"
     },
     "2026-11-12-story-elijah-carmel-ig": {
       "platform": "ig",
@@ -1835,10 +1844,13 @@
       "planned": "2026-11-13T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af66f415ec1c9d5be52993a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7707477702390861088?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-28T20:48:32.327Z",
+      "checks": 1,
+      "at": "2026-11-13T02:31:49.941Z"
     },
     "2026-11-12-countdown-jonah-gourd-fb": {
       "platform": "fb",
@@ -1846,10 +1858,13 @@
       "planned": "2026-11-13T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af66f41e1d8eff6109495e9",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1682388710111138/",
+      "checkedAt": "2026-11-28T20:48:32.412Z",
+      "checks": 1,
+      "at": "2026-11-13T02:15:18.616Z"
     },
     "2026-11-12-countdown-jonah-gourd-yt": {
       "platform": "yt",
@@ -1857,10 +1872,13 @@
       "planned": "2026-11-13T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af66f42c1a0010a5bf0a6ce",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/AFIOtIQw7sE",
+      "checkedAt": "2026-11-28T20:48:32.507Z",
+      "checks": 1,
+      "at": "2026-11-13T02:45:04.126Z"
     },
     "2026-11-12-story-elijah-carmel-fb": {
       "platform": "fb",
@@ -1868,10 +1886,13 @@
       "planned": "2026-11-12T21:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af66f43c1a0010a5bf0a758",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T02:03:34.784Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1664505491778120/",
+      "checkedAt": "2026-11-28T20:48:32.606Z",
+      "checks": 1,
+      "at": "2026-11-13T02:03:58.826Z"
     },
     "2026-11-12-story-elijah-carmel-tt": {
       "platform": "tt",
@@ -1879,10 +1900,13 @@
       "planned": "2026-11-12T22:00:00.000Z",
       "via": "buffer",
       "bufferId": "6af66f43da25c4db3e8bbf99",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T02:03:35.449Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7707470833668640032?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-28T20:48:32.699Z",
+      "checks": 1,
+      "at": "2026-11-13T02:05:28.661Z"
     },
     "2026-11-13-story-jesus-birth-shepherds-fb": {
       "platform": "fb",
@@ -4419,6 +4443,69 @@
       "mode": "automatic",
       "dueAt": "2026-11-28T17:15:00.000Z",
       "permalink": null
+    },
+    "2026-11-28-story-samuel-hears-god-call-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-28T20:48:29.153Z",
+      "planned": "2026-11-28T17:00:00.000Z",
+      "mediaId": "18108308654565767",
+      "permalink": "https://www.instagram.com/reel/DgTJd0XsTT0/"
+    },
+    "2026-11-28-bible-quiz-10-roof-midwives-mites-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-11-28T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0b3e1d5e276ead9fd1bf22",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-28T20:51:29.153Z",
+      "permalink": null
+    },
+    "2026-11-28-bible-quiz-10-roof-midwives-mites-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-11-28T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0b3e1e64285fb3373721d1",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-28T20:51:29.653Z",
+      "permalink": null
+    },
+    "2026-11-28-story-transfiguration-mountain-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-11-29T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0b3e1f6deb644351da5a6b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-11-28-story-transfiguration-mountain-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-11-28T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0b3e1f5d4376bde3d90981",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-28T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-11-28-story-transfiguration-mountain-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-11-29T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0b3e1f64285fb33737220b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T00:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -4676,8 +4763,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2956,
-    "resetIn": 2538005,
-    "at": "2026-11-28T13:00:57.548Z"
+    "left": 2943,
+    "resetIn": 2509950,
+    "at": "2026-11-28T20:48:32.800Z"
   }
 }
