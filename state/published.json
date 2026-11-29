@@ -1914,10 +1914,13 @@
       "planned": "2026-11-13T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af6cb86cf5e784350804a30",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1439588977726609/",
+      "checkedAt": "2026-11-29T02:00:55.728Z",
+      "checks": 1,
+      "at": "2026-11-13T13:15:47.471Z"
     },
     "2026-11-13-story-jesus-birth-shepherds-tt": {
       "platform": "tt",
@@ -1925,10 +1928,13 @@
       "planned": "2026-11-13T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af6cb87d63384b8e431d0eb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7707648112994700577?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T02:00:55.866Z",
+      "checks": 1,
+      "at": "2026-11-13T13:32:16.865Z"
     },
     "2026-11-13-story-jesus-birth-shepherds-ig": {
       "platform": "ig",
@@ -1952,10 +1958,13 @@
       "planned": "2026-11-13T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af7424f60bde15261f360da",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T17:04:02.578Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/mxw9-dmfLyY",
+      "checkedAt": "2026-11-29T02:00:55.993Z",
+      "checks": 1,
+      "at": "2026-11-13T17:09:54.129Z"
     },
     "2026-11-13-repost-story-jesus-calms-storm-tt": {
       "platform": "tt",
@@ -1963,10 +1972,13 @@
       "planned": "2026-11-13T15:00:00.000Z",
       "via": "buffer",
       "bufferId": "6af7425160bde15261f361c9",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T17:04:04.271Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7707704665927994657?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T02:00:56.161Z",
+      "checks": 1,
+      "at": "2026-11-13T17:11:31.953Z"
     },
     "2026-11-13-repost-story-jesus-calms-storm-yt": {
       "platform": "yt",
@@ -1974,10 +1986,13 @@
       "planned": "2026-11-13T15:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af74251f27e6d892142aeb2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T17:04:05.375Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/BVKulovRfsA",
+      "checkedAt": "2026-11-29T02:00:56.327Z",
+      "checks": 1,
+      "at": "2026-11-13T17:09:54.639Z"
     },
     "2026-11-13-story-noah-ark-fb": {
       "platform": "fb",
@@ -1985,10 +2000,13 @@
       "planned": "2026-11-13T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af742524d5a2b44be9e380a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1417055830412614/",
+      "checkedAt": "2026-11-29T02:00:56.619Z",
+      "checks": 1,
+      "at": "2026-11-13T17:15:48.591Z"
     },
     "2026-11-13-story-noah-ark-tt": {
       "platform": "tt",
@@ -1996,10 +2014,13 @@
       "planned": "2026-11-13T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af742530234d2352e217c13",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7707709752477748513?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T02:00:56.766Z",
+      "checks": 1,
+      "at": "2026-11-13T17:32:10.631Z"
     },
     "2026-11-13-story-noah-ark-yt": {
       "platform": "yt",
@@ -2007,10 +2028,13 @@
       "planned": "2026-11-13T17:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af7425338f9934c19fd5859",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-13T17:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/Vnj0MmWyJPU",
+      "checkedAt": "2026-11-29T02:00:56.946Z",
+      "checks": 1,
+      "at": "2026-11-13T17:45:22.837Z"
     },
     "2026-11-13-bible-quiz-6-zechariah-statue-zacchaeus-fb": {
       "platform": "fb",
@@ -4506,6 +4530,55 @@
       "mode": "automatic",
       "dueAt": "2026-11-29T00:15:00.000Z",
       "permalink": null
+    },
+    "2026-11-28-story-transfiguration-mountain-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-29T01:55:30.347Z",
+      "planned": "2026-11-28T23:30:00.000Z",
+      "mediaId": "18125776907073098",
+      "permalink": "https://www.instagram.com/reel/DgTsmwTg9O9/"
+    },
+    "2026-11-28-story-eutychus-window-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-29T02:00:53.958Z",
+      "planned": "2026-11-29T02:00:00.000Z",
+      "mediaId": "18345264079273614",
+      "permalink": "https://www.instagram.com/reel/DgTtOM4BdmL/"
+    },
+    "2026-11-28-story-eutychus-window-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-11-29T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0b87561a50ad405085a6c0",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-11-28-story-eutychus-window-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-11-29T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0b8757c2c05b6cf4bc4ce3",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-11-28-story-eutychus-window-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-11-29T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0b87575e276ead9fef675a",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T02:45:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -4763,8 +4836,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2943,
-    "resetIn": 2509950,
-    "at": "2026-11-28T20:48:32.800Z"
+    "left": 2932,
+    "resetIn": 2491206,
+    "at": "2026-11-29T02:00:57.076Z"
   }
 }
