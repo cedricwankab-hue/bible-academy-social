@@ -2298,10 +2298,13 @@
       "planned": "2026-11-14T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af893c7e86a5789a6bd536e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122109542229534302",
+      "checkedAt": "2026-11-29T18:41:42.846Z",
+      "checks": 1,
+      "at": "2026-11-14T20:15:29.881Z"
     },
     "2026-11-14-hidden-details-4-fingers-axe-fish-tt": {
       "platform": "tt",
@@ -2309,10 +2312,13 @@
       "planned": "2026-11-14T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af893c8c5b364e06204becd",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708127164725480736?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T18:41:42.986Z",
+      "checks": 1,
+      "at": "2026-11-14T20:31:59.092Z"
     },
     "2026-11-14-story-jesus-baptism-tt": {
       "platform": "tt",
@@ -2320,10 +2326,13 @@
       "planned": "2026-11-15T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6af8c60ec5b364e06215dced",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708181396581305633?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T18:41:43.118Z",
+      "checks": 1,
+      "at": "2026-11-15T00:02:22.807Z"
     },
     "2026-11-14-story-jesus-baptism-fb": {
       "platform": "fb",
@@ -2331,10 +2340,13 @@
       "planned": "2026-11-14T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af8c60ec5b364e06215dd17",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1799335901325427/",
+      "checkedAt": "2026-11-29T18:41:43.258Z",
+      "checks": 1,
+      "at": "2026-11-14T23:45:22.538Z"
     },
     "2026-11-14-story-jesus-baptism-yt": {
       "platform": "yt",
@@ -2342,10 +2354,13 @@
       "planned": "2026-11-15T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af8c60e918fe79d2ea23d98",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T00:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/rfzAlRlOA_c",
+      "checkedAt": "2026-11-29T18:41:43.399Z",
+      "checks": 1,
+      "at": "2026-11-15T00:15:04.108Z"
     },
     "2026-11-14-story-jesus-baptism-ig": {
       "platform": "ig",
@@ -2361,10 +2376,13 @@
       "planned": "2026-11-15T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af8fb21918fe79d2eb190bb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708220029623356704?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T18:41:43.529Z",
+      "checks": 1,
+      "at": "2026-11-15T02:32:13.831Z"
     },
     "2026-11-14-story-moses-burning-bush-fb": {
       "platform": "fb",
@@ -2372,10 +2390,13 @@
       "planned": "2026-11-15T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af8fb2176c23bf1c74bcbad",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1022323334233523/",
+      "checkedAt": "2026-11-29T18:41:43.663Z",
+      "checks": 1,
+      "at": "2026-11-15T02:15:22.278Z"
     },
     "2026-11-14-story-moses-burning-bush-yt": {
       "platform": "yt",
@@ -2383,10 +2404,13 @@
       "planned": "2026-11-15T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af8fb22c5b364e062253a7a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/WdPJh8EBydM",
+      "checkedAt": "2026-11-29T18:41:43.803Z",
+      "checks": 1,
+      "at": "2026-11-15T02:45:04.244Z"
     },
     "2026-11-14-story-moses-burning-bush-ig": {
       "platform": "ig",
@@ -4649,6 +4673,66 @@
       "mode": "automatic",
       "dueAt": "2026-11-29T13:15:00.000Z",
       "permalink": null
+    },
+    "2026-11-29-story-jairus-daughter-talitha-cumi-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-29T18:40:17.925Z",
+      "planned": "2026-11-29T13:00:00.000Z",
+      "mediaId": "18500281483111977",
+      "permalink": "https://www.instagram.com/reel/DgVflRghEh4/"
+    },
+    "2026-11-29-story-elijah-broom-tree-still-small-voice-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-29T18:41:40.614Z",
+      "planned": "2026-11-29T17:00:00.000Z",
+      "mediaId": "18115157102242717",
+      "permalink": "https://www.instagram.com/reel/DgVfviqhiZr/"
+    },
+    "2026-11-29-story-elijah-broom-tree-still-small-voice-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-11-29T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0c71e529c771e720c959b2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T18:44:40.614Z",
+      "permalink": null
+    },
+    "2026-11-29-story-elijah-broom-tree-still-small-voice-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-11-29T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0c71e5ccd88670281d803d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T18:44:41.327Z",
+      "permalink": null
+    },
+    "2026-11-29-december-reset-faith-edition-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-11-29T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0c71e63e3c740122d7e1d4",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-11-29-december-reset-faith-edition-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-11-29T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0c71e6f3fb62025659301d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T20:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -4906,8 +4990,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2914,
-    "resetIn": 2462570,
-    "at": "2026-11-29T09:58:13.178Z"
+    "left": 2902,
+    "resetIn": 2431159,
+    "at": "2026-11-29T18:41:43.943Z"
   }
 }
