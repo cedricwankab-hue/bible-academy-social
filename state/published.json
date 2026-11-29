@@ -2170,10 +2170,13 @@
       "planned": "2026-11-14T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af7c81b81e1228421dad7e1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T02:34:54.819Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7707850033856630049?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T09:58:11.967Z",
+      "checks": 1,
+      "at": "2026-11-14T02:36:45.663Z"
     },
     "2026-11-13-story-abraham-isaac-yt": {
       "platform": "yt",
@@ -2181,10 +2184,13 @@
       "planned": "2026-11-14T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af7c81b78196a0a9736517e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/zNeS0TNgITY",
+      "checkedAt": "2026-11-29T09:58:12.120Z",
+      "checks": 1,
+      "at": "2026-11-14T02:45:05.603Z"
     },
     "2026-11-14-story-jesus-twelve-temple-tt": {
       "platform": "tt",
@@ -2192,10 +2198,13 @@
       "planned": "2026-11-14T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af827f7d8bd2962e41c5fe0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708019003008109857?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T09:58:12.275Z",
+      "checks": 1,
+      "at": "2026-11-14T13:31:25.161Z"
     },
     "2026-11-14-story-jesus-twelve-temple-fb": {
       "platform": "fb",
@@ -2203,10 +2212,13 @@
       "planned": "2026-11-14T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af827f881e1228421f7590f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1844723450196171/",
+      "checkedAt": "2026-11-29T09:58:12.438Z",
+      "checks": 1,
+      "at": "2026-11-14T13:15:41.194Z"
     },
     "2026-11-14-story-jesus-twelve-temple-yt": {
       "platform": "yt",
@@ -2214,10 +2226,13 @@
       "planned": "2026-11-14T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af827f8d16af15d4d052f58",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T13:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/3kK_GOjq9dA",
+      "checkedAt": "2026-11-29T09:58:12.578Z",
+      "checks": 1,
+      "at": "2026-11-14T13:45:08.518Z"
     },
     "2026-11-14-story-jesus-twelve-temple-ig": {
       "platform": "ig",
@@ -2241,10 +2256,13 @@
       "planned": "2026-11-14T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af893c5e5a113497a975c8e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708080918484782369?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-29T09:58:12.747Z",
+      "checks": 1,
+      "at": "2026-11-14T17:32:27.887Z"
     },
     "2026-11-14-story-joseph-brothers-fb": {
       "platform": "fb",
@@ -2252,10 +2270,13 @@
       "planned": "2026-11-14T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af893c6e5a113497a975f06",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1165199312693699/",
+      "checkedAt": "2026-11-29T09:58:12.881Z",
+      "checks": 1,
+      "at": "2026-11-14T17:15:21.309Z"
     },
     "2026-11-14-story-joseph-brothers-yt": {
       "platform": "yt",
@@ -2263,10 +2284,13 @@
       "planned": "2026-11-14T17:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af893c7b9a106584c5a215f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-14T17:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/5l9lSlF7kLc",
+      "checkedAt": "2026-11-29T09:58:13.019Z",
+      "checks": 1,
+      "at": "2026-11-14T17:45:20.650Z"
     },
     "2026-11-14-hidden-details-4-fingers-axe-fish-fb": {
       "platform": "fb",
@@ -4603,6 +4627,28 @@
       "mode": "automatic",
       "dueAt": "2026-11-29T02:45:00.000Z",
       "permalink": null
+    },
+    "2026-11-29-story-jairus-daughter-talitha-cumi-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-11-29T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0bf7336bb6589bea63e051",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T13:30:00.000Z",
+      "permalink": null
+    },
+    "2026-11-29-story-jairus-daughter-talitha-cumi-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-11-29T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0bf733ddde5ee10f14bcf9",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-29T13:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -4860,8 +4906,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2924,
-    "resetIn": 2480594,
-    "at": "2026-11-29T04:57:48.803Z"
+    "left": 2914,
+    "resetIn": 2462570,
+    "at": "2026-11-29T09:58:13.178Z"
   }
 }
