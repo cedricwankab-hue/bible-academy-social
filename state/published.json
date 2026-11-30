@@ -2434,10 +2434,13 @@
       "planned": "2026-11-15T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af9c4a3e5a113497af2de22",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T14:44:38.700Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708409300267371809?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-30T00:51:08.028Z",
+      "checks": 1,
+      "at": "2026-11-15T14:46:29.050Z"
     },
     "2026-11-15-story-jesus-temptation-wilderness-fb": {
       "platform": "fb",
@@ -2445,10 +2448,13 @@
       "planned": "2026-11-15T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af9c4a3b9a106584cb47256",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T14:44:39.521Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1163990972719537/",
+      "checkedAt": "2026-11-30T00:51:08.139Z",
+      "checks": 1,
+      "at": "2026-11-15T14:44:57.623Z"
     },
     "2026-11-15-story-jesus-temptation-wilderness-yt": {
       "platform": "yt",
@@ -2456,10 +2462,13 @@
       "planned": "2026-11-15T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af9c4a4c5b364e062605cf0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T14:44:39.985Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/moUeYHzRg2c",
+      "checkedAt": "2026-11-30T00:51:08.222Z",
+      "checks": 1,
+      "at": "2026-11-15T14:44:46.384Z"
     },
     "2026-11-15-story-moses-red-sea-tt": {
       "platform": "tt",
@@ -2467,10 +2476,13 @@
       "planned": "2026-11-15T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6af9c4a4c5b364e062605d36",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708451985791487264?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-30T00:51:08.312Z",
+      "checks": 1,
+      "at": "2026-11-15T17:32:34.219Z"
     },
     "2026-11-15-story-moses-red-sea-fb": {
       "platform": "fb",
@@ -2478,10 +2490,13 @@
       "planned": "2026-11-15T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6af9c4a5c5b364e062605d6c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/965583753078176/",
+      "checkedAt": "2026-11-30T00:51:08.394Z",
+      "checks": 1,
+      "at": "2026-11-15T17:15:35.233Z"
     },
     "2026-11-15-story-moses-red-sea-yt": {
       "platform": "yt",
@@ -2489,10 +2504,13 @@
       "planned": "2026-11-15T17:45:00.000Z",
       "via": "buffer",
       "bufferId": "6af9c4a5918fe79d2eec3dc2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T17:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/ljVhKbdZgT8",
+      "checkedAt": "2026-11-30T00:51:08.467Z",
+      "checks": 1,
+      "at": "2026-11-15T17:45:20.758Z"
     },
     "2026-11-15-story-moses-red-sea-ig": {
       "platform": "ig",
@@ -2508,10 +2526,13 @@
       "planned": "2026-11-15T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6afa0f06b9a106584ccfdebc",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122109911403534302",
+      "checkedAt": "2026-11-30T00:51:08.551Z",
+      "checks": 1,
+      "at": "2026-11-15T20:15:47.964Z"
     },
     "2026-11-15-thanksgiving-break-quiet-time-tt": {
       "platform": "tt",
@@ -2519,10 +2540,13 @@
       "planned": "2026-11-15T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6afa0f06e5a113497a0d87e6",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-15T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708498219851943201?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-30T00:51:08.646Z",
+      "checks": 1,
+      "at": "2026-11-15T20:31:48.751Z"
     },
     "2026-11-15-story-water-into-wine-cana-tt": {
       "platform": "tt",
@@ -4733,6 +4757,80 @@
       "mode": "automatic",
       "dueAt": "2026-11-29T20:30:00.000Z",
       "permalink": null
+    },
+    "2026-11-29-story-nicodemus-born-again-night-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-30T00:51:04.510Z",
+      "planned": "2026-11-29T23:30:00.000Z",
+      "mediaId": "18361731577168205",
+      "permalink": "https://www.instagram.com/reel/DgWKB27yja3/"
+    },
+    "2026-11-29-story-nicodemus-born-again-night-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-11-30T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0cc879f3fb6202568201cb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T00:54:04.511Z",
+      "permalink": null
+    },
+    "2026-11-29-story-nicodemus-born-again-night-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-11-29T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0cc8793e3c7401220095b9",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T00:54:05.567Z",
+      "permalink": null
+    },
+    "2026-11-29-story-nicodemus-born-again-night-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-11-30T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0cc87a3e3c740122009601",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T00:54:06.005Z",
+      "permalink": null
+    },
+    "2026-11-29-story-paul-shipwreck-malta-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-11-30T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0cc87bf3fb6202568202c2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-11-29-story-paul-shipwreck-malta-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-11-30T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0cc87b3e3c740122009658",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-11-29-story-paul-shipwreck-malta-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-11-30T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0cc87b29c771e720f28aad",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T02:45:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -4990,8 +5088,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2902,
-    "resetIn": 2431159,
-    "at": "2026-11-29T18:41:43.943Z"
+    "left": 2888,
+    "resetIn": 2408994,
+    "at": "2026-11-30T00:51:08.724Z"
   }
 }

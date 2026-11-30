@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T18:41:44.138Z",
+  "at": "2026-11-30T00:51:08.907Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -2133,8 +2133,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-11-28T03:50:29.834Z",
-      "views": 111,
-      "reach": 102,
+      "views": 112,
+      "reach": 103,
       "saved": 0,
       "shares": 0,
       "likes": 2,
@@ -2169,20 +2169,20 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-11-28T20:48:29.153Z",
-      "views": 71,
-      "reach": 62,
-      "saved": 0,
+      "views": 73,
+      "reach": 64,
+      "saved": 1,
       "shares": 0,
       "likes": 4,
       "comments": 0,
-      "total_interactions": 4
+      "total_interactions": 5
     },
     "2026-11-28-story-transfiguration-mountain-ig": {
       "platform": "ig",
       "kind": "reel",
       "at": "2026-11-29T01:55:30.347Z",
       "views": 130,
-      "reach": 101,
+      "reach": 102,
       "saved": 1,
       "shares": 0,
       "likes": 10,
@@ -2205,18 +2205,30 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-11-29T18:40:17.925Z",
-      "views": 0,
-      "reach": 0,
+      "views": 51,
+      "reach": 46,
       "saved": 0,
       "shares": 0,
-      "likes": 0,
+      "likes": 3,
       "comments": 0,
-      "total_interactions": 0
+      "total_interactions": 3
     },
     "2026-11-29-story-elijah-broom-tree-still-small-voice-ig": {
       "platform": "ig",
       "kind": "reel",
       "at": "2026-11-29T18:41:40.614Z",
+      "views": 17,
+      "reach": 15,
+      "saved": 1,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 2
+    },
+    "2026-11-29-story-nicodemus-born-again-night-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-30T00:51:04.510Z",
       "views": 0,
       "reach": 0,
       "saved": 0,
