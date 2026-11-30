@@ -2766,7 +2766,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122110311885534302",
       "checkedAt": "2026-11-30T09:33:05.360Z",
       "checks": 1,
-      "at": "2026-11-16T23:34:17.464Z"
+      "at": "2026-11-16T23:34:17.464Z",
+      "metricsAt": "2026-11-30T23:31:09.911Z"
     },
     "2026-11-16-bible-quiz-7-babel-nicodemus-naaman-tt": {
       "platform": "tt",
@@ -2780,7 +2781,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708916691215879456?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-11-30T09:33:05.415Z",
       "checks": 1,
-      "at": "2026-11-16T23:35:45.672Z"
+      "at": "2026-11-16T23:35:45.672Z",
+      "metricsAt": "2026-11-30T23:31:10.097Z"
     },
     "2026-11-16-story-feeding-five-thousand-tt": {
       "platform": "tt",
@@ -2794,7 +2796,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708923514845236512?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-11-30T09:33:05.469Z",
       "checks": 1,
-      "at": "2026-11-17T00:03:28.169Z"
+      "at": "2026-11-17T00:03:28.169Z",
+      "metricsAt": "2026-11-30T23:31:10.269Z"
     },
     "2026-11-16-story-feeding-five-thousand-fb": {
       "platform": "fb",
@@ -2808,7 +2811,8 @@
       "permalink": "https://www.facebook.com/reel/1432524305709773/",
       "checkedAt": "2026-11-30T09:33:05.537Z",
       "checks": 1,
-      "at": "2026-11-16T23:45:14.981Z"
+      "at": "2026-11-16T23:45:14.981Z",
+      "metricsAt": "2026-11-30T23:31:10.498Z"
     },
     "2026-11-16-story-feeding-five-thousand-yt": {
       "platform": "yt",
@@ -2816,10 +2820,14 @@
       "planned": "2026-11-17T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6afb92304b26315855a93beb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-17T00:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/BGvrtXWiyCw",
+      "checkedAt": "2026-11-30T23:31:08.634Z",
+      "checks": 1,
+      "at": "2026-11-17T00:15:04.338Z",
+      "metricsAt": "2026-11-30T23:31:10.653Z"
     },
     "2026-11-16-story-gideon-300-tt": {
       "platform": "tt",
@@ -2827,10 +2835,14 @@
       "planned": "2026-11-17T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6afb9231797935b975c9a7c1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-17T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7708961994799369505?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-30T23:31:08.766Z",
+      "checks": 1,
+      "at": "2026-11-17T02:31:48.594Z",
+      "metricsAt": "2026-11-30T23:31:10.784Z"
     },
     "2026-11-16-story-gideon-300-ig": {
       "platform": "ig",
@@ -2846,10 +2858,13 @@
       "planned": "2026-11-17T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6afbdd9a4b26315855c0b473",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-17T04:55:42.096Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/29037311435949417/",
+      "checkedAt": "2026-11-30T23:31:08.912Z",
+      "checks": 1,
+      "at": "2026-11-17T04:55:57.015Z"
     },
     "2026-11-16-story-gideon-300-yt": {
       "platform": "yt",
@@ -2857,10 +2872,13 @@
       "planned": "2026-11-17T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6afbdd9b797935b975e197cc",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-17T04:55:42.953Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/j0THy-6HfbM",
+      "checkedAt": "2026-11-30T23:31:09.047Z",
+      "checks": 1,
+      "at": "2026-11-17T04:55:46.475Z"
     },
     "2026-11-17-story-jesus-walks-on-water-ig": {
       "platform": "ig",
@@ -2876,10 +2894,13 @@
       "planned": "2026-11-17T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6afc6451d1d33e881e94fc12",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-17T14:30:28.443Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709148128590466337?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-30T23:31:09.193Z",
+      "checks": 1,
+      "at": "2026-11-17T14:33:29.971Z"
     },
     "2026-11-17-story-jesus-walks-on-water-fb": {
       "platform": "fb",
@@ -2887,10 +2908,13 @@
       "planned": "2026-11-17T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6afc64515c396d5a4576ca85",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-17T14:30:29.172Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1470953941828308/",
+      "checkedAt": "2026-11-30T23:31:09.318Z",
+      "checks": 1,
+      "at": "2026-11-17T14:31:47.418Z"
     },
     "2026-11-17-story-jesus-walks-on-water-yt": {
       "platform": "yt",
@@ -2898,10 +2922,13 @@
       "planned": "2026-11-17T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6afc64522b8ef843379d8e1a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-17T14:30:29.628Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/watch?v=8qN1bkx4Ov0",
+      "checkedAt": "2026-11-30T23:31:09.464Z",
+      "checks": 1,
+      "at": "2026-11-17T14:31:26.253Z"
     },
     "2026-11-17-story-samson-delilah-tt": {
       "platform": "tt",
@@ -2909,10 +2936,13 @@
       "planned": "2026-11-17T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6afc64522b8ef843379d8e7b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-17T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709194349451480353?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-11-30T23:31:09.586Z",
+      "checks": 1,
+      "at": "2026-11-17T17:32:22.162Z"
     },
     "2026-11-17-story-samson-delilah-fb": {
       "platform": "fb",
@@ -4915,6 +4945,88 @@
       "mode": "automatic",
       "dueAt": "2026-11-30T13:15:00.000Z",
       "permalink": null
+    },
+    "2026-11-30-story-water-from-the-rock-horeb-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-30T22:56:08.028Z",
+      "planned": "2026-11-30T17:00:00.000Z",
+      "mediaId": "18113369621349811",
+      "permalink": "https://www.instagram.com/reel/DgYhq06N-Mm/"
+    },
+    "2026-11-30-story-breakfast-on-the-beach-lovest-thou-me-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-11-30T23:31:05.230Z",
+      "planned": "2026-11-30T23:30:00.000Z",
+      "mediaId": "17984299055914912",
+      "permalink": "https://www.instagram.com/reel/DgYlprIoGkC/"
+    },
+    "2026-11-30-story-water-from-the-rock-horeb-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-11-30T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0e073928d82d57f69d2f50",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T23:34:05.230Z",
+      "permalink": null
+    },
+    "2026-11-30-story-water-from-the-rock-horeb-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-11-30T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0e073a28d82d57f69d2f8e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T23:34:05.942Z",
+      "permalink": null
+    },
+    "2026-11-30-hidden-details-7-sun-shadow-almonds-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-11-30T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0e073acc1c975dc369fe7e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T23:34:06.370Z",
+      "permalink": null
+    },
+    "2026-11-30-hidden-details-7-sun-shadow-almonds-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-11-30T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0e073b28d82d57f69d3063",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T23:34:06.744Z",
+      "permalink": null
+    },
+    "2026-11-30-story-breakfast-on-the-beach-lovest-thou-me-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-01T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0e073c28d82d57f69d30cf",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-01T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-11-30-story-breakfast-on-the-beach-lovest-thou-me-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-11-30T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0e073c72c127ea56fd3750",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-11-30T23:45:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -5172,8 +5284,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2870,
-    "resetIn": 2377677,
-    "at": "2026-11-30T09:33:05.591Z"
+    "left": 2850,
+    "resetIn": 2327393,
+    "at": "2026-11-30T23:31:09.727Z"
   }
 }
