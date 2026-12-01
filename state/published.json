@@ -2900,7 +2900,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709148128590466337?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-11-30T23:31:09.193Z",
       "checks": 1,
-      "at": "2026-11-17T14:33:29.971Z"
+      "at": "2026-11-17T14:33:29.971Z",
+      "metricsAt": "2026-12-01T11:34:31.828Z"
     },
     "2026-11-17-story-jesus-walks-on-water-fb": {
       "platform": "fb",
@@ -2914,7 +2915,8 @@
       "permalink": "https://www.facebook.com/reel/1470953941828308/",
       "checkedAt": "2026-11-30T23:31:09.318Z",
       "checks": 1,
-      "at": "2026-11-17T14:31:47.418Z"
+      "at": "2026-11-17T14:31:47.418Z",
+      "metricsAt": "2026-12-01T11:34:31.982Z"
     },
     "2026-11-17-story-jesus-walks-on-water-yt": {
       "platform": "yt",
@@ -2928,7 +2930,8 @@
       "permalink": "https://www.youtube.com/watch?v=8qN1bkx4Ov0",
       "checkedAt": "2026-11-30T23:31:09.464Z",
       "checks": 1,
-      "at": "2026-11-17T14:31:26.253Z"
+      "at": "2026-11-17T14:31:26.253Z",
+      "metricsAt": "2026-12-01T11:34:32.109Z"
     },
     "2026-11-17-story-samson-delilah-tt": {
       "platform": "tt",
@@ -2942,7 +2945,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709194349451480353?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-11-30T23:31:09.586Z",
       "checks": 1,
-      "at": "2026-11-17T17:32:22.162Z"
+      "at": "2026-11-17T17:32:22.162Z",
+      "metricsAt": "2026-12-01T11:34:32.272Z"
     },
     "2026-11-17-story-samson-delilah-fb": {
       "platform": "fb",
@@ -2956,7 +2960,8 @@
       "permalink": "https://www.facebook.com/reel/1116380394533699/",
       "checkedAt": "2026-12-01T04:40:48.362Z",
       "checks": 1,
-      "at": "2026-11-17T17:15:45.639Z"
+      "at": "2026-11-17T17:15:45.639Z",
+      "metricsAt": "2026-12-01T11:34:32.411Z"
     },
     "2026-11-17-story-samson-delilah-yt": {
       "platform": "yt",
@@ -2970,7 +2975,8 @@
       "permalink": "https://www.youtube.com/shorts/A9YOgfGSaxU",
       "checkedAt": "2026-12-01T04:40:48.419Z",
       "checks": 1,
-      "at": "2026-11-17T17:45:21.747Z"
+      "at": "2026-11-17T17:45:21.747Z",
+      "metricsAt": "2026-12-01T11:34:32.560Z"
     },
     "2026-11-17-story-samson-delilah-ig": {
       "platform": "ig",
@@ -3086,10 +3092,13 @@
       "planned": "2026-11-18T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6afd216b9f3765f6ab2cce9d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-18T03:57:18.644Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1620935349273775/",
+      "checkedAt": "2026-12-01T11:34:29.967Z",
+      "checks": 1,
+      "at": "2026-11-18T03:57:44.046Z"
     },
     "2026-11-17-story-ruth-naomi-yt": {
       "platform": "yt",
@@ -3097,10 +3106,13 @@
       "planned": "2026-11-18T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6afd216b93fa11d37d04dc2c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-18T03:57:19.378Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/XIx_DzySNqs",
+      "checkedAt": "2026-12-01T11:34:30.166Z",
+      "checks": 1,
+      "at": "2026-11-18T03:57:32.175Z"
     },
     "2026-11-18-story-zacchaeus-sycamore-ig": {
       "platform": "ig",
@@ -3116,10 +3128,13 @@
       "planned": "2026-11-18T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6afda1884f494ff3a1e30eac",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-18T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709503322704596257?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-01T11:34:30.296Z",
+      "checks": 1,
+      "at": "2026-11-18T13:31:31.099Z"
     },
     "2026-11-18-story-zacchaeus-sycamore-fb": {
       "platform": "fb",
@@ -3127,10 +3142,13 @@
       "planned": "2026-11-18T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6afda18988f8ac97b1a8e018",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-18T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1159268263126154/",
+      "checkedAt": "2026-12-01T11:34:30.458Z",
+      "checks": 1,
+      "at": "2026-11-18T13:15:29.178Z"
     },
     "2026-11-18-story-zacchaeus-sycamore-yt": {
       "platform": "yt",
@@ -3138,10 +3156,13 @@
       "planned": "2026-11-18T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6afda18a5f355732b1d0768e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-18T13:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/s4TIIHgjURc",
+      "checkedAt": "2026-12-01T11:34:30.600Z",
+      "checks": 1,
+      "at": "2026-11-18T13:45:15.693Z"
     },
     "2026-11-18-story-david-goliath-tt": {
       "platform": "tt",
@@ -3149,10 +3170,13 @@
       "planned": "2026-11-18T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6afda18a61bd3b7f60c0b673",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-18T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709565411557199136?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-01T11:34:30.757Z",
+      "checks": 1,
+      "at": "2026-11-18T17:32:51.008Z"
     },
     "2026-11-18-story-david-goliath-fb": {
       "platform": "fb",
@@ -3160,10 +3184,13 @@
       "planned": "2026-11-18T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6afda18b1c55ed7dd800512f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-18T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1095832303423656/",
+      "checkedAt": "2026-12-01T11:34:30.933Z",
+      "checks": 1,
+      "at": "2026-11-18T17:15:57.852Z"
     },
     "2026-11-18-story-david-goliath-ig": {
       "platform": "ig",
@@ -3179,10 +3206,13 @@
       "planned": "2026-11-18T17:45:00.000Z",
       "via": "buffer",
       "bufferId": "6afe11616fadb4be71163dbc",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-18T21:01:08.695Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/9yLM6DquNaI",
+      "checkedAt": "2026-12-01T11:34:31.099Z",
+      "checks": 1,
+      "at": "2026-11-18T21:04:08.769Z"
     },
     "2026-11-18-hidden-details-5-slingers-chariot-fire-fb": {
       "platform": "fb",
@@ -5103,6 +5133,28 @@
       "mode": "automatic",
       "dueAt": "2026-12-01T04:43:47.994Z",
       "permalink": null
+    },
+    "2026-12-01-story-lost-sheep-ninety-nine-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-01T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0eb0c5f3c41a3c11156b1f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-01T13:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-01-story-lost-sheep-ninety-nine-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-01T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b0eb0c5a534b9f435dec09f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-01T13:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -5360,8 +5412,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2832,
-    "resetIn": 2308814,
-    "at": "2026-12-01T04:40:48.893Z"
+    "left": 2822,
+    "resetIn": 2283992,
+    "at": "2026-12-01T11:34:31.229Z"
   }
 }
