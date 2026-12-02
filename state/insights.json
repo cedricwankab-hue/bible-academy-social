@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-01T11:34:31.513Z",
+  "at": "2026-12-02T04:50:31.194Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -2393,25 +2393,25 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-11-30T22:56:08.028Z",
-      "views": 49,
-      "reach": 47,
+      "views": 91,
+      "reach": 86,
       "saved": 0,
       "shares": 0,
-      "likes": 3,
+      "likes": 7,
       "comments": 0,
-      "total_interactions": 3
+      "total_interactions": 7
     },
     "2026-11-30-story-breakfast-on-the-beach-lovest-thou-me-ig": {
       "platform": "ig",
       "kind": "reel",
       "at": "2026-11-30T23:31:05.230Z",
-      "views": 39,
-      "reach": 33,
-      "saved": 0,
+      "views": 82,
+      "reach": 70,
+      "saved": 1,
       "shares": 0,
-      "likes": 2,
+      "likes": 4,
       "comments": 0,
-      "total_interactions": 3
+      "total_interactions": 6
     },
     "2026-11-17-story-jesus-walks-on-water-tt": {
       "platform": "tt",
@@ -2485,6 +2485,98 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-01T04:40:46.693Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-11-18-story-zacchaeus-sycamore-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-18T13:31:31.099Z",
+      "reactions": 37,
+      "comments": 0,
+      "engagementRate": 5.31,
+      "views": 716,
+      "shares": 1,
+      "reach": 650,
+      "totalTimeWatched": 49.25,
+      "averageTimeWatched": 3.98
+    },
+    "2026-11-18-story-zacchaeus-sycamore-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-18T13:15:29.178Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 95,
+      "reach": 91,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-18-story-zacchaeus-sycamore-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-11-18T13:45:15.693Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 6.06,
+      "views": 66
+    },
+    "2026-11-18-story-david-goliath-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-18T17:32:51.008Z",
+      "reactions": 7,
+      "comments": 0,
+      "engagementRate": 1.17,
+      "views": 596,
+      "shares": 0,
+      "reach": 573,
+      "totalTimeWatched": 48.65,
+      "averageTimeWatched": 4.54
+    },
+    "2026-11-18-story-david-goliath-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-18T17:15:57.852Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 121,
+      "reach": 112,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-18-story-david-goliath-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-11-18T21:04:08.769Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 7.14,
+      "views": 14
+    },
+    "2026-12-01-story-martha-mary-one-thing-needful-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-02T04:49:34.634Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-01-story-philip-ethiopian-chariot-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-02T04:50:27.769Z",
       "views": 0,
       "reach": 0,
       "saved": 0,
