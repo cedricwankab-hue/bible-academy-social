@@ -3360,7 +3360,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709874474736160033?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-02T09:27:28.027Z",
       "checks": 1,
-      "at": "2026-11-19T13:32:47.158Z"
+      "at": "2026-11-19T13:32:47.158Z",
+      "metricsAt": "2026-12-03T04:41:07.356Z"
     },
     "2026-11-19-story-woman-at-the-well-fb": {
       "platform": "fb",
@@ -3374,7 +3375,8 @@
       "permalink": "https://www.facebook.com/reel/1348338653969419/",
       "checkedAt": "2026-12-02T09:27:28.112Z",
       "checks": 1,
-      "at": "2026-11-19T13:15:39.093Z"
+      "at": "2026-11-19T13:15:39.093Z",
+      "metricsAt": "2026-12-03T04:41:07.420Z"
     },
     "2026-11-19-story-woman-at-the-well-yt": {
       "platform": "yt",
@@ -3410,7 +3412,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709963164573535520?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-02T09:27:28.270Z",
       "checks": 1,
-      "at": "2026-11-19T19:16:14.166Z"
+      "at": "2026-11-19T19:16:14.166Z",
+      "metricsAt": "2026-12-03T04:41:07.768Z"
     },
     "2026-11-19-story-jonah-great-fish-fb": {
       "platform": "fb",
@@ -3424,7 +3427,8 @@
       "permalink": "https://www.facebook.com/reel/2665131057266408/",
       "checkedAt": "2026-12-02T09:27:28.344Z",
       "checks": 1,
-      "at": "2026-11-19T19:14:45.394Z"
+      "at": "2026-11-19T19:14:45.394Z",
+      "metricsAt": "2026-12-03T04:41:07.865Z"
     },
     "2026-11-19-night-reset-faith-edition-fb": {
       "platform": "fb",
@@ -3438,7 +3442,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122111348943534302",
       "checkedAt": "2026-12-02T09:27:28.419Z",
       "checks": 1,
-      "at": "2026-11-19T20:15:33.929Z"
+      "at": "2026-11-19T20:15:33.929Z",
+      "metricsAt": "2026-12-03T04:41:07.928Z"
     },
     "2026-11-19-night-reset-faith-edition-tt": {
       "platform": "tt",
@@ -3452,7 +3457,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7709982565221895456?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-02T09:27:28.498Z",
       "checks": 1,
-      "at": "2026-11-19T20:32:03.299Z"
+      "at": "2026-11-19T20:32:03.299Z",
+      "metricsAt": "2026-12-03T04:41:07.998Z"
     },
     "2026-11-19-story-prodigal-son-tt": {
       "platform": "tt",
@@ -3490,10 +3496,13 @@
       "planned": "2026-11-19T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6affa9c37b0a126ceb9c488a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T02:03:34.733Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1450294887302928/",
+      "checkedAt": "2026-12-03T04:41:06.636Z",
+      "checks": 1,
+      "at": "2026-11-20T02:04:00.038Z"
     },
     "2026-11-19-story-prodigal-son-yt": {
       "platform": "yt",
@@ -3501,10 +3510,13 @@
       "planned": "2026-11-20T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6affa9c4738ce4635f7a58bf",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T02:03:35.840Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/3skjN-jpNj0",
+      "checkedAt": "2026-12-03T04:41:06.703Z",
+      "checks": 1,
+      "at": "2026-11-20T02:03:46.789Z"
     },
     "2026-11-19-story-esther-such-a-time-tt": {
       "platform": "tt",
@@ -3512,10 +3524,13 @@
       "planned": "2026-11-20T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6affa9c5738ce4635f7a592f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710075201978993952?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-03T04:41:06.766Z",
+      "checks": 1,
+      "at": "2026-11-20T02:31:51.018Z"
     },
     "2026-11-19-story-esther-such-a-time-fb": {
       "platform": "fb",
@@ -3523,10 +3538,13 @@
       "planned": "2026-11-20T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6affa9c5d5f8acdd0d624b6f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1133146192947584/",
+      "checkedAt": "2026-12-03T04:41:06.834Z",
+      "checks": 1,
+      "at": "2026-11-20T02:15:30.008Z"
     },
     "2026-11-19-story-esther-such-a-time-yt": {
       "platform": "yt",
@@ -3534,10 +3552,13 @@
       "planned": "2026-11-20T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6affa9c64c1afd05dee358b5",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/RNdrgi3SDno",
+      "checkedAt": "2026-12-03T04:41:06.899Z",
+      "checks": 1,
+      "at": "2026-11-20T02:45:14.370Z"
     },
     "2026-11-20-story-good-samaritan-tt": {
       "platform": "tt",
@@ -3545,10 +3566,13 @@
       "planned": "2026-11-20T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b000b744c1afd05de0764b2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710245626046385441?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-03T04:41:06.959Z",
+      "checks": 1,
+      "at": "2026-11-20T13:32:16.959Z"
     },
     "2026-11-20-story-good-samaritan-fb": {
       "platform": "fb",
@@ -3556,10 +3580,13 @@
       "planned": "2026-11-20T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b000b74ca85ebefb00d1dab",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2242490333330259/",
+      "checkedAt": "2026-12-03T04:41:07.029Z",
+      "checks": 1,
+      "at": "2026-11-20T13:15:56.368Z"
     },
     "2026-11-20-story-good-samaritan-ig": {
       "platform": "ig",
@@ -3583,10 +3610,13 @@
       "planned": "2026-11-20T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0086b0d425f1473aff6476",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T17:46:11.363Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710311497561394464?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-03T04:41:07.165Z",
+      "checks": 1,
+      "at": "2026-11-20T17:55:58.959Z"
     },
     "2026-11-20-story-nehemiah-wall-fb": {
       "platform": "fb",
@@ -5313,6 +5343,88 @@
       "mode": "automatic",
       "dueAt": "2026-12-02T13:15:00.000Z",
       "permalink": null
+    },
+    "2026-12-02-story-peter-denies-rooster-crows-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-03T04:40:10.359Z",
+      "planned": "2026-12-02T23:30:00.000Z",
+      "mediaId": "18104166629443628",
+      "permalink": "https://www.instagram.com/reel/DgeSpQBpXUv/"
+    },
+    "2026-12-02-story-zechariah-struck-silent-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-03T04:41:03.336Z",
+      "planned": "2026-12-03T02:00:00.000Z",
+      "mediaId": "17915685240560771",
+      "permalink": "https://www.instagram.com/reel/DgeSu6zho6a/"
+    },
+    "2026-12-02-story-peter-denies-rooster-crows-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-03T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b10f2df5b599d9ceaaa6803",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T04:44:03.336Z",
+      "permalink": null
+    },
+    "2026-12-02-story-peter-denies-rooster-crows-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-02T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b10f2e05b599d9ceaaa6869",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T04:44:04.215Z",
+      "permalink": null
+    },
+    "2026-12-02-story-peter-denies-rooster-crows-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-03T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b10f2e029c7a3183ccd5dc4",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T04:44:04.569Z",
+      "permalink": null
+    },
+    "2026-12-02-story-zechariah-struck-silent-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-03T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b10f2e1f0f85dd52c566400",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T04:44:04.924Z",
+      "permalink": null
+    },
+    "2026-12-02-story-zechariah-struck-silent-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-03T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b10f2e1f2ff418fa8acffbb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T04:44:05.442Z",
+      "permalink": null
+    },
+    "2026-12-02-story-zechariah-struck-silent-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-03T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b10f2e26393f7b525dd7901",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T04:44:05.951Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -5575,8 +5687,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2786,
-    "resetIn": 2205214,
-    "at": "2026-12-02T09:27:28.636Z"
+    "left": 2772,
+    "resetIn": 2135996,
+    "at": "2026-12-03T04:41:07.236Z"
   }
 }
