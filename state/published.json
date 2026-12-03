@@ -3472,7 +3472,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710036903818497313?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-02T09:27:28.572Z",
       "checks": 1,
-      "at": "2026-11-20T00:02:26.445Z"
+      "at": "2026-11-20T00:02:26.445Z",
+      "metricsAt": "2026-12-03T13:01:47.861Z"
     },
     "2026-11-19-story-prodigal-son-ig": {
       "platform": "ig",
@@ -3502,7 +3503,8 @@
       "permalink": "https://www.facebook.com/reel/1450294887302928/",
       "checkedAt": "2026-12-03T04:41:06.636Z",
       "checks": 1,
-      "at": "2026-11-20T02:04:00.038Z"
+      "at": "2026-11-20T02:04:00.038Z",
+      "metricsAt": "2026-12-03T13:01:48.565Z"
     },
     "2026-11-19-story-prodigal-son-yt": {
       "platform": "yt",
@@ -3516,7 +3518,8 @@
       "permalink": "https://www.youtube.com/shorts/3skjN-jpNj0",
       "checkedAt": "2026-12-03T04:41:06.703Z",
       "checks": 1,
-      "at": "2026-11-20T02:03:46.789Z"
+      "at": "2026-11-20T02:03:46.789Z",
+      "metricsAt": "2026-12-03T13:01:48.703Z"
     },
     "2026-11-19-story-esther-such-a-time-tt": {
       "platform": "tt",
@@ -3530,7 +3533,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710075201978993952?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-03T04:41:06.766Z",
       "checks": 1,
-      "at": "2026-11-20T02:31:51.018Z"
+      "at": "2026-11-20T02:31:51.018Z",
+      "metricsAt": "2026-12-03T13:01:48.941Z"
     },
     "2026-11-19-story-esther-such-a-time-fb": {
       "platform": "fb",
@@ -3544,7 +3548,8 @@
       "permalink": "https://www.facebook.com/reel/1133146192947584/",
       "checkedAt": "2026-12-03T04:41:06.834Z",
       "checks": 1,
-      "at": "2026-11-20T02:15:30.008Z"
+      "at": "2026-11-20T02:15:30.008Z",
+      "metricsAt": "2026-12-03T13:01:49.126Z"
     },
     "2026-11-19-story-esther-such-a-time-yt": {
       "platform": "yt",
@@ -3558,7 +3563,8 @@
       "permalink": "https://www.youtube.com/shorts/RNdrgi3SDno",
       "checkedAt": "2026-12-03T04:41:06.899Z",
       "checks": 1,
-      "at": "2026-11-20T02:45:14.370Z"
+      "at": "2026-11-20T02:45:14.370Z",
+      "metricsAt": "2026-12-03T13:01:49.406Z"
     },
     "2026-11-20-story-good-samaritan-tt": {
       "platform": "tt",
@@ -3624,10 +3630,13 @@
       "planned": "2026-11-20T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0086b1861298c9b13d6804",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T17:46:12.537Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1495470615982872/",
+      "checkedAt": "2026-12-03T13:01:45.706Z",
+      "checks": 1,
+      "at": "2026-11-20T17:46:27.664Z"
     },
     "2026-11-20-bible-quiz-8-joseph-daniel-esther-fb": {
       "platform": "fb",
@@ -3635,10 +3644,13 @@
       "planned": "2026-11-20T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0086b144c36191134bf3d0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122111683077534302",
+      "checkedAt": "2026-12-03T13:01:45.873Z",
+      "checks": 1,
+      "at": "2026-11-20T20:15:34.132Z"
     },
     "2026-11-20-bible-quiz-8-joseph-daniel-esther-tt": {
       "platform": "tt",
@@ -3646,10 +3658,13 @@
       "planned": "2026-11-20T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0086b26f199ec35b6b92ca",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710353719895788832?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-03T13:01:46.048Z",
+      "checks": 1,
+      "at": "2026-11-20T20:32:15.570Z"
     },
     "2026-11-20-story-triumphal-entry-ig": {
       "platform": "ig",
@@ -3665,10 +3680,13 @@
       "planned": "2026-11-20T17:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b00d81add205ed779a48bf5",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-11-20T23:33:33.516Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-03T13:01:46.226Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-11-20-story-triumphal-entry-tt": {
       "platform": "tt",
@@ -3676,10 +3694,13 @@
       "planned": "2026-11-21T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b00d81a20a2d09a0abb2529",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-21T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710407845245685025?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-03T13:01:46.364Z",
+      "checks": 1,
+      "at": "2026-11-21T00:03:32.764Z"
     },
     "2026-11-20-story-triumphal-entry-fb": {
       "platform": "fb",
@@ -3687,10 +3708,13 @@
       "planned": "2026-11-20T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b00d81b5102766245df626f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-20T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1154834877091635/",
+      "checkedAt": "2026-12-03T13:01:46.520Z",
+      "checks": 1,
+      "at": "2026-11-20T23:45:16.623Z"
     },
     "2026-11-20-story-triumphal-entry-yt": {
       "platform": "yt",
@@ -3698,10 +3722,13 @@
       "planned": "2026-11-21T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b00d81c9ffbc8503ce325b0",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-11-21T00:15:00.000Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-03T13:01:46.728Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-11-20-story-naaman-jordan-tt": {
       "platform": "tt",
@@ -3709,10 +3736,13 @@
       "planned": "2026-11-21T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b00d81cdd205ed779a48d19",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-21T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710446404568730913?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-03T13:01:46.883Z",
+      "checks": 1,
+      "at": "2026-11-21T02:32:06.229Z"
     },
     "2026-11-20-story-naaman-jordan-fb": {
       "platform": "fb",
@@ -5425,6 +5455,58 @@
       "mode": "automatic",
       "dueAt": "2026-12-03T04:44:05.951Z",
       "permalink": null
+    },
+    "2026-12-03-story-man-born-blind-one-thing-i-know-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-03T13:01:42.692Z",
+      "planned": "2026-12-03T13:00:00.000Z",
+      "mediaId": "17916271518568631",
+      "permalink": "https://www.instagram.com/reel/DgfMB3_u1rI/"
+    },
+    "2026-12-03-story-man-born-blind-one-thing-i-know-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-03T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b116837b513ce20871a26e5",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T13:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-03-story-man-born-blind-one-thing-i-know-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-03T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b116838f12c1712bbec1578",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T13:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-03-repost-story-jacob-wrestles-until-daybreak-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-03T15:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b11683966903f573abbd34e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T15:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-03-repost-story-jacob-wrestles-until-daybreak-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-03T15:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b11683966903f573abbd3f9",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-03T15:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -5682,13 +5764,23 @@
       "id": "2026-11-19-story-woman-at-the-well-yt",
       "at": "2026-12-02T09:27:28.270Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-11-20-story-nehemiah-wall-yt",
+      "at": "2026-12-03T13:01:46.364Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-11-20-story-triumphal-entry-yt",
+      "at": "2026-12-03T13:01:46.883Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2772,
-    "resetIn": 2135996,
-    "at": "2026-12-03T04:41:07.236Z"
+    "left": 2754,
+    "resetIn": 2105956,
+    "at": "2026-12-03T13:01:47.020Z"
   }
 }
