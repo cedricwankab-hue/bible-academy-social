@@ -3826,7 +3826,8 @@
       "permalink": "https://www.facebook.com/reel/2593145174431408/",
       "checkedAt": "2026-12-04T04:46:44.299Z",
       "checks": 1,
-      "at": "2026-11-21T13:15:29.357Z"
+      "at": "2026-11-21T13:15:29.357Z",
+      "metricsAt": "2026-12-04T23:31:01.735Z"
     },
     "2026-11-21-story-mephibosheth-kings-table-tt": {
       "platform": "tt",
@@ -3840,7 +3841,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710678591717084449?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T04:46:44.365Z",
       "checks": 1,
-      "at": "2026-11-21T17:32:35.482Z"
+      "at": "2026-11-21T17:32:35.482Z",
+      "metricsAt": "2026-12-04T23:31:02.222Z"
     },
     "2026-11-21-story-mephibosheth-kings-table-fb": {
       "platform": "fb",
@@ -3854,7 +3856,8 @@
       "permalink": "https://www.facebook.com/reel/2387932428704821/",
       "checkedAt": "2026-12-04T04:46:44.443Z",
       "checks": 1,
-      "at": "2026-11-21T17:15:25.505Z"
+      "at": "2026-11-21T17:15:25.505Z",
+      "metricsAt": "2026-12-04T23:31:02.547Z"
     },
     "2026-11-21-story-mephibosheth-kings-table-ig": {
       "platform": "ig",
@@ -3876,7 +3879,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122111990799534302",
       "checkedAt": "2026-12-04T04:46:44.509Z",
       "checks": 1,
-      "at": "2026-11-21T20:15:25.187Z"
+      "at": "2026-11-21T20:15:25.187Z",
+      "metricsAt": "2026-12-04T23:31:03.022Z"
     },
     "2026-11-21-holiday-season-faith-edition-tt": {
       "platform": "tt",
@@ -3890,7 +3894,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710724737084951840?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T04:46:44.595Z",
       "checks": 1,
-      "at": "2026-11-21T20:31:58.566Z"
+      "at": "2026-11-21T20:31:58.566Z",
+      "metricsAt": "2026-12-04T23:31:03.170Z"
     },
     "2026-11-21-story-gethsemane-not-my-will-tt": {
       "platform": "tt",
@@ -3904,7 +3909,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710778941669215520?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T07:45:24.149Z",
       "checks": 1,
-      "at": "2026-11-22T00:01:48.393Z"
+      "at": "2026-11-22T00:01:48.393Z",
+      "metricsAt": "2026-12-04T23:31:03.362Z"
     },
     "2026-11-21-story-gethsemane-not-my-will-fb": {
       "platform": "fb",
@@ -4170,10 +4176,13 @@
       "planned": "2026-11-23T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b039e8f846b0ee907d55e31",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1726928868796948/",
+      "checkedAt": "2026-12-04T23:30:59.133Z",
+      "checks": 1,
+      "at": "2026-11-23T02:15:27.079Z"
     },
     "2026-11-22-story-widow-oil-jars-yt": {
       "platform": "yt",
@@ -4181,10 +4190,13 @@
       "planned": "2026-11-23T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b039e8f846b0ee907d55e64",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/aPMY-e5fS0M",
+      "checkedAt": "2026-12-04T23:30:59.305Z",
+      "checks": 1,
+      "at": "2026-11-23T02:45:07.950Z"
     },
     "2026-11-23-story-doubting-thomas-tt": {
       "platform": "tt",
@@ -4192,10 +4204,13 @@
       "planned": "2026-11-23T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b040ce451038c931bae0b62",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711358956806933792?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T23:30:59.457Z",
+      "checks": 1,
+      "at": "2026-11-23T13:32:21.130Z"
     },
     "2026-11-23-story-doubting-thomas-fb": {
       "platform": "fb",
@@ -4203,10 +4218,13 @@
       "planned": "2026-11-23T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b040ce49c207fed959086fe",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1809561520251239/",
+      "checkedAt": "2026-12-04T23:30:59.594Z",
+      "checks": 1,
+      "at": "2026-11-23T13:15:25.661Z"
     },
     "2026-11-23-story-fiery-furnace-ig": {
       "platform": "ig",
@@ -4222,10 +4240,13 @@
       "planned": "2026-11-23T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b04b69f8165ce395b9d2c76",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T21:59:46.592Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711490155537878304?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T23:30:59.737Z",
+      "checks": 1,
+      "at": "2026-11-23T22:00:57.131Z"
     },
     "2026-11-23-story-fiery-furnace-fb": {
       "platform": "fb",
@@ -4233,10 +4254,13 @@
       "planned": "2026-11-23T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b04b69ff72f10e18836bb58",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T21:59:47.444Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2121665981809694/",
+      "checkedAt": "2026-12-04T23:30:59.894Z",
+      "checks": 1,
+      "at": "2026-11-23T22:00:17.470Z"
     },
     "2026-11-23-thanksgiving-week-arc-fb": {
       "platform": "fb",
@@ -4244,10 +4268,13 @@
       "planned": "2026-11-23T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b04b6a018db0405bda8f30e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T21:59:47.820Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122112627453534302",
+      "checkedAt": "2026-12-04T23:31:00.035Z",
+      "checks": 1,
+      "at": "2026-11-23T22:00:19.018Z"
     },
     "2026-11-23-thanksgiving-week-arc-tt": {
       "platform": "tt",
@@ -4255,10 +4282,13 @@
       "planned": "2026-11-23T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b04b6a058d65b8ef8cfd1bb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T21:59:48.217Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711490086684085536?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T23:31:00.654Z",
+      "checks": 1,
+      "at": "2026-11-23T22:02:15.922Z"
     },
     "2026-11-23-story-ascension-tt": {
       "platform": "tt",
@@ -5755,6 +5785,80 @@
       "mode": "automatic",
       "dueAt": "2026-12-04T17:30:00.000Z",
       "permalink": null
+    },
+    "2026-12-04-story-coin-in-the-fish-mouth-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-04T23:30:55.412Z",
+      "planned": "2026-12-04T23:30:00.000Z",
+      "mediaId": "18616557919071593",
+      "permalink": "https://www.instagram.com/reel/Dgi408vszJU/"
+    },
+    "2026-12-04-hidden-details-8-peter-married-honey-serpent-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-04T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b134d2f553e4aa09ccbcd30",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T23:33:55.413Z",
+      "permalink": null
+    },
+    "2026-12-04-hidden-details-8-peter-married-honey-serpent-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-04T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b134d30791eaf0af2312aeb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T23:33:55.985Z",
+      "permalink": null
+    },
+    "2026-12-04-story-coin-in-the-fish-mouth-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-04T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b134d31553e4aa09ccbcddc",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-04-story-coin-in-the-fish-mouth-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-05T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b134d31553e4aa09ccbce46",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-04-story-coin-in-the-fish-mouth-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-05T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b134d32a9e9f3efc0e175ac",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T00:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-04-story-elijah-chariot-of-fire-whirlwind-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-05T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b134d33553e4aa09ccbcfe3",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T02:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -6032,8 +6136,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2706,
-    "resetIn": 2005184,
-    "at": "2026-12-04T17:01:19.326Z"
+    "left": 2686,
+    "resetIn": 1981802,
+    "at": "2026-12-04T23:31:01.035Z"
   }
 }
