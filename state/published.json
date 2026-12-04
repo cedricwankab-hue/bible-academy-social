@@ -3706,7 +3706,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710407845245685025?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-03T13:01:46.364Z",
       "checks": 1,
-      "at": "2026-11-21T00:03:32.764Z"
+      "at": "2026-11-21T00:03:32.764Z",
+      "metricsAt": "2026-12-04T17:01:20.308Z"
     },
     "2026-11-20-story-triumphal-entry-fb": {
       "platform": "fb",
@@ -3720,7 +3721,8 @@
       "permalink": "https://www.facebook.com/reel/1154834877091635/",
       "checkedAt": "2026-12-03T13:01:46.520Z",
       "checks": 1,
-      "at": "2026-11-20T23:45:16.623Z"
+      "at": "2026-11-20T23:45:16.623Z",
+      "metricsAt": "2026-12-04T17:01:21.063Z"
     },
     "2026-11-20-story-triumphal-entry-yt": {
       "platform": "yt",
@@ -3748,7 +3750,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710446404568730913?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-03T13:01:46.883Z",
       "checks": 1,
-      "at": "2026-11-21T02:32:06.229Z"
+      "at": "2026-11-21T02:32:06.229Z",
+      "metricsAt": "2026-12-04T17:01:21.812Z"
     },
     "2026-11-20-story-naaman-jordan-fb": {
       "platform": "fb",
@@ -3762,7 +3765,8 @@
       "permalink": "https://www.facebook.com/reel/1629732519188475/",
       "checkedAt": "2026-12-04T04:46:44.094Z",
       "checks": 1,
-      "at": "2026-11-21T02:15:21.850Z"
+      "at": "2026-11-21T02:15:21.850Z",
+      "metricsAt": "2026-12-04T17:01:22.543Z"
     },
     "2026-11-20-story-naaman-jordan-ig": {
       "platform": "ig",
@@ -3784,7 +3788,8 @@
       "permalink": "https://www.youtube.com/shorts/9e9-nDT6oFM",
       "checkedAt": "2026-12-04T04:46:44.157Z",
       "checks": 1,
-      "at": "2026-11-21T04:14:46.867Z"
+      "at": "2026-11-21T04:14:46.867Z",
+      "metricsAt": "2026-12-04T17:01:23.140Z"
     },
     "2026-11-21-story-last-supper-feet-ig": {
       "platform": "ig",
@@ -3806,7 +3811,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710616575220534561?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T04:46:44.238Z",
       "checks": 1,
-      "at": "2026-11-21T13:31:54.970Z"
+      "at": "2026-11-21T13:31:54.970Z",
+      "metricsAt": "2026-12-04T17:01:24.282Z"
     },
     "2026-11-21-story-last-supper-feet-fb": {
       "platform": "fb",
@@ -4028,10 +4034,13 @@
       "planned": "2026-11-22T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b03058b846b0ee90795dc51",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711049511346474273?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T17:00:52.317Z",
+      "checks": 1,
+      "at": "2026-11-22T17:32:44.658Z"
     },
     "2026-11-22-story-hannah-prayer-shiloh-fb": {
       "platform": "fb",
@@ -4039,10 +4048,13 @@
       "planned": "2026-11-22T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b03058bd864a01105d21215",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1809782196964997/",
+      "checkedAt": "2026-12-04T17:00:53.767Z",
+      "checks": 1,
+      "at": "2026-11-22T17:15:35.658Z"
     },
     "2026-11-22-story-hannah-prayer-shiloh-ig": {
       "platform": "ig",
@@ -4058,10 +4070,13 @@
       "planned": "2026-11-22T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0358ffc72676f5e95e10fc",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T21:08:01.989Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122112300573534302",
+      "checkedAt": "2026-12-04T17:00:54.878Z",
+      "checks": 1,
+      "at": "2026-11-22T21:08:31.774Z"
     },
     "2026-11-22-bible-quiz-9-thanksgiving-week-tt": {
       "platform": "tt",
@@ -4069,10 +4084,13 @@
       "planned": "2026-11-22T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b035900cc364169c185fd38",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T21:08:03.724Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711105659860749601?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T17:00:55.333Z",
+      "checks": 1,
+      "at": "2026-11-22T21:09:58.448Z"
     },
     "2026-11-22-story-empty-tomb-mary-gardener-tt": {
       "platform": "tt",
@@ -4080,10 +4098,13 @@
       "planned": "2026-11-23T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b035900c72676f5e95e1338",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711150040319855904?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T17:01:18.033Z",
+      "checks": 1,
+      "at": "2026-11-23T00:02:19.012Z"
     },
     "2026-11-22-story-empty-tomb-mary-gardener-fb": {
       "platform": "fb",
@@ -4091,10 +4112,13 @@
       "planned": "2026-11-22T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b035901cc364169c185fe04",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2368104830669653/",
+      "checkedAt": "2026-12-04T17:01:18.313Z",
+      "checks": 1,
+      "at": "2026-11-22T23:45:21.028Z"
     },
     "2026-11-22-story-empty-tomb-mary-gardener-yt": {
       "platform": "yt",
@@ -4102,10 +4126,13 @@
       "planned": "2026-11-23T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b035901c72676f5e95e14d6",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T00:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/pelwyfngMi8",
+      "checkedAt": "2026-12-04T17:01:18.785Z",
+      "checks": 1,
+      "at": "2026-11-23T00:15:10.801Z"
     },
     "2026-11-22-story-empty-tomb-mary-gardener-ig": {
       "platform": "ig",
@@ -4129,10 +4156,13 @@
       "planned": "2026-11-23T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b039e8f846b0ee907d55e01",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-23T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711188514762689824?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T17:01:19.011Z",
+      "checks": 1,
+      "at": "2026-11-23T02:31:53.974Z"
     },
     "2026-11-22-story-widow-oil-jars-fb": {
       "platform": "fb",
@@ -5643,6 +5673,88 @@
       "mode": "automatic",
       "dueAt": "2026-12-04T04:49:43.772Z",
       "permalink": null
+    },
+    "2026-12-04-story-widow-of-nain-young-man-arise-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-04T16:28:12.104Z",
+      "planned": "2026-12-04T13:00:00.000Z",
+      "mediaId": "18136477393825051",
+      "permalink": "https://www.instagram.com/reel/DgiId-8Aihs/"
+    },
+    "2026-12-04-story-hagar-thou-god-seest-me-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-04T17:00:36.720Z",
+      "planned": "2026-12-04T17:00:00.000Z",
+      "mediaId": "18126123569319648",
+      "permalink": "https://www.instagram.com/reel/DgiMMlBBtNV/"
+    },
+    "2026-12-04-story-widow-of-nain-young-man-arise-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-04T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b12f1b72676ba864e8a797e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T17:03:36.721Z",
+      "permalink": null
+    },
+    "2026-12-04-story-widow-of-nain-young-man-arise-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-04T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b12f1b804744c7a5f264bef",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T17:03:39.652Z",
+      "permalink": null
+    },
+    "2026-12-04-repost-story-elisha-axe-head-floats-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-04T15:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b12f1ba04744c7a5f264dea",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T17:03:41.062Z",
+      "permalink": null
+    },
+    "2026-12-04-repost-story-elisha-axe-head-floats-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-04T15:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b12f1bc04744c7a5f264fa7",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T17:03:42.873Z",
+      "permalink": null
+    },
+    "2026-12-04-story-hagar-thou-god-seest-me-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-04T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b12f1be2676ba864e8a8117",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T17:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-04-story-hagar-thou-god-seest-me-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-04T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b12f1c31481c5040f3cceb0",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-04T17:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -5920,8 +6032,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2720,
-    "resetIn": 2038537,
-    "at": "2026-12-04T07:45:25.759Z"
+    "left": 2706,
+    "resetIn": 2005184,
+    "at": "2026-12-04T17:01:19.326Z"
   }
 }
