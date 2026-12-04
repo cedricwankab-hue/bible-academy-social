@@ -3892,10 +3892,13 @@
       "planned": "2026-11-22T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b01f62f142c9575193ce060",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710778941669215520?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T07:45:24.149Z",
+      "checks": 1,
+      "at": "2026-11-22T00:01:48.393Z"
     },
     "2026-11-21-story-gethsemane-not-my-will-fb": {
       "platform": "fb",
@@ -3903,10 +3906,13 @@
       "planned": "2026-11-21T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b01f6308bd84d5966148815",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-21T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1110050838743496/",
+      "checkedAt": "2026-12-04T07:45:24.801Z",
+      "checks": 1,
+      "at": "2026-11-21T23:45:22.658Z"
     },
     "2026-11-21-story-gethsemane-not-my-will-yt": {
       "platform": "yt",
@@ -3914,10 +3920,13 @@
       "planned": "2026-11-22T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b01f6308bd84d5966148877",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T00:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/PAjO-PU_yCA",
+      "checkedAt": "2026-12-04T07:45:24.934Z",
+      "checks": 1,
+      "at": "2026-11-22T00:15:12.537Z"
     },
     "2026-11-21-story-gethsemane-not-my-will-ig": {
       "platform": "ig",
@@ -3933,10 +3942,13 @@
       "planned": "2026-11-22T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0232d4c72676f5e9eed6fe",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710817539374304544?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T07:45:25.060Z",
+      "checks": 1,
+      "at": "2026-11-22T02:32:03.987Z"
     },
     "2026-11-21-story-abigail-david-nabal-fb": {
       "platform": "fb",
@@ -3944,10 +3956,13 @@
       "planned": "2026-11-22T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0232d4846b0ee9074987a2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2108988406409610/",
+      "checkedAt": "2026-12-04T07:45:25.218Z",
+      "checks": 1,
+      "at": "2026-11-22T02:15:25.818Z"
     },
     "2026-11-21-story-abigail-david-nabal-yt": {
       "platform": "yt",
@@ -3955,10 +3970,13 @@
       "planned": "2026-11-22T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b0232d5cc364169c1156851",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-11-22T02:45:00.000Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-04T07:45:25.341Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-11-21-story-abigail-david-nabal-ig": {
       "platform": "ig",
@@ -3982,10 +4000,13 @@
       "planned": "2026-11-22T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b03058ad5eabfb8ccb941d4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T15:11:56.777Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711013932974083361?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-04T07:45:25.458Z",
+      "checks": 1,
+      "at": "2026-11-22T15:13:45.844Z"
     },
     "2026-11-22-story-crucifixion-father-forgive-fb": {
       "platform": "fb",
@@ -3993,10 +4014,13 @@
       "planned": "2026-11-22T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b03058acc364169c162a246",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-22T15:11:58.351Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2459600878119704/",
+      "checkedAt": "2026-12-04T07:45:25.644Z",
+      "checks": 1,
+      "at": "2026-11-22T15:12:15.118Z"
     },
     "2026-11-22-story-hannah-prayer-shiloh-tt": {
       "platform": "tt",
@@ -5886,13 +5910,18 @@
       "id": "2026-11-20-story-triumphal-entry-yt",
       "at": "2026-12-03T13:01:46.883Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-11-21-story-abigail-david-nabal-yt",
+      "at": "2026-12-04T07:45:25.458Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2734,
-    "resetIn": 2049258,
-    "at": "2026-12-04T04:46:44.663Z"
+    "left": 2720,
+    "resetIn": 2038537,
+    "at": "2026-12-04T07:45:25.759Z"
   }
 }
