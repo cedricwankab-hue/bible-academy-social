@@ -4424,10 +4424,13 @@
       "planned": "2026-11-25T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b06b599f7449faeec451f83",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-25T13:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/gH-A69wbyR0",
+      "checkedAt": "2026-12-05T04:43:20.073Z",
+      "checks": 1,
+      "at": "2026-11-25T13:45:07.656Z"
     },
     "2026-11-25-repost-story-jacob-ladder-bethel-ig": {
       "platform": "ig",
@@ -4443,10 +4446,13 @@
       "planned": "2026-11-25T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b073f5679540b3bd6758248",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-25T20:07:37.980Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712203384228531495?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T04:43:20.306Z",
+      "checks": 1,
+      "at": "2026-11-25T20:09:28.826Z"
     },
     "2026-11-25-repost-story-jacob-ladder-bethel-fb": {
       "platform": "fb",
@@ -4454,10 +4460,13 @@
       "planned": "2026-11-25T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b073f57b571a5f64f733c61",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-25T20:07:39.051Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/3490431191134518/",
+      "checkedAt": "2026-12-05T04:43:20.409Z",
+      "checks": 1,
+      "at": "2026-11-25T20:07:56.966Z"
     },
     "2026-11-25-repost-story-jacob-ladder-bethel-yt": {
       "platform": "yt",
@@ -4465,10 +4474,13 @@
       "planned": "2026-11-25T17:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b073f581dafb303592051eb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-25T20:07:39.535Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/W-BEhH9o_Sk",
+      "checkedAt": "2026-12-05T04:43:20.535Z",
+      "checks": 1,
+      "at": "2026-11-25T20:07:46.570Z"
     },
     "2026-11-25-going-home-thanksgiving-faith-edition-fb": {
       "platform": "fb",
@@ -4476,10 +4488,13 @@
       "planned": "2026-11-25T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b073f581dafb3035920523a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-25T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122113212921534302",
+      "checkedAt": "2026-12-05T04:43:20.654Z",
+      "checks": 1,
+      "at": "2026-11-25T20:15:19.125Z"
     },
     "2026-11-25-going-home-thanksgiving-faith-edition-tt": {
       "platform": "tt",
@@ -4487,10 +4502,13 @@
       "planned": "2026-11-25T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b073f594b0d1382c82ba521",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-25T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712209101832359201?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T04:43:20.774Z",
+      "checks": 1,
+      "at": "2026-11-25T20:32:01.470Z"
     },
     "2026-11-25-repost-story-saul-damascus-road-tt": {
       "platform": "tt",
@@ -4498,10 +4516,13 @@
       "planned": "2026-11-26T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b073f5ab571a5f64f733fb4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712263405289131297?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T04:43:20.881Z",
+      "checks": 1,
+      "at": "2026-11-26T00:02:22.414Z"
     },
     "2026-11-25-repost-story-saul-damascus-road-ig": {
       "platform": "ig",
@@ -4525,10 +4546,13 @@
       "planned": "2026-11-25T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b079f1ca791bea1b24a4312",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T02:56:16.170Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1625642992096729/",
+      "checkedAt": "2026-12-05T04:43:20.990Z",
+      "checks": 1,
+      "at": "2026-11-26T02:56:41.052Z"
     },
     "2026-11-25-repost-story-saul-damascus-road-yt": {
       "platform": "yt",
@@ -6190,8 +6214,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2670,
-    "resetIn": 1963147,
-    "at": "2026-12-05T04:41:55.729Z"
+    "left": 2662,
+    "resetIn": 1963062,
+    "at": "2026-12-05T04:43:21.078Z"
   }
 }
