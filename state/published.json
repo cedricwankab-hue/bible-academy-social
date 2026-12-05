@@ -3924,7 +3924,8 @@
       "permalink": "https://www.facebook.com/reel/1110050838743496/",
       "checkedAt": "2026-12-04T07:45:24.801Z",
       "checks": 1,
-      "at": "2026-11-21T23:45:22.658Z"
+      "at": "2026-11-21T23:45:22.658Z",
+      "metricsAt": "2026-12-05T13:49:49.320Z"
     },
     "2026-11-21-story-gethsemane-not-my-will-yt": {
       "platform": "yt",
@@ -3938,7 +3939,8 @@
       "permalink": "https://www.youtube.com/shorts/PAjO-PU_yCA",
       "checkedAt": "2026-12-04T07:45:24.934Z",
       "checks": 1,
-      "at": "2026-11-22T00:15:12.537Z"
+      "at": "2026-11-22T00:15:12.537Z",
+      "metricsAt": "2026-12-05T13:49:49.379Z"
     },
     "2026-11-21-story-gethsemane-not-my-will-ig": {
       "platform": "ig",
@@ -3960,7 +3962,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7710817539374304544?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T07:45:25.060Z",
       "checks": 1,
-      "at": "2026-11-22T02:32:03.987Z"
+      "at": "2026-11-22T02:32:03.987Z",
+      "metricsAt": "2026-12-05T13:49:49.707Z"
     },
     "2026-11-21-story-abigail-david-nabal-fb": {
       "platform": "fb",
@@ -3974,7 +3977,8 @@
       "permalink": "https://www.facebook.com/reel/2108988406409610/",
       "checkedAt": "2026-12-04T07:45:25.218Z",
       "checks": 1,
-      "at": "2026-11-22T02:15:25.818Z"
+      "at": "2026-11-22T02:15:25.818Z",
+      "metricsAt": "2026-12-05T13:49:49.769Z"
     },
     "2026-11-21-story-abigail-david-nabal-yt": {
       "platform": "yt",
@@ -4018,7 +4022,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711013932974083361?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T07:45:25.458Z",
       "checks": 1,
-      "at": "2026-11-22T15:13:45.844Z"
+      "at": "2026-11-22T15:13:45.844Z",
+      "metricsAt": "2026-12-05T13:49:50.430Z"
     },
     "2026-11-22-story-crucifixion-father-forgive-fb": {
       "platform": "fb",
@@ -4032,7 +4037,8 @@
       "permalink": "https://www.facebook.com/reel/2459600878119704/",
       "checkedAt": "2026-12-04T07:45:25.644Z",
       "checks": 1,
-      "at": "2026-11-22T15:12:15.118Z"
+      "at": "2026-11-22T15:12:15.118Z",
+      "metricsAt": "2026-12-05T13:49:50.504Z"
     },
     "2026-11-22-story-hannah-prayer-shiloh-tt": {
       "platform": "tt",
@@ -4560,10 +4566,13 @@
       "planned": "2026-11-26T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b079f1d07071a60674b84bf",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-11-26T02:56:16.958Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-05T13:49:48.334Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-11-25-repost-story-david-spares-saul-cave-tt": {
       "platform": "tt",
@@ -4571,10 +4580,13 @@
       "planned": "2026-11-26T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b079f1da791bea1b24a4359",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T02:56:17.364Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712308574151527713?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T13:49:48.395Z",
+      "checks": 1,
+      "at": "2026-11-26T02:58:13.541Z"
     },
     "2026-11-25-repost-story-david-spares-saul-cave-fb": {
       "platform": "fb",
@@ -4582,10 +4594,13 @@
       "planned": "2026-11-26T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b079f1e9f6dda31ccb9fc31",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T02:56:17.780Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1135741662705138/",
+      "checkedAt": "2026-12-05T13:49:48.452Z",
+      "checks": 1,
+      "at": "2026-11-26T02:56:40.964Z"
     },
     "2026-11-25-repost-story-david-spares-saul-cave-yt": {
       "platform": "yt",
@@ -4593,10 +4608,13 @@
       "planned": "2026-11-26T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b079f1eb8e2338b85845a93",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-11-26T02:56:18.228Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-05T13:49:48.507Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-11-26-story-ten-lepers-one-returned-ig": {
       "platform": "ig",
@@ -4612,10 +4630,13 @@
       "planned": "2026-11-26T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b082d9013a1e7f183368875",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712472047288356129?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T13:49:48.560Z",
+      "checks": 1,
+      "at": "2026-11-26T13:32:13.499Z"
     },
     "2026-11-26-story-ten-lepers-one-returned-fb": {
       "platform": "fb",
@@ -4623,10 +4644,13 @@
       "planned": "2026-11-26T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b082d912983091c92b23014",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1137133225906359/",
+      "checkedAt": "2026-12-05T13:49:48.616Z",
+      "checks": 1,
+      "at": "2026-11-26T13:15:25.706Z"
     },
     "2026-11-26-story-elisha-chariots-of-fire-ig": {
       "platform": "ig",
@@ -4642,10 +4666,13 @@
       "planned": "2026-11-26T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b08a3d8517d28a8a0cdc3d2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T21:28:44.240Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712595341031378215?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T13:49:48.671Z",
+      "checks": 1,
+      "at": "2026-11-26T21:30:37.614Z"
     },
     "2026-11-26-story-elisha-chariots-of-fire-fb": {
       "platform": "fb",
@@ -4653,10 +4680,13 @@
       "planned": "2026-11-26T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b08a3d9f8914058c40896ba",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T21:28:45.115Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1712859990466734/",
+      "checkedAt": "2026-12-05T13:49:48.742Z",
+      "checks": 1,
+      "at": "2026-11-26T21:29:12.464Z"
     },
     "2026-11-26-hidden-details-6-moses-face-malchus-shoes-fb": {
       "platform": "fb",
@@ -5937,6 +5967,58 @@
       "mode": "automatic",
       "dueAt": "2026-12-05T04:44:54.557Z",
       "permalink": null
+    },
+    "2026-12-05-story-road-to-emmaus-hearts-burn-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-05T13:49:46.634Z",
+      "planned": "2026-12-05T13:00:00.000Z",
+      "mediaId": "18103440050415184",
+      "permalink": "https://www.instagram.com/reel/DgkbHU3BR77/"
+    },
+    "2026-12-05-story-road-to-emmaus-hearts-burn-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-05T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b14167bd6128a66acab683f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T13:52:46.635Z",
+      "permalink": null
+    },
+    "2026-12-05-story-road-to-emmaus-hearts-burn-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-05T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b14167bad82c0e4501ecda2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T13:52:47.241Z",
+      "permalink": null
+    },
+    "2026-12-05-story-esau-sells-birthright-red-pottage-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-05T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b14167bd6128a66acab68a8",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T17:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-05-story-esau-sells-birthright-red-pottage-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-05T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b14167cb72dcf877c374437",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T17:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -6209,13 +6291,23 @@
       "id": "2026-11-21-story-abigail-david-nabal-yt",
       "at": "2026-12-04T07:45:25.458Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-11-25-repost-story-saul-damascus-road-yt",
+      "at": "2026-12-05T13:49:48.394Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-11-25-repost-story-david-spares-saul-cave-yt",
+      "at": "2026-12-05T13:49:48.560Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2662,
-    "resetIn": 1963062,
-    "at": "2026-12-05T04:43:21.078Z"
+    "left": 2650,
+    "resetIn": 1930274,
+    "at": "2026-12-05T13:49:48.802Z"
   }
 }
