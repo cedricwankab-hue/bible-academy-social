@@ -4052,7 +4052,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711049511346474273?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T17:00:52.317Z",
       "checks": 1,
-      "at": "2026-11-22T17:32:44.658Z"
+      "at": "2026-11-22T17:32:44.658Z",
+      "metricsAt": "2026-12-05T21:46:44.033Z"
     },
     "2026-11-22-story-hannah-prayer-shiloh-fb": {
       "platform": "fb",
@@ -4066,7 +4067,8 @@
       "permalink": "https://www.facebook.com/reel/1809782196964997/",
       "checkedAt": "2026-12-04T17:00:53.767Z",
       "checks": 1,
-      "at": "2026-11-22T17:15:35.658Z"
+      "at": "2026-11-22T17:15:35.658Z",
+      "metricsAt": "2026-12-05T21:46:44.098Z"
     },
     "2026-11-22-story-hannah-prayer-shiloh-ig": {
       "platform": "ig",
@@ -4088,7 +4090,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122112300573534302",
       "checkedAt": "2026-12-04T17:00:54.878Z",
       "checks": 1,
-      "at": "2026-11-22T21:08:31.774Z"
+      "at": "2026-11-22T21:08:31.774Z",
+      "metricsAt": "2026-12-05T21:46:44.422Z"
     },
     "2026-11-22-bible-quiz-9-thanksgiving-week-tt": {
       "platform": "tt",
@@ -4102,7 +4105,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711105659860749601?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T17:00:55.333Z",
       "checks": 1,
-      "at": "2026-11-22T21:09:58.448Z"
+      "at": "2026-11-22T21:09:58.448Z",
+      "metricsAt": "2026-12-05T21:46:44.492Z"
     },
     "2026-11-22-story-empty-tomb-mary-gardener-tt": {
       "platform": "tt",
@@ -4116,7 +4120,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711150040319855904?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T17:01:18.033Z",
       "checks": 1,
-      "at": "2026-11-23T00:02:19.012Z"
+      "at": "2026-11-23T00:02:19.012Z",
+      "metricsAt": "2026-12-05T21:46:44.554Z"
     },
     "2026-11-22-story-empty-tomb-mary-gardener-fb": {
       "platform": "fb",
@@ -4130,7 +4135,8 @@
       "permalink": "https://www.facebook.com/reel/2368104830669653/",
       "checkedAt": "2026-12-04T17:01:18.313Z",
       "checks": 1,
-      "at": "2026-11-22T23:45:21.028Z"
+      "at": "2026-11-22T23:45:21.028Z",
+      "metricsAt": "2026-12-05T21:46:44.627Z"
     },
     "2026-11-22-story-empty-tomb-mary-gardener-yt": {
       "platform": "yt",
@@ -4694,10 +4700,13 @@
       "planned": "2026-11-26T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b08a3d99dc4610155b39bab",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T21:28:45.456Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122113529241534302",
+      "checkedAt": "2026-12-05T21:46:42.098Z",
+      "checks": 1,
+      "at": "2026-11-26T21:29:13.015Z"
     },
     "2026-11-26-hidden-details-6-moses-face-malchus-shoes-tt": {
       "platform": "tt",
@@ -4705,10 +4714,13 @@
       "planned": "2026-11-26T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b08a3da517d28a8a0cdc599",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T21:28:45.868Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712595340964138279?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T21:46:42.168Z",
+      "checks": 1,
+      "at": "2026-11-26T21:30:53.265Z"
     },
     "2026-11-26-story-peter-prison-rhoda-tt": {
       "platform": "tt",
@@ -4716,10 +4728,13 @@
       "planned": "2026-11-27T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b08a3da860e3591ea309202",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712634384788098337?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T21:46:42.276Z",
+      "checks": 1,
+      "at": "2026-11-27T00:02:32.420Z"
     },
     "2026-11-26-story-peter-prison-rhoda-fb": {
       "platform": "fb",
@@ -4727,10 +4742,13 @@
       "planned": "2026-11-26T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b08a3dbf8914058c4089779",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-26T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1892247078602122/",
+      "checkedAt": "2026-12-05T21:46:42.365Z",
+      "checks": 1,
+      "at": "2026-11-26T23:45:40.428Z"
     },
     "2026-11-26-story-peter-prison-rhoda-ig": {
       "platform": "ig",
@@ -4754,10 +4772,13 @@
       "planned": "2026-11-27T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b08fcd7049983dcfb84e56f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T03:48:27.224Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/FdWEQPG-dbo",
+      "checkedAt": "2026-12-05T21:46:42.439Z",
+      "checks": 1,
+      "at": "2026-11-27T03:48:31.447Z"
     },
     "2026-11-26-story-jehoshaphat-singers-battle-tt": {
       "platform": "tt",
@@ -4765,10 +4786,13 @@
       "planned": "2026-11-27T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b08fcd8776ce21276e1d9e1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T03:48:28.069Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712693060286582055?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-05T21:46:42.511Z",
+      "checks": 1,
+      "at": "2026-11-27T03:50:13.781Z"
     },
     "2026-11-26-story-jehoshaphat-singers-battle-fb": {
       "platform": "fb",
@@ -4776,10 +4800,13 @@
       "planned": "2026-11-27T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b08fcd9e94385a8fd6e9790",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T03:48:28.906Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1685221839925875/",
+      "checkedAt": "2026-12-05T21:46:42.671Z",
+      "checks": 1,
+      "at": "2026-11-27T03:48:40.490Z"
     },
     "2026-11-26-story-jehoshaphat-singers-battle-yt": {
       "platform": "yt",
@@ -4787,10 +4814,13 @@
       "planned": "2026-11-27T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b08fcd9e94385a8fd6e97bb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T03:48:29.295Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/SWd8gQbx6pQ",
+      "checkedAt": "2026-12-05T21:46:42.886Z",
+      "checks": 1,
+      "at": "2026-11-27T03:48:31.495Z"
     },
     "2026-11-27-story-paralytic-through-roof-ig": {
       "platform": "ig",
@@ -6019,6 +6049,80 @@
       "mode": "automatic",
       "dueAt": "2026-12-05T17:15:00.000Z",
       "permalink": null
+    },
+    "2026-12-05-story-esau-sells-birthright-red-pottage-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-05T21:46:38.824Z",
+      "planned": "2026-12-05T17:00:00.000Z",
+      "mediaId": "18048024194839447",
+      "permalink": "https://www.instagram.com/reel/DglRuO5h9p3/"
+    },
+    "2026-12-05-saturday-reset-faith-edition-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-05T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b14863f6f7991d6c5e6ca96",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T21:49:38.825Z",
+      "permalink": null
+    },
+    "2026-12-05-saturday-reset-faith-edition-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-05T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1486401c202fc1dc28a747",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T21:49:39.705Z",
+      "permalink": null
+    },
+    "2026-12-05-story-jesus-blesses-the-children-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-06T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1486406f7991d6c5e6cb49",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-05-story-jesus-blesses-the-children-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-05T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1486411835e1e9e9ec6cc9",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-05T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-05-story-jesus-blesses-the-children-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-06T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1486411835e1e9e9ec6cfa",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T00:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-05-story-isaiah-here-am-i-send-me-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-06T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b148641917a597feb5fd1b7",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T02:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -6306,8 +6410,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2650,
-    "resetIn": 1930274,
-    "at": "2026-12-05T13:49:48.802Z"
+    "left": 2630,
+    "resetIn": 1901660,
+    "at": "2026-12-05T21:46:42.963Z"
   }
 }
