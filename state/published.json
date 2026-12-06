@@ -4150,7 +4150,8 @@
       "permalink": "https://www.youtube.com/shorts/pelwyfngMi8",
       "checkedAt": "2026-12-04T17:01:18.785Z",
       "checks": 1,
-      "at": "2026-11-23T00:15:10.801Z"
+      "at": "2026-11-23T00:15:10.801Z",
+      "metricsAt": "2026-12-06T04:38:34.191Z"
     },
     "2026-11-22-story-empty-tomb-mary-gardener-ig": {
       "platform": "ig",
@@ -4180,7 +4181,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711188514762689824?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T17:01:19.011Z",
       "checks": 1,
-      "at": "2026-11-23T02:31:53.974Z"
+      "at": "2026-11-23T02:31:53.974Z",
+      "metricsAt": "2026-12-06T04:38:34.713Z"
     },
     "2026-11-22-story-widow-oil-jars-fb": {
       "platform": "fb",
@@ -4194,7 +4196,8 @@
       "permalink": "https://www.facebook.com/reel/1726928868796948/",
       "checkedAt": "2026-12-04T23:30:59.133Z",
       "checks": 1,
-      "at": "2026-11-23T02:15:27.079Z"
+      "at": "2026-11-23T02:15:27.079Z",
+      "metricsAt": "2026-12-06T04:38:34.830Z"
     },
     "2026-11-22-story-widow-oil-jars-yt": {
       "platform": "yt",
@@ -4208,7 +4211,8 @@
       "permalink": "https://www.youtube.com/shorts/aPMY-e5fS0M",
       "checkedAt": "2026-12-04T23:30:59.305Z",
       "checks": 1,
-      "at": "2026-11-23T02:45:07.950Z"
+      "at": "2026-11-23T02:45:07.950Z",
+      "metricsAt": "2026-12-06T04:38:34.919Z"
     },
     "2026-11-23-story-doubting-thomas-tt": {
       "platform": "tt",
@@ -4222,7 +4226,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711358956806933792?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T23:30:59.457Z",
       "checks": 1,
-      "at": "2026-11-23T13:32:21.130Z"
+      "at": "2026-11-23T13:32:21.130Z",
+      "metricsAt": "2026-12-06T04:38:35.018Z"
     },
     "2026-11-23-story-doubting-thomas-fb": {
       "platform": "fb",
@@ -4236,7 +4241,8 @@
       "permalink": "https://www.facebook.com/reel/1809561520251239/",
       "checkedAt": "2026-12-04T23:30:59.594Z",
       "checks": 1,
-      "at": "2026-11-23T13:15:25.661Z"
+      "at": "2026-11-23T13:15:25.661Z",
+      "metricsAt": "2026-12-06T04:38:35.130Z"
     },
     "2026-11-23-story-fiery-furnace-ig": {
       "platform": "ig",
@@ -4956,10 +4962,13 @@
       "planned": "2026-11-28T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b09fda2f3bfab63eab686fb",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-11-28T00:15:00.000Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-06T04:38:31.930Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-11-27-story-paul-silas-midnight-prison-tt": {
       "platform": "tt",
@@ -4967,10 +4976,13 @@
       "planned": "2026-11-28T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b09fda341454797eac8dc8d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713044017713270049?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T04:38:32.252Z",
+      "checks": 1,
+      "at": "2026-11-28T02:32:05.139Z"
     },
     "2026-11-27-story-widow-two-mites-ig": {
       "platform": "ig",
@@ -4994,10 +5006,13 @@
       "planned": "2026-11-28T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0a4fc22a2e4f66caf89ee8",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T03:54:30.060Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2269369334015081/",
+      "checkedAt": "2026-12-06T04:38:32.424Z",
+      "checks": 1,
+      "at": "2026-11-28T03:54:55.064Z"
     },
     "2026-11-27-story-paul-silas-midnight-prison-yt": {
       "platform": "yt",
@@ -5005,10 +5020,13 @@
       "planned": "2026-11-28T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b0a4fc3eada83daa6c18a01",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T03:54:30.861Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/oPDekq3TqeE",
+      "checkedAt": "2026-12-06T04:38:32.531Z",
+      "checks": 1,
+      "at": "2026-11-28T03:54:46.648Z"
     },
     "2026-11-28-story-woman-touches-hem-ig": {
       "platform": "ig",
@@ -5024,10 +5042,13 @@
       "planned": "2026-11-28T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0ad086be536564e42e466e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713214197508640039?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T04:38:32.692Z",
+      "checks": 1,
+      "at": "2026-11-28T13:31:21.728Z"
     },
     "2026-11-28-story-woman-touches-hem-fb": {
       "platform": "fb",
@@ -5035,10 +5056,13 @@
       "planned": "2026-11-28T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0ad087c6d7f1e7224329d0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1497954338902043/",
+      "checkedAt": "2026-12-06T04:38:32.793Z",
+      "checks": 1,
+      "at": "2026-11-28T13:15:16.455Z"
     },
     "2026-11-28-story-samuel-hears-god-call-tt": {
       "platform": "tt",
@@ -5046,10 +5070,13 @@
       "planned": "2026-11-28T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0ad088be536564e42e477e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713276156727856417?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T04:38:32.897Z",
+      "checks": 1,
+      "at": "2026-11-28T17:32:04.560Z"
     },
     "2026-11-28-story-samuel-hears-god-call-fb": {
       "platform": "fb",
@@ -5057,10 +5084,13 @@
       "planned": "2026-11-28T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0ad0880f9559e0ce12cb31",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1153735250743408/",
+      "checkedAt": "2026-12-06T04:38:32.998Z",
+      "checks": 1,
+      "at": "2026-11-28T17:15:44.500Z"
     },
     "2026-11-28-story-samuel-hears-god-call-ig": {
       "platform": "ig",
@@ -6467,13 +6497,18 @@
       "id": "2026-11-25-repost-story-david-spares-saul-cave-yt",
       "at": "2026-12-05T13:49:48.560Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-11-27-story-widow-two-mites-yt",
+      "at": "2026-12-06T04:38:32.252Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2614,
-    "resetIn": 1882648,
-    "at": "2026-12-06T03:03:34.788Z"
+    "left": 2606,
+    "resetIn": 1876950,
+    "at": "2026-12-06T04:38:33.091Z"
   }
 }
