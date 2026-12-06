@@ -4370,7 +4370,8 @@
       "permalink": "https://www.youtube.com/shorts/5gea_38mDZw",
       "checkedAt": "2026-12-05T04:41:55.087Z",
       "checks": 1,
-      "at": "2026-11-24T04:49:16.321Z"
+      "at": "2026-11-24T04:49:16.321Z",
+      "metricsAt": "2026-12-06T20:10:57.769Z"
     },
     "2026-11-23-story-solomon-asks-wisdom-tt": {
       "platform": "tt",
@@ -4384,7 +4385,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711595412502760737?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-05T04:41:55.201Z",
       "checks": 1,
-      "at": "2026-11-24T04:50:58.634Z"
+      "at": "2026-11-24T04:50:58.634Z",
+      "metricsAt": "2026-12-06T20:10:57.856Z"
     },
     "2026-11-23-story-solomon-asks-wisdom-fb": {
       "platform": "fb",
@@ -4398,7 +4400,8 @@
       "permalink": "https://www.facebook.com/reel/1140364552106397/",
       "checkedAt": "2026-12-05T04:41:55.282Z",
       "checks": 1,
-      "at": "2026-11-24T04:49:27.741Z"
+      "at": "2026-11-24T04:49:27.741Z",
+      "metricsAt": "2026-12-06T20:10:57.917Z"
     },
     "2026-11-23-story-solomon-asks-wisdom-yt": {
       "platform": "yt",
@@ -4412,7 +4415,8 @@
       "permalink": "https://www.youtube.com/shorts/7Ymtp0an04s",
       "checkedAt": "2026-12-05T04:41:55.399Z",
       "checks": 1,
-      "at": "2026-11-24T04:49:16.624Z"
+      "at": "2026-11-24T04:49:16.624Z",
+      "metricsAt": "2026-12-06T20:10:57.995Z"
     },
     "2026-11-25-repost-story-pentecost-tongues-of-fire-tt": {
       "platform": "tt",
@@ -4426,7 +4430,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712100980992527649?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-05T04:41:55.496Z",
       "checks": 1,
-      "at": "2026-11-25T13:32:09.421Z"
+      "at": "2026-11-25T13:32:09.421Z",
+      "metricsAt": "2026-12-06T20:10:58.080Z"
     },
     "2026-11-25-repost-story-pentecost-tongues-of-fire-fb": {
       "platform": "fb",
@@ -4440,7 +4445,8 @@
       "permalink": "https://www.facebook.com/reel/2555195825005351/",
       "checkedAt": "2026-12-05T04:41:55.614Z",
       "checks": 1,
-      "at": "2026-11-25T13:15:40.271Z"
+      "at": "2026-11-25T13:15:40.271Z",
+      "metricsAt": "2026-12-06T20:10:58.137Z"
     },
     "2026-11-25-repost-story-pentecost-tongues-of-fire-yt": {
       "platform": "yt",
@@ -5240,10 +5246,13 @@
       "planned": "2026-11-29T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0bf7336bb6589bea63e051",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713585286709529895?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T20:10:55.893Z",
+      "checks": 1,
+      "at": "2026-11-29T13:31:38.516Z"
     },
     "2026-11-29-story-jairus-daughter-talitha-cumi-fb": {
       "platform": "fb",
@@ -5251,10 +5260,13 @@
       "planned": "2026-11-29T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0bf733ddde5ee10f14bcf9",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1193585456360349/",
+      "checkedAt": "2026-12-06T20:10:55.947Z",
+      "checks": 1,
+      "at": "2026-11-29T13:15:31.956Z"
     },
     "2026-11-29-story-jairus-daughter-talitha-cumi-ig": {
       "platform": "ig",
@@ -5278,10 +5290,13 @@
       "planned": "2026-11-29T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0c71e529c771e720c959b2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T18:44:40.614Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713666343526075687?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T20:10:56.004Z",
+      "checks": 1,
+      "at": "2026-11-29T18:46:28.340Z"
     },
     "2026-11-29-story-elijah-broom-tree-still-small-voice-fb": {
       "platform": "fb",
@@ -5289,10 +5304,13 @@
       "planned": "2026-11-29T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0c71e5ccd88670281d803d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T18:44:41.327Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2181322419426964/",
+      "checkedAt": "2026-12-06T20:10:56.065Z",
+      "checks": 1,
+      "at": "2026-11-29T18:44:53.832Z"
     },
     "2026-11-29-december-reset-faith-edition-fb": {
       "platform": "fb",
@@ -5300,10 +5318,13 @@
       "planned": "2026-11-29T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0c71e63e3c740122d7e1d4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122114407179534302",
+      "checkedAt": "2026-12-06T20:10:56.153Z",
+      "checks": 1,
+      "at": "2026-11-29T20:15:30.901Z"
     },
     "2026-11-29-december-reset-faith-edition-tt": {
       "platform": "tt",
@@ -5311,10 +5332,13 @@
       "planned": "2026-11-29T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0c71e6f3fb62025659301d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713693433302469921?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T20:10:56.214Z",
+      "checks": 1,
+      "at": "2026-11-29T20:32:06.880Z"
     },
     "2026-11-29-story-nicodemus-born-again-night-ig": {
       "platform": "ig",
@@ -5330,10 +5354,13 @@
       "planned": "2026-11-30T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b0cc879f3fb6202568201cb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T00:54:04.511Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713761490364271911?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T20:10:56.271Z",
+      "checks": 1,
+      "at": "2026-11-30T00:56:01.919Z"
     },
     "2026-11-29-story-nicodemus-born-again-night-fb": {
       "platform": "fb",
@@ -5341,10 +5368,13 @@
       "planned": "2026-11-29T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b0cc8793e3c7401220095b9",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T00:54:05.567Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1178235497988840/",
+      "checkedAt": "2026-12-06T20:10:56.341Z",
+      "checks": 1,
+      "at": "2026-11-30T00:54:27.509Z"
     },
     "2026-11-29-story-nicodemus-born-again-night-yt": {
       "platform": "yt",
@@ -6275,6 +6305,80 @@
       "mode": "automatic",
       "dueAt": "2026-12-06T13:15:00.000Z",
       "permalink": null
+    },
+    "2026-12-06-story-rahab-scarlet-cord-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-06T20:10:52.719Z",
+      "planned": "2026-12-06T17:00:00.000Z",
+      "mediaId": "17984030409155267",
+      "permalink": "https://www.instagram.com/reel/DgnrhZWvGTh/"
+    },
+    "2026-12-06-story-rahab-scarlet-cord-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-06T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b15c14d0b3f568c37d9ea7e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T20:13:52.719Z",
+      "permalink": null
+    },
+    "2026-12-06-story-rahab-scarlet-cord-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-06T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b15c14d53f3e69d92ea2188",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T20:13:53.353Z",
+      "permalink": null
+    },
+    "2026-12-06-bible-quiz-12-cleopas-uzziah-hagar-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-06T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b15c14e0b3f568c37d9eabb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-06-bible-quiz-12-cleopas-uzziah-hagar-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-06T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b15c14e584d9bf481f671fc",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T20:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-07T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b15c14f0b3f568c37d9eb44",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-07T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-06T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b15c14fb623788d98d6a37b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T23:45:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -6572,8 +6676,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2590,
-    "resetIn": 1846773,
-    "at": "2026-12-06T13:01:29.952Z"
+    "left": 2570,
+    "resetIn": 1821006,
+    "at": "2026-12-06T20:10:56.409Z"
   }
 }
