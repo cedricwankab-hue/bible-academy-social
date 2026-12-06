@@ -4264,7 +4264,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711490155537878304?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T23:30:59.737Z",
       "checks": 1,
-      "at": "2026-11-23T22:00:57.131Z"
+      "at": "2026-11-23T22:00:57.131Z",
+      "metricsAt": "2026-12-06T13:01:33.546Z"
     },
     "2026-11-23-story-fiery-furnace-fb": {
       "platform": "fb",
@@ -4278,7 +4279,8 @@
       "permalink": "https://www.facebook.com/reel/2121665981809694/",
       "checkedAt": "2026-12-04T23:30:59.894Z",
       "checks": 1,
-      "at": "2026-11-23T22:00:17.470Z"
+      "at": "2026-11-23T22:00:17.470Z",
+      "metricsAt": "2026-12-06T13:01:33.899Z"
     },
     "2026-11-23-thanksgiving-week-arc-fb": {
       "platform": "fb",
@@ -4292,7 +4294,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122112627453534302",
       "checkedAt": "2026-12-04T23:31:00.035Z",
       "checks": 1,
-      "at": "2026-11-23T22:00:19.018Z"
+      "at": "2026-11-23T22:00:19.018Z",
+      "metricsAt": "2026-12-06T13:01:34.067Z"
     },
     "2026-11-23-thanksgiving-week-arc-tt": {
       "platform": "tt",
@@ -4306,7 +4309,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711490086684085536?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-04T23:31:00.654Z",
       "checks": 1,
-      "at": "2026-11-23T22:02:15.922Z"
+      "at": "2026-11-23T22:02:15.922Z",
+      "metricsAt": "2026-12-06T13:01:34.216Z"
     },
     "2026-11-23-story-ascension-tt": {
       "platform": "tt",
@@ -4320,7 +4324,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7711521129772404001?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-05T04:41:54.908Z",
       "checks": 1,
-      "at": "2026-11-24T00:02:16.565Z"
+      "at": "2026-11-24T00:02:16.565Z",
+      "metricsAt": "2026-12-06T13:01:34.376Z"
     },
     "2026-11-23-story-ascension-fb": {
       "platform": "fb",
@@ -4334,7 +4339,8 @@
       "permalink": "https://www.facebook.com/reel/2237099807684857/",
       "checkedAt": "2026-12-05T04:41:55.005Z",
       "checks": 1,
-      "at": "2026-11-23T23:45:25.164Z"
+      "at": "2026-11-23T23:45:25.164Z",
+      "metricsAt": "2026-12-06T13:01:34.575Z"
     },
     "2026-11-23-story-ascension-ig": {
       "platform": "ig",
@@ -5106,10 +5112,13 @@
       "planned": "2026-11-28T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0b3e1d5e276ead9fd1bf22",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T20:51:29.153Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122114128323534302",
+      "checkedAt": "2026-12-06T13:01:28.769Z",
+      "checks": 1,
+      "at": "2026-11-28T20:51:44.254Z"
     },
     "2026-11-28-bible-quiz-10-roof-midwives-mites-tt": {
       "platform": "tt",
@@ -5117,10 +5126,13 @@
       "planned": "2026-11-28T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0b3e1e64285fb3373721d1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T20:51:29.653Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713327845648485665?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T13:01:28.943Z",
+      "checks": 1,
+      "at": "2026-11-28T20:53:13.185Z"
     },
     "2026-11-28-story-transfiguration-mountain-tt": {
       "platform": "tt",
@@ -5128,10 +5140,13 @@
       "planned": "2026-11-29T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b0b3e1f6deb644351da5a6b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713376528188312865?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T13:01:29.060Z",
+      "checks": 1,
+      "at": "2026-11-29T00:01:36.499Z"
     },
     "2026-11-28-story-transfiguration-mountain-fb": {
       "platform": "fb",
@@ -5139,10 +5154,13 @@
       "planned": "2026-11-28T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b0b3e1f5d4376bde3d90981",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1135562069254030/",
+      "checkedAt": "2026-12-06T13:01:29.208Z",
+      "checks": 1,
+      "at": "2026-11-28T23:45:20.328Z"
     },
     "2026-11-28-story-transfiguration-mountain-yt": {
       "platform": "yt",
@@ -5150,10 +5168,13 @@
       "planned": "2026-11-29T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0b3e1f64285fb33737220b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T00:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/Tfn8GoLXY_Q",
+      "checkedAt": "2026-12-06T13:01:29.359Z",
+      "checks": 1,
+      "at": "2026-11-29T00:15:10.155Z"
     },
     "2026-11-28-story-transfiguration-mountain-ig": {
       "platform": "ig",
@@ -5177,10 +5198,13 @@
       "planned": "2026-11-29T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0b87561a50ad405085a6c0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713415064996433191?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T13:01:29.482Z",
+      "checks": 1,
+      "at": "2026-11-29T02:31:48.314Z"
     },
     "2026-11-28-story-eutychus-window-fb": {
       "platform": "fb",
@@ -5188,10 +5212,13 @@
       "planned": "2026-11-29T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0b8757c2c05b6cf4bc4ce3",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-29T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1429747639140581/",
+      "checkedAt": "2026-12-06T13:01:29.608Z",
+      "checks": 1,
+      "at": "2026-11-29T02:15:15.434Z"
     },
     "2026-11-28-story-eutychus-window-yt": {
       "platform": "yt",
@@ -5199,10 +5226,13 @@
       "planned": "2026-11-29T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b0b87575e276ead9fef675a",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-11-29T02:45:00.000Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-06T13:01:29.800Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-11-29-story-jairus-daughter-talitha-cumi-tt": {
       "platform": "tt",
@@ -6215,6 +6245,36 @@
       "mode": "automatic",
       "dueAt": "2026-12-06T03:06:33.236Z",
       "permalink": null
+    },
+    "2026-12-06-story-leper-if-thou-wilt-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-06T13:01:27.211Z",
+      "planned": "2026-12-06T13:00:00.000Z",
+      "mediaId": "18132037940479608",
+      "permalink": "https://www.instagram.com/reel/Dgm6Y4JTv-a/"
+    },
+    "2026-12-06-story-leper-if-thou-wilt-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-06T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b155ca78f3fff7d72f403fa",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T13:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-06-story-leper-if-thou-wilt-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-06T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b155ca88f3fff7d72f4044e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T13:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -6502,13 +6562,18 @@
       "id": "2026-11-27-story-widow-two-mites-yt",
       "at": "2026-12-06T04:38:32.252Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-11-28-story-eutychus-window-yt",
+      "at": "2026-12-06T13:01:29.952Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2606,
-    "resetIn": 1876950,
-    "at": "2026-12-06T04:38:33.091Z"
+    "left": 2590,
+    "resetIn": 1846773,
+    "at": "2026-12-06T13:01:29.952Z"
   }
 }
