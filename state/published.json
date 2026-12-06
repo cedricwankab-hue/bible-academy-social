@@ -4836,10 +4836,13 @@
       "planned": "2026-11-27T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0981d71fd46e62e747b65e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712843134249569569?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T03:03:33.610Z",
+      "checks": 1,
+      "at": "2026-11-27T13:32:15.851Z"
     },
     "2026-11-27-story-paralytic-through-roof-fb": {
       "platform": "fb",
@@ -4847,10 +4850,13 @@
       "planned": "2026-11-27T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0981d7049983dcfbc043aa",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T13:15:55.198Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1192344950131703/",
+      "checkedAt": "2026-12-06T03:03:33.780Z",
+      "checks": 1,
+      "at": "2026-11-27T13:16:14.861Z"
     },
     "2026-11-27-story-baby-moses-basket-tt": {
       "platform": "tt",
@@ -4858,10 +4864,13 @@
       "planned": "2026-11-27T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0981d8e94385a8fda86e60",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712905064473431335?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T03:03:33.919Z",
+      "checks": 1,
+      "at": "2026-11-27T17:31:40.605Z"
     },
     "2026-11-27-story-baby-moses-basket-fb": {
       "platform": "fb",
@@ -4869,10 +4878,13 @@
       "planned": "2026-11-27T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0981d8062ed764a819394a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1000834406422547/",
+      "checkedAt": "2026-12-06T03:03:34.049Z",
+      "checks": 1,
+      "at": "2026-11-27T17:15:53.624Z"
     },
     "2026-11-27-story-baby-moses-basket-ig": {
       "platform": "ig",
@@ -4888,10 +4900,13 @@
       "planned": "2026-11-27T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b09fd9ff3bfab63eab682f2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T22:04:02.091Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122113844949534302",
+      "checkedAt": "2026-12-06T03:03:34.195Z",
+      "checks": 1,
+      "at": "2026-11-27T22:04:27.190Z"
     },
     "2026-11-27-black-friday-cant-buy-tt": {
       "platform": "tt",
@@ -4899,10 +4914,13 @@
       "planned": "2026-11-27T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b09fda0c02ca0988abb53aa",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T22:04:03.524Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712975509021379879?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T03:03:34.350Z",
+      "checks": 1,
+      "at": "2026-11-27T22:05:58.536Z"
     },
     "2026-11-27-story-widow-two-mites-tt": {
       "platform": "tt",
@@ -4910,10 +4928,13 @@
       "planned": "2026-11-28T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b09fda1277f27038a40e3a9",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-28T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713005444670688545?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-06T03:03:34.490Z",
+      "checks": 1,
+      "at": "2026-11-28T00:03:01.272Z"
     },
     "2026-11-27-story-widow-two-mites-fb": {
       "platform": "fb",
@@ -4921,10 +4942,13 @@
       "planned": "2026-11-27T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b09fda241454797eac8db0a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-27T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/4704873569755982/",
+      "checkedAt": "2026-12-06T03:03:34.627Z",
+      "checks": 1,
+      "at": "2026-11-27T23:45:21.653Z"
     },
     "2026-11-27-story-widow-two-mites-yt": {
       "platform": "yt",
@@ -6123,6 +6147,44 @@
       "mode": "automatic",
       "dueAt": "2026-12-06T02:30:00.000Z",
       "permalink": null
+    },
+    "2026-12-05-story-jesus-blesses-the-children-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-06T03:02:41.633Z",
+      "planned": "2026-12-05T23:30:00.000Z",
+      "mediaId": "17933208561182894",
+      "permalink": "https://www.instagram.com/reel/Dgl148aRoXB/"
+    },
+    "2026-12-05-story-isaiah-here-am-i-send-me-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-06T03:03:32.615Z",
+      "planned": "2026-12-06T02:00:00.000Z",
+      "mediaId": "18202118497389714",
+      "permalink": "https://www.instagram.com/reel/Dgl19jqBl1y/"
+    },
+    "2026-12-05-story-isaiah-here-am-i-send-me-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-06T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b14d0851835e1e9e90e1cf0",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T03:06:32.616Z",
+      "permalink": null
+    },
+    "2026-12-05-story-isaiah-here-am-i-send-me-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-06T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b14d085b4760ec00e3d2771",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-06T03:06:33.236Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -6410,8 +6472,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2630,
-    "resetIn": 1901660,
-    "at": "2026-12-05T21:46:42.963Z"
+    "left": 2614,
+    "resetIn": 1882648,
+    "at": "2026-12-06T03:03:34.788Z"
   }
 }
