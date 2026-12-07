@@ -5382,10 +5382,13 @@
       "planned": "2026-11-30T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0cc87a3e3c740122009601",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T00:54:06.005Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/_eZZu6F7v0I",
+      "checkedAt": "2026-12-07T02:01:05.802Z",
+      "checks": 1,
+      "at": "2026-11-30T00:54:16.737Z"
     },
     "2026-11-29-story-paul-shipwreck-malta-tt": {
       "platform": "tt",
@@ -5393,10 +5396,13 @@
       "planned": "2026-11-30T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0cc87bf3fb6202568202c2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713786220630822177?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-07T02:01:05.969Z",
+      "checks": 1,
+      "at": "2026-11-30T02:32:05.714Z"
     },
     "2026-11-29-story-paul-shipwreck-malta-fb": {
       "platform": "fb",
@@ -5404,10 +5410,13 @@
       "planned": "2026-11-30T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0cc87b3e3c740122009658",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1698075541753872/",
+      "checkedAt": "2026-12-07T02:01:06.102Z",
+      "checks": 1,
+      "at": "2026-11-30T02:15:27.280Z"
     },
     "2026-11-29-story-paul-shipwreck-malta-yt": {
       "platform": "yt",
@@ -5415,10 +5424,13 @@
       "planned": "2026-11-30T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b0cc87b29c771e720f28aad",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/KbrwNh3aVEQ",
+      "checkedAt": "2026-12-07T02:01:06.235Z",
+      "checks": 1,
+      "at": "2026-11-30T02:45:04.079Z"
     },
     "2026-11-29-story-paul-shipwreck-malta-ig": {
       "platform": "ig",
@@ -5434,10 +5446,13 @@
       "planned": "2026-11-30T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0d42d011708d9fc899a699",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713956508140129569?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-07T02:01:06.372Z",
+      "checks": 1,
+      "at": "2026-11-30T13:31:51.677Z"
     },
     "2026-11-30-story-centurion-speak-the-word-fb": {
       "platform": "fb",
@@ -5445,10 +5460,13 @@
       "planned": "2026-11-30T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0d42d15f81e331a996cc13",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1763295178087149/",
+      "checkedAt": "2026-12-07T02:01:06.499Z",
+      "checks": 1,
+      "at": "2026-11-30T13:15:49.534Z"
     },
     "2026-11-30-story-water-from-the-rock-horeb-ig": {
       "platform": "ig",
@@ -5472,10 +5490,13 @@
       "planned": "2026-11-30T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0e073928d82d57f69d2f50",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T23:34:05.230Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7714111983804632359?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-07T02:01:06.631Z",
+      "checks": 1,
+      "at": "2026-11-30T23:35:58.690Z"
     },
     "2026-11-30-story-water-from-the-rock-horeb-fb": {
       "platform": "fb",
@@ -5483,10 +5504,13 @@
       "planned": "2026-11-30T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0e073a28d82d57f69d2f8e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-11-30T23:34:05.942Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1171984042001226/",
+      "checkedAt": "2026-12-07T02:01:06.797Z",
+      "checks": 1,
+      "at": "2026-11-30T23:34:25.829Z"
     },
     "2026-11-30-hidden-details-7-sun-shadow-almonds-fb": {
       "platform": "fb",
@@ -6379,6 +6403,66 @@
       "mode": "automatic",
       "dueAt": "2026-12-06T23:45:00.000Z",
       "permalink": null
+    },
+    "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-07T01:53:39.930Z",
+      "planned": "2026-12-06T23:30:00.000Z",
+      "mediaId": "18122336852286152",
+      "permalink": "https://www.instagram.com/reel/DgoSv6iRoFr/"
+    },
+    "2026-12-06-story-hezekiah-fifteen-years-shadow-back-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-07T02:01:03.533Z",
+      "planned": "2026-12-07T02:00:00.000Z",
+      "mediaId": "18112216925369041",
+      "permalink": "https://www.instagram.com/reel/DgoTnRRBhrX/"
+    },
+    "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-07T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b161360c54b0ff2c973dd5f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-07T02:04:03.534Z",
+      "permalink": null
+    },
+    "2026-12-06-story-hezekiah-fifteen-years-shadow-back-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-07T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b161360c54b0ff2c973dde4",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-07T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-06-story-hezekiah-fifteen-years-shadow-back-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-07T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1613611a952c2c383ce2e2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-07T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-06-story-hezekiah-fifteen-years-shadow-back-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-07T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1613611a952c2c383ce319",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-07T02:45:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -6676,8 +6760,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2570,
-    "resetIn": 1821006,
-    "at": "2026-12-06T20:10:56.409Z"
+    "left": 2552,
+    "resetIn": 1799996,
+    "at": "2026-12-07T02:01:06.929Z"
   }
 }
