@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T04:44:44.217Z",
+  "at": "2026-12-07T11:08:02.256Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -3399,13 +3399,13 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-06T13:01:27.211Z",
-      "views": 39,
-      "reach": 37,
+      "views": 68,
+      "reach": 63,
       "saved": 1,
       "shares": 0,
-      "likes": 2,
+      "likes": 4,
       "comments": 0,
-      "total_interactions": 4
+      "total_interactions": 6
     },
     "2026-11-23-story-ascension-yt": {
       "platform": "yt",
@@ -3479,13 +3479,13 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-06T20:10:52.719Z",
-      "views": 30,
-      "reach": 29,
+      "views": 59,
+      "reach": 53,
       "saved": 0,
       "shares": 0,
-      "likes": 1,
+      "likes": 4,
       "comments": 0,
-      "total_interactions": 1
+      "total_interactions": 4
     },
     "2026-11-25-repost-story-pentecost-tongues-of-fire-yt": {
       "platform": "yt",
@@ -3559,8 +3559,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-07T01:53:39.930Z",
-      "views": 9,
-      "reach": 7,
+      "views": 16,
+      "reach": 12,
       "saved": 0,
       "shares": 0,
       "likes": 1,
@@ -3571,13 +3571,88 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-07T02:01:03.533Z",
-      "views": 4,
-      "reach": 3,
+      "views": 13,
+      "reach": 10,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0
+    },
+    "2026-11-25-repost-story-saul-damascus-road-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-26T00:02:22.414Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 1.67,
+      "views": 240,
+      "shares": 0,
+      "reach": 218,
+      "totalTimeWatched": 11.17,
+      "averageTimeWatched": 2.6
+    },
+    "2026-11-25-repost-story-saul-damascus-road-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-26T02:56:41.052Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 220,
+      "reach": 193,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-25-repost-story-david-spares-saul-cave-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-26T02:58:13.541Z",
+      "reactions": 5,
+      "comments": 0,
+      "engagementRate": 2.56,
+      "views": 195,
+      "shares": 0,
+      "reach": 194,
+      "totalTimeWatched": 13.92,
+      "averageTimeWatched": 3.96
+    },
+    "2026-11-25-repost-story-david-spares-saul-cave-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-26T02:56:40.964Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 208,
+      "reach": 196,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-26-story-ten-lepers-one-returned-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-26T13:32:13.499Z",
+      "reactions": 6,
+      "comments": 0,
+      "engagementRate": 5,
+      "views": 160,
+      "shares": 2,
+      "reach": 160,
+      "totalTimeWatched": 9.03,
+      "averageTimeWatched": 2.96
+    },
+    "2026-11-26-story-ten-lepers-one-returned-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-26T13:15:25.706Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0,
+      "clicks": 0
     }
   }
 }

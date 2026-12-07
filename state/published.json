@@ -4558,7 +4558,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712263405289131297?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-05T04:43:20.881Z",
       "checks": 1,
-      "at": "2026-11-26T00:02:22.414Z"
+      "at": "2026-11-26T00:02:22.414Z",
+      "metricsAt": "2026-12-07T11:08:03.602Z"
     },
     "2026-11-25-repost-story-saul-damascus-road-ig": {
       "platform": "ig",
@@ -4588,7 +4589,8 @@
       "permalink": "https://www.facebook.com/reel/1625642992096729/",
       "checkedAt": "2026-12-05T04:43:20.990Z",
       "checks": 1,
-      "at": "2026-11-26T02:56:41.052Z"
+      "at": "2026-11-26T02:56:41.052Z",
+      "metricsAt": "2026-12-07T11:08:04.227Z"
     },
     "2026-11-25-repost-story-saul-damascus-road-yt": {
       "platform": "yt",
@@ -4616,7 +4618,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712308574151527713?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-05T13:49:48.395Z",
       "checks": 1,
-      "at": "2026-11-26T02:58:13.541Z"
+      "at": "2026-11-26T02:58:13.541Z",
+      "metricsAt": "2026-12-07T11:08:04.326Z"
     },
     "2026-11-25-repost-story-david-spares-saul-cave-fb": {
       "platform": "fb",
@@ -4630,7 +4633,8 @@
       "permalink": "https://www.facebook.com/reel/1135741662705138/",
       "checkedAt": "2026-12-05T13:49:48.452Z",
       "checks": 1,
-      "at": "2026-11-26T02:56:40.964Z"
+      "at": "2026-11-26T02:56:40.964Z",
+      "metricsAt": "2026-12-07T11:08:04.423Z"
     },
     "2026-11-25-repost-story-david-spares-saul-cave-yt": {
       "platform": "yt",
@@ -4666,7 +4670,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712472047288356129?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-05T13:49:48.560Z",
       "checks": 1,
-      "at": "2026-11-26T13:32:13.499Z"
+      "at": "2026-11-26T13:32:13.499Z",
+      "metricsAt": "2026-12-07T11:08:04.857Z"
     },
     "2026-11-26-story-ten-lepers-one-returned-fb": {
       "platform": "fb",
@@ -4680,7 +4685,8 @@
       "permalink": "https://www.facebook.com/reel/1137133225906359/",
       "checkedAt": "2026-12-05T13:49:48.616Z",
       "checks": 1,
-      "at": "2026-11-26T13:15:25.706Z"
+      "at": "2026-11-26T13:15:25.706Z",
+      "metricsAt": "2026-12-07T11:08:04.961Z"
     },
     "2026-11-26-story-elisha-chariots-of-fire-ig": {
       "platform": "ig",
@@ -5644,10 +5650,13 @@
       "planned": "2026-12-01T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0eb0c5f3c41a3c11156b1f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-01T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7714327431422774561?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-07T11:08:00.942Z",
+      "checks": 1,
+      "at": "2026-12-01T13:31:59.299Z"
     },
     "2026-12-01-story-lost-sheep-ninety-nine-fb": {
       "platform": "fb",
@@ -5655,10 +5664,13 @@
       "planned": "2026-12-01T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0eb0c5a534b9f435dec09f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-01T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2062515401374990/",
+      "checkedAt": "2026-12-07T11:08:01.060Z",
+      "checks": 1,
+      "at": "2026-12-01T13:15:43.398Z"
     },
     "2026-12-01-story-martha-mary-one-thing-needful-ig": {
       "platform": "ig",
@@ -5682,10 +5694,13 @@
       "planned": "2026-12-02T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b0fa394f77e1a4f4ab01662",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-02T04:53:27.770Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7714565264389557543?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-07T11:08:01.153Z",
+      "checks": 1,
+      "at": "2026-12-02T04:55:13.687Z"
     },
     "2026-12-01-story-martha-mary-one-thing-needful-fb": {
       "platform": "fb",
@@ -5693,10 +5708,13 @@
       "planned": "2026-12-01T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b0fa3944d8d8b8a73648407",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-02T04:53:28.278Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/978731758373296/",
+      "checkedAt": "2026-12-07T11:08:01.248Z",
+      "checks": 1,
+      "at": "2026-12-02T04:53:41.908Z"
     },
     "2026-12-01-story-martha-mary-one-thing-needful-yt": {
       "platform": "yt",
@@ -5704,10 +5722,13 @@
       "planned": "2026-12-02T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0fa394a547c92df840edab",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-02T04:53:28.602Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/watch?v=vO4CN1N_azc",
+      "checkedAt": "2026-12-07T11:08:01.369Z",
+      "checks": 1,
+      "at": "2026-12-02T04:53:31.518Z"
     },
     "2026-12-01-story-philip-ethiopian-chariot-tt": {
       "platform": "tt",
@@ -5715,10 +5736,13 @@
       "planned": "2026-12-02T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b0fa395c64318af526b2705",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-02T04:53:28.940Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7714565219154021665?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-07T11:08:01.480Z",
+      "checks": 1,
+      "at": "2026-12-02T04:55:13.575Z"
     },
     "2026-12-01-story-philip-ethiopian-chariot-fb": {
       "platform": "fb",
@@ -5726,10 +5750,13 @@
       "planned": "2026-12-02T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b0fa3954d8d8b8a7364845c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-02T04:53:29.496Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2655051194968850/",
+      "checkedAt": "2026-12-07T11:08:01.608Z",
+      "checks": 1,
+      "at": "2026-12-02T04:53:42.006Z"
     },
     "2026-12-01-story-philip-ethiopian-chariot-yt": {
       "platform": "yt",
@@ -5737,10 +5764,13 @@
       "planned": "2026-12-02T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b0fa396a547c92df840ee02",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-02T04:53:29.837Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/watch?v=23qZcwZtRpo",
+      "checkedAt": "2026-12-07T11:08:01.710Z",
+      "checks": 1,
+      "at": "2026-12-02T04:53:31.824Z"
     },
     "2026-12-02-story-pool-of-bethesda-38-years-tt": {
       "platform": "tt",
@@ -6493,6 +6523,28 @@
       "mode": "automatic",
       "dueAt": "2026-12-07T02:45:00.000Z",
       "permalink": null
+    },
+    "2026-12-07-story-withered-hand-stretch-forth-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-07T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1693900215682ff0b52ab3",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-07T13:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-07-story-withered-hand-stretch-forth-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-07T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1693907efd394917f5806a",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-07T13:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -6790,8 +6842,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2544,
-    "resetIn": 1790179,
-    "at": "2026-12-07T04:44:43.716Z"
+    "left": 2528,
+    "resetIn": 1767181,
+    "at": "2026-12-07T11:08:01.896Z"
   }
 }
