@@ -4814,7 +4814,8 @@
       "permalink": "https://www.youtube.com/shorts/FdWEQPG-dbo",
       "checkedAt": "2026-12-05T21:46:42.439Z",
       "checks": 1,
-      "at": "2026-11-27T03:48:31.447Z"
+      "at": "2026-11-27T03:48:31.447Z",
+      "metricsAt": "2026-12-08T11:18:37.516Z"
     },
     "2026-11-26-story-jehoshaphat-singers-battle-tt": {
       "platform": "tt",
@@ -4828,7 +4829,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712693060286582055?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-05T21:46:42.511Z",
       "checks": 1,
-      "at": "2026-11-27T03:50:13.781Z"
+      "at": "2026-11-27T03:50:13.781Z",
+      "metricsAt": "2026-12-08T11:18:37.618Z"
     },
     "2026-11-26-story-jehoshaphat-singers-battle-fb": {
       "platform": "fb",
@@ -4842,7 +4844,8 @@
       "permalink": "https://www.facebook.com/reel/1685221839925875/",
       "checkedAt": "2026-12-05T21:46:42.671Z",
       "checks": 1,
-      "at": "2026-11-27T03:48:40.490Z"
+      "at": "2026-11-27T03:48:40.490Z",
+      "metricsAt": "2026-12-08T11:18:37.714Z"
     },
     "2026-11-26-story-jehoshaphat-singers-battle-yt": {
       "platform": "yt",
@@ -4856,7 +4859,8 @@
       "permalink": "https://www.youtube.com/shorts/SWd8gQbx6pQ",
       "checkedAt": "2026-12-05T21:46:42.886Z",
       "checks": 1,
-      "at": "2026-11-27T03:48:31.495Z"
+      "at": "2026-11-27T03:48:31.495Z",
+      "metricsAt": "2026-12-08T11:18:37.802Z"
     },
     "2026-11-27-story-paralytic-through-roof-ig": {
       "platform": "ig",
@@ -4878,7 +4882,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712843134249569569?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T03:03:33.610Z",
       "checks": 1,
-      "at": "2026-11-27T13:32:15.851Z"
+      "at": "2026-11-27T13:32:15.851Z",
+      "metricsAt": "2026-12-08T11:18:38.351Z"
     },
     "2026-11-27-story-paralytic-through-roof-fb": {
       "platform": "fb",
@@ -4892,7 +4897,8 @@
       "permalink": "https://www.facebook.com/reel/1192344950131703/",
       "checkedAt": "2026-12-06T03:03:33.780Z",
       "checks": 1,
-      "at": "2026-11-27T13:16:14.861Z"
+      "at": "2026-11-27T13:16:14.861Z",
+      "metricsAt": "2026-12-08T11:18:38.437Z"
     },
     "2026-11-27-story-baby-moses-basket-tt": {
       "platform": "tt",
@@ -6048,10 +6054,13 @@
       "planned": "2026-12-04T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b1245b3714919c4a86bc0ed",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T04:49:43.431Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715306401098239271?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-08T11:18:31.978Z",
+      "checks": 1,
+      "at": "2026-12-04T04:51:28.716Z"
     },
     "2026-12-03-story-tabitha-arise-joppa-yt": {
       "platform": "yt",
@@ -6059,10 +6068,13 @@
       "planned": "2026-12-04T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b1245b32171fcbd6b0f2a62",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T04:49:43.772Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/3dZOruSebfg",
+      "checkedAt": "2026-12-08T11:18:32.080Z",
+      "checks": 1,
+      "at": "2026-12-04T04:49:46.827Z"
     },
     "2026-12-04-story-widow-of-nain-young-man-arise-ig": {
       "platform": "ig",
@@ -6086,10 +6098,13 @@
       "planned": "2026-12-04T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b12f1b72676ba864e8a797e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T17:03:36.721Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1155704810180708/",
+      "checkedAt": "2026-12-08T11:18:32.190Z",
+      "checks": 1,
+      "at": "2026-12-04T17:11:13.186Z"
     },
     "2026-12-04-story-widow-of-nain-young-man-arise-tt": {
       "platform": "tt",
@@ -6097,10 +6112,13 @@
       "planned": "2026-12-04T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b12f1b804744c7a5f264bef",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T17:03:39.652Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715497581043928353?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-08T11:18:32.290Z",
+      "checks": 1,
+      "at": "2026-12-04T17:12:47.993Z"
     },
     "2026-12-04-repost-story-elisha-axe-head-floats-fb": {
       "platform": "fb",
@@ -6108,10 +6126,13 @@
       "planned": "2026-12-04T15:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b12f1ba04744c7a5f264dea",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T17:03:41.062Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1151171024288488/",
+      "checkedAt": "2026-12-08T11:18:32.545Z",
+      "checks": 1,
+      "at": "2026-12-04T17:11:08.740Z"
     },
     "2026-12-04-repost-story-elisha-axe-head-floats-tt": {
       "platform": "tt",
@@ -6119,10 +6140,13 @@
       "planned": "2026-12-04T15:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b12f1bc04744c7a5f264fa7",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T17:03:42.873Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715497592486071591?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-08T11:18:32.651Z",
+      "checks": 1,
+      "at": "2026-12-04T17:11:56.837Z"
     },
     "2026-12-04-story-hagar-thou-god-seest-me-fb": {
       "platform": "fb",
@@ -6130,10 +6154,13 @@
       "planned": "2026-12-04T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b12f1be2676ba864e8a8117",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1876905627087061/",
+      "checkedAt": "2026-12-08T11:18:32.826Z",
+      "checks": 1,
+      "at": "2026-12-04T17:15:38.259Z"
     },
     "2026-12-04-story-hagar-thou-god-seest-me-tt": {
       "platform": "tt",
@@ -6141,10 +6168,13 @@
       "planned": "2026-12-04T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b12f1c31481c5040f3cceb0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715502585876139297?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-08T11:18:33.341Z",
+      "checks": 1,
+      "at": "2026-12-04T17:32:35.235Z"
     },
     "2026-12-04-story-coin-in-the-fish-mouth-ig": {
       "platform": "ig",
@@ -6703,59 +6733,31 @@
       "mode": "automatic",
       "dueAt": "2026-12-08T05:07:14.689Z",
       "permalink": null
+    },
+    "2026-12-08-repost-story-manna-bread-from-heaven-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-08T15:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b17e7878962363c25053117",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-08T15:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-08-repost-story-manna-bread-from-heaven-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-08T15:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b17e7872ad9763be73883f9",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-08T15:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
-    {
-      "id": "2026-11-06-winter-arc-train-your-soul-fb",
-      "at": "2026-11-06T17:15:43.545Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-winter-arc-train-your-soul-tt",
-      "at": "2026-11-06T17:15:43.653Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-jonathan-armorbearer-1-samuel-14-fb",
-      "at": "2026-11-06T22:15:40.330Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-jonathan-armorbearer-1-samuel-14-tt",
-      "at": "2026-11-06T22:15:40.453Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-winter-arc-train-your-soul-fb",
-      "at": "2026-11-06T22:15:40.574Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-winter-arc-train-your-soul-tt",
-      "at": "2026-11-06T22:15:40.679Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-countdown-ehud-left-handed-tt",
-      "at": "2026-11-06T22:15:40.796Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-countdown-ehud-left-handed-fb",
-      "at": "2026-11-06T22:15:40.901Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-winter-arc-train-your-soul-fb",
-      "at": "2026-11-07T02:14:03.454Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-winter-arc-train-your-soul-tt",
-      "at": "2026-11-07T02:14:03.514Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
     {
       "id": "2026-11-06-countdown-ehud-left-handed-tt",
       "at": "2026-11-07T02:14:03.565Z",
@@ -6995,13 +6997,23 @@
       "id": "2026-11-28-story-eutychus-window-yt",
       "at": "2026-12-06T13:01:29.952Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-12-08-story-rich-young-man-one-thing-thou-lackest-tt",
+      "at": "2026-12-08T11:18:30.883Z",
+      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
+    },
+    {
+      "id": "2026-12-08-story-rich-young-man-one-thing-thou-lackest-fb",
+      "at": "2026-12-08T11:18:31.004Z",
+      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2492,
-    "resetIn": 1702607,
-    "at": "2026-12-08T05:04:15.688Z"
+    "left": 2480,
+    "resetIn": 1680149,
+    "at": "2026-12-08T11:18:33.568Z"
   }
 }

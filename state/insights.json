@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T00:33:09.659Z",
+  "at": "2026-12-08T11:18:33.890Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -3733,8 +3733,88 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-08T00:33:04.604Z",
-      "views": 0,
-      "reach": 0,
+      "views": 9,
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-11-26-story-peter-prison-rhoda-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-11-27T03:48:31.447Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 6.67,
+      "views": 15
+    },
+    "2026-11-26-story-jehoshaphat-singers-battle-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-27T03:50:13.781Z",
+      "reactions": 5,
+      "comments": 0,
+      "engagementRate": 2.63,
+      "views": 190,
+      "shares": 0,
+      "reach": 183,
+      "totalTimeWatched": 9.42,
+      "averageTimeWatched": 2.7
+    },
+    "2026-11-26-story-jehoshaphat-singers-battle-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-27T03:48:40.490Z",
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 2.33,
+      "impressions": 129,
+      "reach": 117,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-26-story-jehoshaphat-singers-battle-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-11-27T03:48:31.495Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 18.18,
+      "views": 11
+    },
+    "2026-11-27-story-paralytic-through-roof-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-27T13:32:15.851Z",
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 1.94,
+      "views": 155,
+      "shares": 0,
+      "reach": 147,
+      "totalTimeWatched": 11.82,
+      "averageTimeWatched": 4.25
+    },
+    "2026-11-27-story-paralytic-through-roof-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-27T13:16:14.861Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 190,
+      "reach": 181,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-07-story-moses-hands-held-up-amalek-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-08T05:04:12.998Z",
+      "views": 2,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "likes": 0,
