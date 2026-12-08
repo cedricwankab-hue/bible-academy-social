@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T11:08:02.256Z",
+  "at": "2026-12-08T00:33:09.659Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -3399,8 +3399,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-06T13:01:27.211Z",
-      "views": 68,
-      "reach": 63,
+      "views": 76,
+      "reach": 70,
       "saved": 1,
       "shares": 0,
       "likes": 4,
@@ -3479,13 +3479,13 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-06T20:10:52.719Z",
-      "views": 59,
-      "reach": 53,
+      "views": 92,
+      "reach": 83,
       "saved": 0,
       "shares": 0,
-      "likes": 4,
+      "likes": 5,
       "comments": 0,
-      "total_interactions": 4
+      "total_interactions": 5
     },
     "2026-11-25-repost-story-pentecost-tongues-of-fire-yt": {
       "platform": "yt",
@@ -3559,20 +3559,20 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-07T01:53:39.930Z",
-      "views": 16,
-      "reach": 12,
+      "views": 19,
+      "reach": 15,
       "saved": 0,
       "shares": 0,
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
-      "total_interactions": 1
+      "total_interactions": 2
     },
     "2026-12-06-story-hezekiah-fifteen-years-shadow-back-ig": {
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-07T02:01:03.533Z",
-      "views": 13,
-      "reach": 10,
+      "views": 18,
+      "reach": 15,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -3653,6 +3653,93 @@
       "reach": 0,
       "shares": 0,
       "clicks": 0
+    },
+    "2026-11-26-story-elisha-chariots-of-fire-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-26T21:30:37.614Z",
+      "reactions": 5,
+      "comments": 0,
+      "engagementRate": 2.31,
+      "views": 216,
+      "shares": 0,
+      "reach": 206,
+      "totalTimeWatched": 7.07,
+      "averageTimeWatched": 1.8
+    },
+    "2026-11-26-story-elisha-chariots-of-fire-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-26T21:29:12.464Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.54,
+      "impressions": 185,
+      "reach": 176,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-26-hidden-details-6-moses-face-malchus-shoes-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "at": "2026-11-26T21:29:13.015Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-26-hidden-details-6-moses-face-malchus-shoes-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "at": "2026-11-26T21:30:53.265Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 136,
+      "shares": 0,
+      "reach": 136,
+      "totalTimeWatched": 4.85,
+      "averageTimeWatched": 1.94
+    },
+    "2026-11-26-story-peter-prison-rhoda-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-27T00:02:32.420Z",
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 1.61,
+      "views": 186,
+      "shares": 0,
+      "reach": 162,
+      "totalTimeWatched": 14.25,
+      "averageTimeWatched": 4.43
+    },
+    "2026-11-26-story-peter-prison-rhoda-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-26T23:45:40.428Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.87,
+      "impressions": 229,
+      "reach": 216,
+      "shares": 0,
+      "clicks": 1
+    },
+    "2026-12-07-story-nobleman-son-thy-son-liveth-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-08T00:33:04.604Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
     }
   }
 }
