@@ -4912,7 +4912,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712905064473431335?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T03:03:33.919Z",
       "checks": 1,
-      "at": "2026-11-27T17:31:40.605Z"
+      "at": "2026-11-27T17:31:40.605Z",
+      "metricsAt": "2026-12-08T23:30:25.719Z"
     },
     "2026-11-27-story-baby-moses-basket-fb": {
       "platform": "fb",
@@ -4926,7 +4927,8 @@
       "permalink": "https://www.facebook.com/reel/1000834406422547/",
       "checkedAt": "2026-12-06T03:03:34.049Z",
       "checks": 1,
-      "at": "2026-11-27T17:15:53.624Z"
+      "at": "2026-11-27T17:15:53.624Z",
+      "metricsAt": "2026-12-08T23:30:25.843Z"
     },
     "2026-11-27-story-baby-moses-basket-ig": {
       "platform": "ig",
@@ -4948,7 +4950,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122113844949534302",
       "checkedAt": "2026-12-06T03:03:34.195Z",
       "checks": 1,
-      "at": "2026-11-27T22:04:27.190Z"
+      "at": "2026-11-27T22:04:27.190Z",
+      "metricsAt": "2026-12-08T23:30:26.145Z"
     },
     "2026-11-27-black-friday-cant-buy-tt": {
       "platform": "tt",
@@ -4962,7 +4965,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7712975509021379879?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T03:03:34.350Z",
       "checks": 1,
-      "at": "2026-11-27T22:05:58.536Z"
+      "at": "2026-11-27T22:05:58.536Z",
+      "metricsAt": "2026-12-08T23:30:26.260Z"
     },
     "2026-11-27-story-widow-two-mites-tt": {
       "platform": "tt",
@@ -4976,7 +4980,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713005444670688545?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T03:03:34.490Z",
       "checks": 1,
-      "at": "2026-11-28T00:03:01.272Z"
+      "at": "2026-11-28T00:03:01.272Z",
+      "metricsAt": "2026-12-08T23:30:26.402Z"
     },
     "2026-11-27-story-widow-two-mites-fb": {
       "platform": "fb",
@@ -4990,7 +4995,8 @@
       "permalink": "https://www.facebook.com/reel/4704873569755982/",
       "checkedAt": "2026-12-06T03:03:34.627Z",
       "checks": 1,
-      "at": "2026-11-27T23:45:21.653Z"
+      "at": "2026-11-27T23:45:21.653Z",
+      "metricsAt": "2026-12-08T23:30:26.519Z"
     },
     "2026-11-27-story-widow-two-mites-yt": {
       "platform": "yt",
@@ -6190,10 +6196,13 @@
       "planned": "2026-12-04T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b134d2f553e4aa09ccbcd30",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T23:33:55.413Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122115974505534302",
+      "checkedAt": "2026-12-08T23:30:22.181Z",
+      "checks": 1,
+      "at": "2026-12-04T23:34:14.043Z"
     },
     "2026-12-04-hidden-details-8-peter-married-honey-serpent-tt": {
       "platform": "tt",
@@ -6201,10 +6210,13 @@
       "planned": "2026-12-04T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b134d30791eaf0af2312aeb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T23:33:55.985Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715596220080721185?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-08T23:30:22.338Z",
+      "checks": 1,
+      "at": "2026-12-04T23:35:44.263Z"
     },
     "2026-12-04-story-coin-in-the-fish-mouth-fb": {
       "platform": "fb",
@@ -6212,10 +6224,13 @@
       "planned": "2026-12-04T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b134d31553e4aa09ccbcddc",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-04T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1521588519860001/",
+      "checkedAt": "2026-12-08T23:30:22.615Z",
+      "checks": 1,
+      "at": "2026-12-04T23:45:18.806Z"
     },
     "2026-12-04-story-coin-in-the-fish-mouth-tt": {
       "platform": "tt",
@@ -6223,10 +6238,13 @@
       "planned": "2026-12-05T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b134d31553e4aa09ccbce46",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-05T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715603129915493671?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-08T23:30:22.962Z",
+      "checks": 1,
+      "at": "2026-12-05T00:04:27.397Z"
     },
     "2026-12-04-story-coin-in-the-fish-mouth-yt": {
       "platform": "yt",
@@ -6234,10 +6252,13 @@
       "planned": "2026-12-05T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b134d32a9e9f3efc0e175ac",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-05T00:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/I6g2okfe8eM",
+      "checkedAt": "2026-12-08T23:30:23.242Z",
+      "checks": 1,
+      "at": "2026-12-05T00:15:10.625Z"
     },
     "2026-12-04-story-elijah-chariot-of-fire-whirlwind-fb": {
       "platform": "fb",
@@ -6245,10 +6266,13 @@
       "planned": "2026-12-05T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b134d33553e4aa09ccbcfe3",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-05T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1733433171446237/",
+      "checkedAt": "2026-12-08T23:30:23.395Z",
+      "checks": 1,
+      "at": "2026-12-05T02:15:33.669Z"
     },
     "2026-12-04-story-elijah-chariot-of-fire-whirlwind-ig": {
       "platform": "ig",
@@ -6264,10 +6288,13 @@
       "planned": "2026-12-05T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b139612a9e9f3efc00024c2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-05T04:44:53.840Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715676326811684129?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-08T23:30:23.544Z",
+      "checks": 1,
+      "at": "2026-12-05T04:46:47.131Z"
     },
     "2026-12-04-story-elijah-chariot-of-fire-whirlwind-yt": {
       "platform": "yt",
@@ -6275,10 +6302,13 @@
       "planned": "2026-12-05T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b139612440ea314295f287d",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-05T04:44:54.557Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-08T23:30:23.697Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-12-05-story-road-to-emmaus-hearts-burn-ig": {
       "platform": "ig",
@@ -6759,46 +6789,6 @@
   },
   "errors": [
     {
-      "id": "2026-11-06-countdown-ehud-left-handed-tt",
-      "at": "2026-11-07T02:14:03.565Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-countdown-ehud-left-handed-fb",
-      "at": "2026-11-07T02:14:03.619Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-guess-who-deborah-judges-4-tt",
-      "at": "2026-11-07T02:14:03.683Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-guess-who-deborah-judges-4-fb",
-      "at": "2026-11-07T02:14:03.733Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-countdown-ehud-left-handed-tt",
-      "at": "2026-11-07T04:24:31.148Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-countdown-ehud-left-handed-fb",
-      "at": "2026-11-07T04:24:31.204Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-guess-who-deborah-judges-4-tt",
-      "at": "2026-11-07T04:24:31.269Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-06-guess-who-deborah-judges-4-fb",
-      "at": "2026-11-07T04:24:31.307Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
       "id": "2026-11-07-guess-who-ruth-tt",
       "at": "2026-11-07T08:52:24.187Z",
       "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
@@ -7007,13 +6997,58 @@
       "id": "2026-12-08-story-rich-young-man-one-thing-thou-lackest-fb",
       "at": "2026-12-08T11:18:31.004Z",
       "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
+    },
+    {
+      "id": "2026-12-08-story-david-anointed-lord-looketh-on-heart-ig",
+      "at": "2026-12-08T22:34:02.416Z",
+      "error": "reel : traitement Instagram ERROR ERROR"
+    },
+    {
+      "id": "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-ig",
+      "at": "2026-12-08T23:30:19.246Z",
+      "error": "reel : traitement Instagram ERROR ERROR"
+    },
+    {
+      "id": "2026-12-08-story-david-anointed-lord-looketh-on-heart-tt",
+      "at": "2026-12-08T23:30:19.535Z",
+      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
+    },
+    {
+      "id": "2026-12-08-story-david-anointed-lord-looketh-on-heart-fb",
+      "at": "2026-12-08T23:30:19.738Z",
+      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
+    },
+    {
+      "id": "2026-12-08-hidden-details-9-christmas-wise-men-house-fb",
+      "at": "2026-12-08T23:30:21.147Z",
+      "error": "Buffer refuse (InvalidInputError) : Invalid post: Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL."
+    },
+    {
+      "id": "2026-12-08-hidden-details-9-christmas-wise-men-house-tt",
+      "at": "2026-12-08T23:30:21.792Z",
+      "error": "Buffer refuse (InvalidInputError) : Invalid post: Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL."
+    },
+    {
+      "id": "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-tt",
+      "at": "2026-12-08T23:30:21.956Z",
+      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
+    },
+    {
+      "id": "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-fb",
+      "at": "2026-12-08T23:30:22.180Z",
+      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
+    },
+    {
+      "id": "2026-12-04-story-elijah-chariot-of-fire-whirlwind-yt",
+      "at": "2026-12-08T23:30:23.812Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2480,
-    "resetIn": 1680149,
-    "at": "2026-12-08T11:18:33.568Z"
+    "left": 2460,
+    "resetIn": 1636239,
+    "at": "2026-12-08T23:30:23.812Z"
   }
 }

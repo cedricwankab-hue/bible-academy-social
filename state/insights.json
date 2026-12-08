@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T11:18:33.890Z",
+  "at": "2026-12-08T23:30:24.010Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -3479,7 +3479,7 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-06T20:10:52.719Z",
-      "views": 92,
+      "views": 93,
       "reach": 83,
       "saved": 0,
       "shares": 0,
@@ -3733,8 +3733,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-08T00:33:04.604Z",
-      "views": 9,
-      "reach": 9,
+      "views": 11,
+      "reach": 11,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -3813,13 +3813,88 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-08T05:04:12.998Z",
-      "views": 2,
-      "reach": 2,
+      "views": 7,
+      "reach": 6,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0
+    },
+    "2026-11-27-story-baby-moses-basket-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-27T17:31:40.605Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 2.33,
+      "views": 172,
+      "shares": 0,
+      "reach": 163,
+      "totalTimeWatched": 14.92,
+      "averageTimeWatched": 4.79
+    },
+    "2026-11-27-story-baby-moses-basket-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-27T17:15:53.624Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.38,
+      "impressions": 260,
+      "reach": 250,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-27-black-friday-cant-buy-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "at": "2026-11-27T22:04:27.190Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-27-black-friday-cant-buy-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "at": "2026-11-27T22:05:58.536Z",
+      "reactions": 9,
+      "comments": 0,
+      "engagementRate": 1.56,
+      "views": 577,
+      "shares": 0,
+      "reach": 537,
+      "totalTimeWatched": 25.02,
+      "averageTimeWatched": 2.44
+    },
+    "2026-11-27-story-widow-two-mites-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-28T00:03:01.272Z",
+      "reactions": 17,
+      "comments": 0,
+      "engagementRate": 2.83,
+      "views": 600,
+      "shares": 0,
+      "reach": 581,
+      "totalTimeWatched": 37.12,
+      "averageTimeWatched": 3.44
+    },
+    "2026-11-27-story-widow-two-mites-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-27T23:45:21.653Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 1,
+      "impressions": 201,
+      "reach": 188,
+      "shares": 0,
+      "clicks": 0
     }
   }
 }
