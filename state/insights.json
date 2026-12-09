@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T23:30:24.010Z",
+  "at": "2026-12-09T07:11:08.727Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -3895,6 +3895,102 @@
       "reach": 188,
       "shares": 0,
       "clicks": 0
+    },
+    "2026-11-27-story-paul-silas-midnight-prison-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-28T02:32:05.139Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 0.66,
+      "views": 606,
+      "shares": 0,
+      "reach": 579,
+      "totalTimeWatched": 28.95,
+      "averageTimeWatched": 2.65
+    },
+    "2026-11-27-story-paul-silas-midnight-prison-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-28T03:54:55.064Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.48,
+      "impressions": 208,
+      "reach": 200,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-27-story-paul-silas-midnight-prison-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-11-28T03:54:46.648Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 22.22,
+      "views": 9
+    },
+    "2026-11-28-story-woman-touches-hem-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-28T13:31:21.728Z",
+      "reactions": 24,
+      "comments": 0,
+      "engagementRate": 4.62,
+      "views": 519,
+      "shares": 0,
+      "reach": 492,
+      "totalTimeWatched": 34.83,
+      "averageTimeWatched": 3.65
+    },
+    "2026-11-28-story-woman-touches-hem-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-11-28T13:15:16.455Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 37,
+      "reach": 36,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-28-story-samuel-hears-god-call-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-11-28T17:32:04.560Z",
+      "reactions": 10,
+      "comments": 0,
+      "engagementRate": 1.74,
+      "views": 574,
+      "shares": 0,
+      "reach": 541,
+      "totalTimeWatched": 28.93,
+      "averageTimeWatched": 2.8
+    },
+    "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-09T04:41:14.056Z",
+      "views": 17,
+      "reach": 14,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1
+    },
+    "2026-12-08-story-cain-abel-my-brothers-keeper-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-09T04:42:00.514Z",
+      "views": 8,
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
     }
   }
 }

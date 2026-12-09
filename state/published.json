@@ -5024,7 +5024,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713044017713270049?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T04:38:32.252Z",
       "checks": 1,
-      "at": "2026-11-28T02:32:05.139Z"
+      "at": "2026-11-28T02:32:05.139Z",
+      "metricsAt": "2026-12-09T07:11:10.699Z"
     },
     "2026-11-27-story-widow-two-mites-ig": {
       "platform": "ig",
@@ -5054,7 +5055,8 @@
       "permalink": "https://www.facebook.com/reel/2269369334015081/",
       "checkedAt": "2026-12-06T04:38:32.424Z",
       "checks": 1,
-      "at": "2026-11-28T03:54:55.064Z"
+      "at": "2026-11-28T03:54:55.064Z",
+      "metricsAt": "2026-12-09T07:11:11.285Z"
     },
     "2026-11-27-story-paul-silas-midnight-prison-yt": {
       "platform": "yt",
@@ -5068,7 +5070,8 @@
       "permalink": "https://www.youtube.com/shorts/oPDekq3TqeE",
       "checkedAt": "2026-12-06T04:38:32.531Z",
       "checks": 1,
-      "at": "2026-11-28T03:54:46.648Z"
+      "at": "2026-11-28T03:54:46.648Z",
+      "metricsAt": "2026-12-09T07:11:11.440Z"
     },
     "2026-11-28-story-woman-touches-hem-ig": {
       "platform": "ig",
@@ -5090,7 +5093,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713214197508640039?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T04:38:32.692Z",
       "checks": 1,
-      "at": "2026-11-28T13:31:21.728Z"
+      "at": "2026-11-28T13:31:21.728Z",
+      "metricsAt": "2026-12-09T07:11:11.768Z"
     },
     "2026-11-28-story-woman-touches-hem-fb": {
       "platform": "fb",
@@ -5104,7 +5108,8 @@
       "permalink": "https://www.facebook.com/reel/1497954338902043/",
       "checkedAt": "2026-12-06T04:38:32.793Z",
       "checks": 1,
-      "at": "2026-11-28T13:15:16.455Z"
+      "at": "2026-11-28T13:15:16.455Z",
+      "metricsAt": "2026-12-09T07:11:11.933Z"
     },
     "2026-11-28-story-samuel-hears-god-call-tt": {
       "platform": "tt",
@@ -5118,7 +5123,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713276156727856417?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T04:38:32.897Z",
       "checks": 1,
-      "at": "2026-11-28T17:32:04.560Z"
+      "at": "2026-11-28T17:32:04.560Z",
+      "metricsAt": "2026-12-09T07:11:12.076Z"
     },
     "2026-11-28-story-samuel-hears-god-call-fb": {
       "platform": "fb",
@@ -6444,10 +6450,13 @@
       "planned": "2026-12-06T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1486411835e1e9e9ec6cfa",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T00:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/ONgLLwv3bJ8",
+      "checkedAt": "2026-12-09T07:11:06.740Z",
+      "checks": 1,
+      "at": "2026-12-06T00:15:05.325Z"
     },
     "2026-12-05-story-isaiah-here-am-i-send-me-tt": {
       "platform": "tt",
@@ -6455,10 +6464,13 @@
       "planned": "2026-12-06T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b148641917a597feb5fd1b7",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716012678275206433?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-09T07:11:07.123Z",
+      "checks": 1,
+      "at": "2026-12-06T02:31:52.808Z"
     },
     "2026-12-05-story-jesus-blesses-the-children-ig": {
       "platform": "ig",
@@ -6482,10 +6494,13 @@
       "planned": "2026-12-06T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b14d0851835e1e9e90e1cf0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T03:06:32.616Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1203329535556428/",
+      "checkedAt": "2026-12-09T07:11:07.391Z",
+      "checks": 1,
+      "at": "2026-12-06T03:06:56.976Z"
     },
     "2026-12-05-story-isaiah-here-am-i-send-me-yt": {
       "platform": "yt",
@@ -6493,10 +6508,13 @@
       "planned": "2026-12-06T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b14d085b4760ec00e3d2771",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T03:06:33.236Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/VIx-MaGgXhU",
+      "checkedAt": "2026-12-09T07:11:07.596Z",
+      "checks": 1,
+      "at": "2026-12-06T03:06:46.575Z"
     },
     "2026-12-06-story-leper-if-thou-wilt-ig": {
       "platform": "ig",
@@ -6512,10 +6530,13 @@
       "planned": "2026-12-06T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b155ca78f3fff7d72f403fa",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716182845353495841?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-09T07:11:07.814Z",
+      "checks": 1,
+      "at": "2026-12-06T13:32:00.196Z"
     },
     "2026-12-06-story-leper-if-thou-wilt-fb": {
       "platform": "fb",
@@ -6523,10 +6544,13 @@
       "planned": "2026-12-06T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b155ca88f3fff7d72f4044e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1169987918909878/",
+      "checkedAt": "2026-12-09T07:11:07.982Z",
+      "checks": 1,
+      "at": "2026-12-06T13:15:29.985Z"
     },
     "2026-12-06-story-rahab-scarlet-cord-ig": {
       "platform": "ig",
@@ -6542,10 +6566,13 @@
       "planned": "2026-12-06T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b15c14d0b3f568c37d9ea7e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T20:13:52.719Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716286940127055137?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-09T07:11:08.173Z",
+      "checks": 1,
+      "at": "2026-12-06T20:15:44.737Z"
     },
     "2026-12-06-story-rahab-scarlet-cord-fb": {
       "platform": "fb",
@@ -6553,10 +6580,13 @@
       "planned": "2026-12-06T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b15c14d53f3e69d92ea2188",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T20:13:53.353Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/29337207985902026/",
+      "checkedAt": "2026-12-09T07:11:08.346Z",
+      "checks": 1,
+      "at": "2026-12-06T20:14:13.180Z"
     },
     "2026-12-06-bible-quiz-12-cleopas-uzziah-hagar-fb": {
       "platform": "fb",
@@ -7153,8 +7183,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2440,
-    "resetIn": 1617538,
-    "at": "2026-12-09T04:42:05.064Z"
+    "left": 2432,
+    "resetIn": 1608594,
+    "at": "2026-12-09T07:11:08.486Z"
   }
 }
