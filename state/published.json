@@ -5138,7 +5138,8 @@
       "permalink": "https://www.facebook.com/reel/1153735250743408/",
       "checkedAt": "2026-12-06T04:38:32.998Z",
       "checks": 1,
-      "at": "2026-11-28T17:15:44.500Z"
+      "at": "2026-11-28T17:15:44.500Z",
+      "metricsAt": "2026-12-09T23:30:51.228Z"
     },
     "2026-11-28-story-samuel-hears-god-call-ig": {
       "platform": "ig",
@@ -5160,7 +5161,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122114128323534302",
       "checkedAt": "2026-12-06T13:01:28.769Z",
       "checks": 1,
-      "at": "2026-11-28T20:51:44.254Z"
+      "at": "2026-11-28T20:51:44.254Z",
+      "metricsAt": "2026-12-09T23:30:51.677Z"
     },
     "2026-11-28-bible-quiz-10-roof-midwives-mites-tt": {
       "platform": "tt",
@@ -5174,7 +5176,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713327845648485665?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T13:01:28.943Z",
       "checks": 1,
-      "at": "2026-11-28T20:53:13.185Z"
+      "at": "2026-11-28T20:53:13.185Z",
+      "metricsAt": "2026-12-09T23:30:51.855Z"
     },
     "2026-11-28-story-transfiguration-mountain-tt": {
       "platform": "tt",
@@ -5188,7 +5191,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713376528188312865?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T13:01:29.060Z",
       "checks": 1,
-      "at": "2026-11-29T00:01:36.499Z"
+      "at": "2026-11-29T00:01:36.499Z",
+      "metricsAt": "2026-12-09T23:30:51.981Z"
     },
     "2026-11-28-story-transfiguration-mountain-fb": {
       "platform": "fb",
@@ -5202,7 +5206,8 @@
       "permalink": "https://www.facebook.com/reel/1135562069254030/",
       "checkedAt": "2026-12-06T13:01:29.208Z",
       "checks": 1,
-      "at": "2026-11-28T23:45:20.328Z"
+      "at": "2026-11-28T23:45:20.328Z",
+      "metricsAt": "2026-12-09T23:30:52.144Z"
     },
     "2026-11-28-story-transfiguration-mountain-yt": {
       "platform": "yt",
@@ -5216,7 +5221,8 @@
       "permalink": "https://www.youtube.com/shorts/Tfn8GoLXY_Q",
       "checkedAt": "2026-12-06T13:01:29.359Z",
       "checks": 1,
-      "at": "2026-11-29T00:15:10.155Z"
+      "at": "2026-11-29T00:15:10.155Z",
+      "metricsAt": "2026-12-09T23:30:52.288Z"
     },
     "2026-11-28-story-transfiguration-mountain-ig": {
       "platform": "ig",
@@ -6594,10 +6600,13 @@
       "planned": "2026-12-06T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b15c14e0b3f568c37d9eabb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122116471857534302",
+      "checkedAt": "2026-12-09T23:30:45.570Z",
+      "checks": 1,
+      "at": "2026-12-06T20:15:17.580Z"
     },
     "2026-12-06-bible-quiz-12-cleopas-uzziah-hagar-tt": {
       "platform": "tt",
@@ -6605,10 +6614,13 @@
       "planned": "2026-12-06T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b15c14e584d9bf481f671fc",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716291026498932007?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-09T23:30:45.699Z",
+      "checks": 1,
+      "at": "2026-12-06T20:31:53.408Z"
     },
     "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-tt": {
       "platform": "tt",
@@ -6616,10 +6628,13 @@
       "planned": "2026-12-07T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b15c14f0b3f568c37d9eb44",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-07T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716345230361890081?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-09T23:30:45.830Z",
+      "checks": 1,
+      "at": "2026-12-07T00:01:29.285Z"
     },
     "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-fb": {
       "platform": "fb",
@@ -6627,10 +6642,13 @@
       "planned": "2026-12-06T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b15c14fb623788d98d6a37b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-06T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2238747150370615/",
+      "checkedAt": "2026-12-09T23:30:45.980Z",
+      "checks": 1,
+      "at": "2026-12-06T23:45:21.286Z"
     },
     "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-ig": {
       "platform": "ig",
@@ -6654,10 +6672,13 @@
       "planned": "2026-12-07T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b161360c54b0ff2c973dd5f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-07T02:04:03.534Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/r1CU6Rzg8rM",
+      "checkedAt": "2026-12-09T23:30:46.122Z",
+      "checks": 1,
+      "at": "2026-12-07T02:04:16.740Z"
     },
     "2026-12-06-story-hezekiah-fifteen-years-shadow-back-tt": {
       "platform": "tt",
@@ -6665,10 +6686,13 @@
       "planned": "2026-12-07T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b161360c54b0ff2c973dde4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-07T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716383648668257569?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-09T23:30:46.273Z",
+      "checks": 1,
+      "at": "2026-12-07T02:31:49.541Z"
     },
     "2026-12-06-story-hezekiah-fifteen-years-shadow-back-fb": {
       "platform": "fb",
@@ -6676,10 +6700,13 @@
       "planned": "2026-12-07T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1613611a952c2c383ce2e2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-07T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1179711181682287/",
+      "checkedAt": "2026-12-09T23:30:46.461Z",
+      "checks": 1,
+      "at": "2026-12-07T02:15:21.065Z"
     },
     "2026-12-06-story-hezekiah-fifteen-years-shadow-back-yt": {
       "platform": "yt",
@@ -6687,10 +6714,13 @@
       "planned": "2026-12-07T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b1613611a952c2c383ce319",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-07T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/bCGF-GxBwVI",
+      "checkedAt": "2026-12-09T23:30:46.599Z",
+      "checks": 1,
+      "at": "2026-12-07T02:45:10.063Z"
     },
     "2026-12-07-story-withered-hand-stretch-forth-tt": {
       "platform": "tt",
@@ -6920,6 +6950,88 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-09T04:45:03.097Z",
+      "permalink": null
+    },
+    "2026-12-09-story-daniel-ten-day-test-kings-meat-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-09T22:29:33.958Z",
+      "planned": "2026-12-09T17:00:00.000Z",
+      "mediaId": "17950894272361310",
+      "permalink": "https://www.instagram.com/reel/Dgvpy7kTATr/"
+    },
+    "2026-12-09-story-peter-confession-whom-say-ye-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-09T23:30:41.387Z",
+      "planned": "2026-12-09T23:30:00.000Z",
+      "mediaId": "18110689298458818",
+      "permalink": "https://www.instagram.com/reel/DgvwzasyiLM/"
+    },
+    "2026-12-09-story-daniel-ten-day-test-kings-meat-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-09T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b19e4a298a36609c6cb0c69",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-09T23:33:41.387Z",
+      "permalink": null
+    },
+    "2026-12-09-story-daniel-ten-day-test-kings-meat-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-09T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b19e4a2d456f1c6e62bb35d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-09T23:33:42.386Z",
+      "permalink": null
+    },
+    "2026-12-09-december-lock-in-16-days-to-christmas-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-09T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b19e4a3e63d8e6a1bcb6d84",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-09T23:33:43.014Z",
+      "permalink": null
+    },
+    "2026-12-09-december-lock-in-16-days-to-christmas-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-09T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b19e4a4d456f1c6e62bb402",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-09T23:33:43.479Z",
+      "permalink": null
+    },
+    "2026-12-09-story-peter-confession-whom-say-ye-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-09T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b19e4a4e0c82bff34fa2827",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-09T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-09-story-peter-confession-whom-say-ye-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-10T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b19e4a5ffb6fd582ec38dc2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-10T00:00:00.000Z",
       "permalink": null
     }
   },
@@ -7183,8 +7295,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2432,
-    "resetIn": 1608594,
-    "at": "2026-12-09T07:11:08.486Z"
+    "left": 2412,
+    "resetIn": 1549816,
+    "at": "2026-12-09T23:30:46.728Z"
   }
 }
