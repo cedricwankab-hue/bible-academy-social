@@ -5252,7 +5252,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713415064996433191?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T13:01:29.482Z",
       "checks": 1,
-      "at": "2026-11-29T02:31:48.314Z"
+      "at": "2026-11-29T02:31:48.314Z",
+      "metricsAt": "2026-12-10T10:43:01.176Z"
     },
     "2026-11-28-story-eutychus-window-fb": {
       "platform": "fb",
@@ -5266,7 +5267,8 @@
       "permalink": "https://www.facebook.com/reel/1429747639140581/",
       "checkedAt": "2026-12-06T13:01:29.608Z",
       "checks": 1,
-      "at": "2026-11-29T02:15:15.434Z"
+      "at": "2026-11-29T02:15:15.434Z",
+      "metricsAt": "2026-12-10T10:43:01.263Z"
     },
     "2026-11-28-story-eutychus-window-yt": {
       "platform": "yt",
@@ -5294,7 +5296,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713585286709529895?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T20:10:55.893Z",
       "checks": 1,
-      "at": "2026-11-29T13:31:38.516Z"
+      "at": "2026-11-29T13:31:38.516Z",
+      "metricsAt": "2026-12-10T10:43:01.346Z"
     },
     "2026-11-29-story-jairus-daughter-talitha-cumi-fb": {
       "platform": "fb",
@@ -5308,7 +5311,8 @@
       "permalink": "https://www.facebook.com/reel/1193585456360349/",
       "checkedAt": "2026-12-06T20:10:55.947Z",
       "checks": 1,
-      "at": "2026-11-29T13:15:31.956Z"
+      "at": "2026-11-29T13:15:31.956Z",
+      "metricsAt": "2026-12-10T10:43:01.466Z"
     },
     "2026-11-29-story-jairus-daughter-talitha-cumi-ig": {
       "platform": "ig",
@@ -5338,7 +5342,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713666343526075687?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T20:10:56.004Z",
       "checks": 1,
-      "at": "2026-11-29T18:46:28.340Z"
+      "at": "2026-11-29T18:46:28.340Z",
+      "metricsAt": "2026-12-10T10:43:02.151Z"
     },
     "2026-11-29-story-elijah-broom-tree-still-small-voice-fb": {
       "platform": "fb",
@@ -5352,7 +5357,8 @@
       "permalink": "https://www.facebook.com/reel/2181322419426964/",
       "checkedAt": "2026-12-06T20:10:56.065Z",
       "checks": 1,
-      "at": "2026-11-29T18:44:53.832Z"
+      "at": "2026-11-29T18:44:53.832Z",
+      "metricsAt": "2026-12-10T10:43:02.229Z"
     },
     "2026-11-29-december-reset-faith-edition-fb": {
       "platform": "fb",
@@ -6856,10 +6862,13 @@
       "planned": "2026-12-08T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b178fce633bd0885bb49f5d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-08T05:07:12.999Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/969805622878952/",
+      "checkedAt": "2026-12-10T10:42:56.250Z",
+      "checks": 1,
+      "at": "2026-12-08T05:07:29.189Z"
     },
     "2026-12-07-story-moses-hands-held-up-amalek-yt": {
       "platform": "yt",
@@ -6867,10 +6876,13 @@
       "planned": "2026-12-08T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b178fce8f7a00e624f76d10",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-08T05:07:14.689Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/ZL0XaCmvSIE",
+      "checkedAt": "2026-12-10T10:42:56.324Z",
+      "checks": 1,
+      "at": "2026-12-08T05:07:16.512Z"
     },
     "2026-12-08-repost-story-manna-bread-from-heaven-fb": {
       "platform": "fb",
@@ -6878,10 +6890,13 @@
       "planned": "2026-12-08T15:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b17e7878962363c25053117",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-08T15:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1153168597467072/",
+      "checkedAt": "2026-12-10T10:42:56.395Z",
+      "checks": 1,
+      "at": "2026-12-08T15:15:56.149Z"
     },
     "2026-12-08-repost-story-manna-bread-from-heaven-tt": {
       "platform": "tt",
@@ -6889,10 +6904,13 @@
       "planned": "2026-12-08T15:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b17e7872ad9763be73883f9",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-08T15:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7716956155481689383",
+      "checkedAt": "2026-12-10T10:42:56.469Z",
+      "checks": 1,
+      "at": "2026-12-08T15:32:49.406Z"
     },
     "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-ig": {
       "platform": "ig",
@@ -6916,10 +6934,13 @@
       "planned": "2026-12-09T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b18dc199deff8d778e97163",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T04:45:00.515Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7717160512668159265",
+      "checkedAt": "2026-12-10T10:42:56.529Z",
+      "checks": 1,
+      "at": "2026-12-09T04:46:58.189Z"
     },
     "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-fb": {
       "platform": "fb",
@@ -6927,10 +6948,13 @@
       "planned": "2026-12-08T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b18dc196c8b830c75fbf23d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T04:45:01.120Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1469399028047183/",
+      "checkedAt": "2026-12-10T10:42:56.593Z",
+      "checks": 1,
+      "at": "2026-12-09T04:45:26.196Z"
     },
     "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-yt": {
       "platform": "yt",
@@ -6938,10 +6962,13 @@
       "planned": "2026-12-09T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b18dc1903621d50716a2e2d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T04:45:01.523Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/RZyrYKq3X_Y",
+      "checkedAt": "2026-12-10T10:42:56.657Z",
+      "checks": 1,
+      "at": "2026-12-09T04:45:16.507Z"
     },
     "2026-12-08-story-cain-abel-my-brothers-keeper-tt": {
       "platform": "tt",
@@ -6949,10 +6976,13 @@
       "planned": "2026-12-09T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b18dc1a03621d50716a2f09",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T04:45:02.061Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7717160480611093793",
+      "checkedAt": "2026-12-10T10:42:56.745Z",
+      "checks": 1,
+      "at": "2026-12-09T04:46:58.731Z"
     },
     "2026-12-08-story-cain-abel-my-brothers-keeper-fb": {
       "platform": "fb",
@@ -7108,6 +7138,50 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-10T04:46:15.982Z",
+      "permalink": null
+    },
+    "2026-12-10-story-pharisee-and-publican-be-merciful-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-10T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1a822e03a432177a980e5f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-10T13:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-10-story-pharisee-and-publican-be-merciful-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-10T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1a822ffa339f24e3ddb341",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-10T13:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-10-repost-story-call-of-matthew-follow-me-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-10T15:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1a822f52a83d2932963062",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-10T15:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-10-repost-story-call-of-matthew-follow-me-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-10T15:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1a8230d9fea6d03830a17f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-10T15:30:00.000Z",
       "permalink": null
     }
   },
@@ -7371,8 +7445,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2394,
-    "resetIn": 1531066,
-    "at": "2026-12-10T04:43:17.101Z"
+    "left": 2382,
+    "resetIn": 1509486,
+    "at": "2026-12-10T10:42:56.810Z"
   }
 }
