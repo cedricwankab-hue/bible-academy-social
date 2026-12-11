@@ -5372,7 +5372,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122114407179534302",
       "checkedAt": "2026-12-06T20:10:56.153Z",
       "checks": 1,
-      "at": "2026-11-29T20:15:30.901Z"
+      "at": "2026-11-29T20:15:30.901Z",
+      "metricsAt": "2026-12-11T03:57:45.237Z"
     },
     "2026-11-29-december-reset-faith-edition-tt": {
       "platform": "tt",
@@ -5386,7 +5387,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713693433302469921?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T20:10:56.214Z",
       "checks": 1,
-      "at": "2026-11-29T20:32:06.880Z"
+      "at": "2026-11-29T20:32:06.880Z",
+      "metricsAt": "2026-12-11T03:57:45.316Z"
     },
     "2026-11-29-story-nicodemus-born-again-night-ig": {
       "platform": "ig",
@@ -5408,7 +5410,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713761490364271911?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-06T20:10:56.271Z",
       "checks": 1,
-      "at": "2026-11-30T00:56:01.919Z"
+      "at": "2026-11-30T00:56:01.919Z",
+      "metricsAt": "2026-12-11T03:57:45.569Z"
     },
     "2026-11-29-story-nicodemus-born-again-night-fb": {
       "platform": "fb",
@@ -5422,7 +5425,8 @@
       "permalink": "https://www.facebook.com/reel/1178235497988840/",
       "checkedAt": "2026-12-06T20:10:56.341Z",
       "checks": 1,
-      "at": "2026-11-30T00:54:27.509Z"
+      "at": "2026-11-30T00:54:27.509Z",
+      "metricsAt": "2026-12-11T03:57:45.639Z"
     },
     "2026-11-29-story-nicodemus-born-again-night-yt": {
       "platform": "yt",
@@ -5436,7 +5440,8 @@
       "permalink": "https://www.youtube.com/shorts/_eZZu6F7v0I",
       "checkedAt": "2026-12-07T02:01:05.802Z",
       "checks": 1,
-      "at": "2026-11-30T00:54:16.737Z"
+      "at": "2026-11-30T00:54:16.737Z",
+      "metricsAt": "2026-12-11T03:57:45.694Z"
     },
     "2026-11-29-story-paul-shipwreck-malta-tt": {
       "platform": "tt",
@@ -5450,7 +5455,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7713786220630822177?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-07T02:01:05.969Z",
       "checks": 1,
-      "at": "2026-11-30T02:32:05.714Z"
+      "at": "2026-11-30T02:32:05.714Z",
+      "metricsAt": "2026-12-11T03:57:45.754Z"
     },
     "2026-11-29-story-paul-shipwreck-malta-fb": {
       "platform": "fb",
@@ -6990,10 +6996,13 @@
       "planned": "2026-12-09T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b18dc1a6c8b830c75fbf2d0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T04:45:02.676Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1688510086111748/",
+      "checkedAt": "2026-12-11T03:57:41.541Z",
+      "checks": 1,
+      "at": "2026-12-09T04:45:26.210Z"
     },
     "2026-12-08-story-cain-abel-my-brothers-keeper-yt": {
       "platform": "yt",
@@ -7001,10 +7010,13 @@
       "planned": "2026-12-09T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b18dc1b94ff6218563f3663",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T04:45:03.097Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/Aw4TPd3dmIk",
+      "checkedAt": "2026-12-11T03:57:41.610Z",
+      "checks": 1,
+      "at": "2026-12-09T04:45:16.626Z"
     },
     "2026-12-09-story-daniel-ten-day-test-kings-meat-ig": {
       "platform": "ig",
@@ -7028,10 +7040,13 @@
       "planned": "2026-12-09T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b19e4a298a36609c6cb0c69",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T23:33:41.387Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1196222676171814/",
+      "checkedAt": "2026-12-11T03:57:41.685Z",
+      "checks": 1,
+      "at": "2026-12-09T23:33:57.110Z"
     },
     "2026-12-09-story-daniel-ten-day-test-kings-meat-tt": {
       "platform": "tt",
@@ -7039,10 +7054,13 @@
       "planned": "2026-12-09T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b19e4a2d456f1c6e62bb35d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T23:33:42.386Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7717451583360879911?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-11T03:57:41.774Z",
+      "checks": 1,
+      "at": "2026-12-09T23:35:28.276Z"
     },
     "2026-12-09-december-lock-in-16-days-to-christmas-fb": {
       "platform": "fb",
@@ -7050,10 +7068,13 @@
       "planned": "2026-12-09T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b19e4a3e63d8e6a1bcb6d84",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T23:33:43.014Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122117331393534302",
+      "checkedAt": "2026-12-11T03:57:41.835Z",
+      "checks": 1,
+      "at": "2026-12-09T23:33:57.429Z"
     },
     "2026-12-09-december-lock-in-16-days-to-christmas-tt": {
       "platform": "tt",
@@ -7061,10 +7082,13 @@
       "planned": "2026-12-09T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b19e4a4d456f1c6e62bb402",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T23:33:43.479Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7717451465559723303?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-11T03:57:41.914Z",
+      "checks": 1,
+      "at": "2026-12-09T23:35:28.201Z"
     },
     "2026-12-09-story-peter-confession-whom-say-ye-fb": {
       "platform": "fb",
@@ -7072,10 +7096,13 @@
       "planned": "2026-12-09T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b19e4a4e0c82bff34fa2827",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-09T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1468344171458062/",
+      "checkedAt": "2026-12-11T03:57:42.008Z",
+      "checks": 1,
+      "at": "2026-12-09T23:45:21.533Z"
     },
     "2026-12-09-story-peter-confession-whom-say-ye-tt": {
       "platform": "tt",
@@ -7083,10 +7110,13 @@
       "planned": "2026-12-10T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b19e4a5ffb6fd582ec38dc2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-10T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7717458376371817767?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-11T03:57:42.078Z",
+      "checks": 1,
+      "at": "2026-12-10T00:02:07.608Z"
     },
     "2026-12-09-story-twelve-spies-grasshoppers-caleb-ig": {
       "platform": "ig",
@@ -7182,6 +7212,88 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-10T15:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-10-story-sinful-woman-forgiven-loved-much-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-11T03:56:42.152Z",
+      "planned": "2026-12-10T23:30:00.000Z",
+      "mediaId": "18124366640089032",
+      "permalink": "https://www.instagram.com/reel/Dgy0AU1go-O/"
+    },
+    "2026-12-10-story-jonathan-armourbearer-many-or-few-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-11T03:57:38.434Z",
+      "planned": "2026-12-11T02:00:00.000Z",
+      "mediaId": "18477119005137284",
+      "permalink": "https://www.instagram.com/reel/Dgy0HgeO7pA/"
+    },
+    "2026-12-10-story-sinful-woman-forgiven-loved-much-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-10T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1b74b3f8a960ad80e7448e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-11T04:00:38.435Z",
+      "permalink": null
+    },
+    "2026-12-10-story-sinful-woman-forgiven-loved-much-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-11T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1b74b3623bb28540461953",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-11T04:00:39.736Z",
+      "permalink": null
+    },
+    "2026-12-10-story-sinful-woman-forgiven-loved-much-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-11T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1b74b404d05f6a736b3dd8",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-11T04:00:40.019Z",
+      "permalink": null
+    },
+    "2026-12-10-story-jonathan-armourbearer-many-or-few-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-11T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1b74b4f8a960ad80e74496",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-11T04:00:40.343Z",
+      "permalink": null
+    },
+    "2026-12-10-story-jonathan-armourbearer-many-or-few-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-11T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1b74b58bef3245b354f65d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-11T04:00:40.909Z",
+      "permalink": null
+    },
+    "2026-12-10-story-jonathan-armourbearer-many-or-few-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-11T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1b74b58bef3245b354f6b2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-11T04:00:41.196Z",
       "permalink": null
     }
   },
@@ -7445,8 +7557,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2382,
-    "resetIn": 1509486,
-    "at": "2026-12-10T10:42:56.810Z"
+    "left": 2362,
+    "resetIn": 1447401,
+    "at": "2026-12-11T03:57:42.139Z"
   }
 }
