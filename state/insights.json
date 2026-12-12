@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T04:23:16.726Z",
+  "at": "2026-12-12T10:45:09.826Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -4345,8 +4345,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-11T20:34:02.236Z",
-      "views": 14,
-      "reach": 14,
+      "views": 26,
+      "reach": 27,
       "saved": 0,
       "shares": 0,
       "likes": 1,
@@ -4357,13 +4357,13 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-11T20:34:57.417Z",
-      "views": 6,
-      "reach": 3,
-      "saved": 0,
+      "views": 15,
+      "reach": 11,
+      "saved": 1,
       "shares": 0,
       "likes": 0,
       "comments": 0,
-      "total_interactions": 0
+      "total_interactions": 1
     },
     "2026-11-30-hidden-details-7-sun-shadow-almonds-fb": {
       "platform": "fb",
@@ -4441,8 +4441,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-12T04:21:54.003Z",
-      "views": 0,
-      "reach": 0,
+      "views": 13,
+      "reach": 15,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -4460,6 +4460,77 @@
       "likes": 0,
       "comments": 0,
       "total_interactions": 0
+    },
+    "2026-11-30-story-lame-man-beautiful-gate-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-01T04:44:11.340Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 0.85,
+      "impressions": 235,
+      "reach": 214,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-11-30-story-lame-man-beautiful-gate-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-01T04:44:02.494Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 1.87,
+      "views": 107
+    },
+    "2026-12-01-story-lost-sheep-ninety-nine-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-01T13:31:59.299Z",
+      "reactions": 16,
+      "comments": 0,
+      "engagementRate": 3.77,
+      "views": 583,
+      "shares": 6,
+      "reach": 552,
+      "totalTimeWatched": 51.42,
+      "averageTimeWatched": 4.89
+    },
+    "2026-12-01-story-lost-sheep-ninety-nine-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-01T13:15:43.398Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 0.94,
+      "impressions": 213,
+      "reach": 195,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-01-story-martha-mary-one-thing-needful-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-02T04:55:13.687Z",
+      "reactions": 41,
+      "comments": 0,
+      "engagementRate": 6.27,
+      "views": 654,
+      "shares": 0,
+      "reach": 616,
+      "totalTimeWatched": 66.33,
+      "averageTimeWatched": 5.69
+    },
+    "2026-12-01-story-martha-mary-one-thing-needful-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-02T04:53:41.908Z",
+      "reactions": 5,
+      "comments": 0,
+      "engagementRate": 4.81,
+      "impressions": 104,
+      "reach": 96,
+      "shares": 0,
+      "clicks": 0
     }
   }
 }

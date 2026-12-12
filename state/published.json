@@ -5682,7 +5682,8 @@
       "permalink": "https://www.facebook.com/reel/1714341420306124/",
       "checkedAt": "2026-12-07T04:44:43.588Z",
       "checks": 1,
-      "at": "2026-12-01T04:44:11.340Z"
+      "at": "2026-12-01T04:44:11.340Z",
+      "metricsAt": "2026-12-12T10:45:12.905Z"
     },
     "2026-11-30-story-lame-man-beautiful-gate-yt": {
       "platform": "yt",
@@ -5696,7 +5697,8 @@
       "permalink": "https://www.youtube.com/shorts/ChB-YiQjrq0",
       "checkedAt": "2026-12-07T04:44:43.661Z",
       "checks": 1,
-      "at": "2026-12-01T04:44:02.494Z"
+      "at": "2026-12-01T04:44:02.494Z",
+      "metricsAt": "2026-12-12T10:45:13.023Z"
     },
     "2026-12-01-story-lost-sheep-ninety-nine-tt": {
       "platform": "tt",
@@ -5710,7 +5712,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7714327431422774561?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-07T11:08:00.942Z",
       "checks": 1,
-      "at": "2026-12-01T13:31:59.299Z"
+      "at": "2026-12-01T13:31:59.299Z",
+      "metricsAt": "2026-12-12T10:45:13.105Z"
     },
     "2026-12-01-story-lost-sheep-ninety-nine-fb": {
       "platform": "fb",
@@ -5724,7 +5727,8 @@
       "permalink": "https://www.facebook.com/reel/2062515401374990/",
       "checkedAt": "2026-12-07T11:08:01.060Z",
       "checks": 1,
-      "at": "2026-12-01T13:15:43.398Z"
+      "at": "2026-12-01T13:15:43.398Z",
+      "metricsAt": "2026-12-12T10:45:13.172Z"
     },
     "2026-12-01-story-martha-mary-one-thing-needful-ig": {
       "platform": "ig",
@@ -5754,7 +5758,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7714565264389557543?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-07T11:08:01.153Z",
       "checks": 1,
-      "at": "2026-12-02T04:55:13.687Z"
+      "at": "2026-12-02T04:55:13.687Z",
+      "metricsAt": "2026-12-12T10:45:13.880Z"
     },
     "2026-12-01-story-martha-mary-one-thing-needful-fb": {
       "platform": "fb",
@@ -5768,7 +5773,8 @@
       "permalink": "https://www.facebook.com/reel/978731758373296/",
       "checkedAt": "2026-12-07T11:08:01.248Z",
       "checks": 1,
-      "at": "2026-12-02T04:53:41.908Z"
+      "at": "2026-12-02T04:53:41.908Z",
+      "metricsAt": "2026-12-12T10:45:13.964Z"
     },
     "2026-12-01-story-martha-mary-one-thing-needful-yt": {
       "platform": "yt",
@@ -7472,10 +7478,13 @@
       "planned": "2026-12-11T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ccc31e4127730e13e8fcb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-12T04:26:13.004Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1166604915849776/",
+      "checkedAt": "2026-12-12T10:45:08.439Z",
+      "checks": 1,
+      "at": "2026-12-12T04:26:28.011Z"
     },
     "2026-12-11-story-nazareth-rejects-jesus-brow-of-the-hill-tt": {
       "platform": "tt",
@@ -7483,10 +7492,13 @@
       "planned": "2026-12-12T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ccc32f30f22d706a6b835",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-12T04:26:13.832Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7718268859391741223",
+      "checkedAt": "2026-12-12T10:45:08.641Z",
+      "checks": 1,
+      "at": "2026-12-12T04:27:58.789Z"
     },
     "2026-12-11-story-nazareth-rejects-jesus-brow-of-the-hill-yt": {
       "platform": "yt",
@@ -7494,10 +7506,13 @@
       "planned": "2026-12-12T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ccc32e4127730e13e8fcc",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-12T04:26:14.198Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/PK9xvhmfZ94",
+      "checkedAt": "2026-12-12T10:45:08.838Z",
+      "checks": 1,
+      "at": "2026-12-12T04:26:16.448Z"
     },
     "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-fb": {
       "platform": "fb",
@@ -7505,10 +7520,13 @@
       "planned": "2026-12-12T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ccc33e4127730e13e8fcd",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-12T04:26:14.579Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2048098669192831/",
+      "checkedAt": "2026-12-12T10:45:08.990Z",
+      "checks": 1,
+      "at": "2026-12-12T04:26:25.922Z"
     },
     "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-tt": {
       "platform": "tt",
@@ -7516,10 +7534,13 @@
       "planned": "2026-12-12T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ccc336424bceeb2f86418",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-12T04:26:15.153Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7718268778630466849",
+      "checkedAt": "2026-12-12T10:45:09.138Z",
+      "checks": 1,
+      "at": "2026-12-12T04:28:13.073Z"
     },
     "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-yt": {
       "platform": "yt",
@@ -7527,9 +7548,56 @@
       "planned": "2026-12-12T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ccc33e4127730e13e8fce",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-12T04:26:15.520Z",
+      "permalink": "https://www.youtube.com/shorts/op1AVFICStY",
+      "checkedAt": "2026-12-12T10:45:09.321Z",
+      "checks": 1,
+      "at": "2026-12-12T04:26:31.235Z"
+    },
+    "2026-12-12-story-mary-of-bethany-ointment-let-her-alone-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-12T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1d25b2bc9ba00e325e311f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-12T13:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-12-story-mary-of-bethany-ointment-let-her-alone-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-12T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1d25b3669944ad5fca4688",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-12T13:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-12-repost-story-canaanite-woman-crumbs-great-faith-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-12T15:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1d25b3e4127730e15640e5",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-12T15:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-12-repost-story-canaanite-woman-crumbs-great-faith-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-12T15:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1d25b4f30f22d706be09ba",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-12T15:30:00.000Z",
       "permalink": null
     }
   },
@@ -7793,8 +7861,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2318,
-    "resetIn": 1359466,
-    "at": "2026-12-12T04:23:16.508Z"
+    "left": 2302,
+    "resetIn": 1336553,
+    "at": "2026-12-12T10:45:09.428Z"
   }
 }
