@@ -5894,7 +5894,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7714934023574785313?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T00:33:08.818Z",
       "checks": 1,
-      "at": "2026-12-03T04:45:58.830Z"
+      "at": "2026-12-03T04:45:58.830Z",
+      "metricsAt": "2026-12-13T17:01:46.749Z"
     },
     "2026-12-02-story-peter-denies-rooster-crows-fb": {
       "platform": "fb",
@@ -5908,7 +5909,8 @@
       "permalink": "https://www.facebook.com/reel/1625276916021010/",
       "checkedAt": "2026-12-08T00:33:08.932Z",
       "checks": 1,
-      "at": "2026-12-03T04:44:27.826Z"
+      "at": "2026-12-03T04:44:27.826Z",
+      "metricsAt": "2026-12-13T17:01:46.991Z"
     },
     "2026-12-02-story-peter-denies-rooster-crows-yt": {
       "platform": "yt",
@@ -5922,7 +5924,8 @@
       "permalink": "https://www.youtube.com/shorts/nyK2_uKSQxs",
       "checkedAt": "2026-12-08T00:33:09.068Z",
       "checks": 1,
-      "at": "2026-12-03T04:44:16.358Z"
+      "at": "2026-12-03T04:44:16.358Z",
+      "metricsAt": "2026-12-13T17:01:47.097Z"
     },
     "2026-12-02-story-zechariah-struck-silent-tt": {
       "platform": "tt",
@@ -5936,7 +5939,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7714933917748301095?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T00:33:09.209Z",
       "checks": 1,
-      "at": "2026-12-03T04:45:58.893Z"
+      "at": "2026-12-03T04:45:58.893Z",
+      "metricsAt": "2026-12-13T17:01:47.173Z"
     },
     "2026-12-02-story-zechariah-struck-silent-fb": {
       "platform": "fb",
@@ -5950,7 +5954,8 @@
       "permalink": "https://www.facebook.com/reel/1502768035150997/",
       "checkedAt": "2026-12-08T00:33:09.320Z",
       "checks": 1,
-      "at": "2026-12-03T04:44:26.194Z"
+      "at": "2026-12-03T04:44:26.194Z",
+      "metricsAt": "2026-12-13T17:01:47.243Z"
     },
     "2026-12-02-story-zechariah-struck-silent-yt": {
       "platform": "yt",
@@ -5964,7 +5969,8 @@
       "permalink": "https://www.youtube.com/shorts/xXWwFfuN6iQ",
       "checkedAt": "2026-12-08T00:33:09.434Z",
       "checks": 1,
-      "at": "2026-12-03T04:44:16.557Z"
+      "at": "2026-12-03T04:44:16.557Z",
+      "metricsAt": "2026-12-13T17:01:47.341Z"
     },
     "2026-12-03-story-man-born-blind-one-thing-i-know-ig": {
       "platform": "ig",
@@ -7724,9 +7730,102 @@
       "planned": "2026-12-13T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b1e21a52efac0defcf7068d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T04:43:04.247Z",
+      "permalink": "https://www.youtube.com/shorts/FrLrHLTdi8c",
+      "checkedAt": "2026-12-13T17:01:43.666Z",
+      "checks": 1,
+      "at": "2026-12-13T04:43:16.732Z"
+    },
+    "2026-12-13-story-joseph-dream-fear-not-call-his-name-jesus-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-13T16:30:30.527Z",
+      "planned": "2026-12-13T13:00:00.000Z",
+      "mediaId": "18157167913556487",
+      "permalink": "https://www.instagram.com/reel/Dg5T36bTmMn/"
+    },
+    "2026-12-13-repost-story-jeremiah-cistern-ebedmelech-rags-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-13T16:31:18.214Z",
+      "planned": "2026-12-13T15:00:00.000Z",
+      "mediaId": "17936528688164224",
+      "permalink": "https://www.instagram.com/reel/Dg5T-ixorTl/"
+    },
+    "2026-12-13-story-joseph-pharaoh-dreams-it-is-not-in-me-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-13T17:01:39.404Z",
+      "planned": "2026-12-13T17:00:00.000Z",
+      "mediaId": "18136161520773140",
+      "permalink": "https://www.instagram.com/reel/Dg5XbRIPFkE/"
+    },
+    "2026-12-13-story-joseph-dream-fear-not-call-his-name-jesus-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-13T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1ecf74bee0e9daaef20dda",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-13T17:04:39.404Z",
+      "permalink": null
+    },
+    "2026-12-13-story-joseph-dream-fear-not-call-his-name-jesus-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-13T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1ecf7474fb1334096419e0",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-13T17:04:40.489Z",
+      "permalink": null
+    },
+    "2026-12-13-repost-story-jeremiah-cistern-ebedmelech-rags-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-13T15:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1ecf7557640054288d6b11",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-13T17:04:40.969Z",
+      "permalink": null
+    },
+    "2026-12-13-repost-story-jeremiah-cistern-ebedmelech-rags-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-13T15:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1ecf76a50980c69c61b47b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-13T17:04:42.073Z",
+      "permalink": null
+    },
+    "2026-12-13-story-joseph-pharaoh-dreams-it-is-not-in-me-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-13T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1ecf774e5641fbccd4e30d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-13T17:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-13-story-joseph-pharaoh-dreams-it-is-not-in-me-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-13T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1ecf7774fb133409641a03",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-13T17:30:00.000Z",
       "permalink": null
     }
   },
@@ -7995,8 +8094,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2273,
-    "resetIn": 1272057,
-    "at": "2026-12-13T04:40:06.127Z"
+    "left": 2266,
+    "resetIn": 1227559,
+    "at": "2026-12-13T17:01:44.098Z"
   }
 }

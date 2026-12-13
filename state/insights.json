@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T02:25:45.053Z",
+  "at": "2026-12-13T17:01:44.239Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -4453,8 +4453,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-12T04:23:13.004Z",
-      "views": 7,
-      "reach": 7,
+      "views": 8,
+      "reach": 8,
       "saved": 1,
       "shares": 0,
       "likes": 0,
@@ -4604,6 +4604,98 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-13T02:24:56.166Z",
+      "views": 22,
+      "reach": 22,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 1
+    },
+    "2026-12-12-story-josiah-finds-the-book-of-the-law-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-13T02:25:41.087Z",
+      "views": 6,
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-02-story-peter-denies-rooster-crows-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-03T04:45:58.830Z",
+      "reactions": 35,
+      "comments": 0,
+      "engagementRate": 5.48,
+      "views": 639,
+      "shares": 0,
+      "reach": 603,
+      "totalTimeWatched": 75.92,
+      "averageTimeWatched": 6.65
+    },
+    "2026-12-02-story-peter-denies-rooster-crows-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-03T04:44:27.826Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.6,
+      "impressions": 125,
+      "reach": 119,
+      "shares": 1,
+      "clicks": 0
+    },
+    "2026-12-02-story-peter-denies-rooster-crows-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-03T04:44:16.358Z",
+      "reactions": 19,
+      "comments": 0,
+      "engagementRate": 5.41,
+      "views": 351
+    },
+    "2026-12-02-story-zechariah-struck-silent-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-03T04:45:58.893Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 2.78,
+      "views": 72,
+      "shares": 0,
+      "reach": 69,
+      "totalTimeWatched": 2.08,
+      "averageTimeWatched": 1.56
+    },
+    "2026-12-02-story-zechariah-struck-silent-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-03T04:44:26.194Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-02-story-zechariah-struck-silent-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-03T04:44:16.557Z",
+      "reactions": 6,
+      "comments": 0,
+      "engagementRate": 8.96,
+      "views": 67
+    },
+    "2026-12-13-story-joseph-dream-fear-not-call-his-name-jesus-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-13T16:30:30.527Z",
       "views": 0,
       "reach": 0,
       "saved": 0,
@@ -4612,10 +4704,22 @@
       "comments": 0,
       "total_interactions": 0
     },
-    "2026-12-12-story-josiah-finds-the-book-of-the-law-ig": {
+    "2026-12-13-repost-story-jeremiah-cistern-ebedmelech-rags-ig": {
       "platform": "ig",
       "kind": "reel",
-      "at": "2026-12-13T02:25:41.087Z",
+      "at": "2026-12-13T16:31:18.214Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-13-story-joseph-pharaoh-dreams-it-is-not-in-me-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-13T17:01:39.404Z",
       "views": 0,
       "reach": 0,
       "saved": 0,
