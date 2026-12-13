@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T10:45:09.826Z",
+  "at": "2026-12-13T02:25:45.053Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -4345,8 +4345,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-11T20:34:02.236Z",
-      "views": 26,
-      "reach": 27,
+      "views": 39,
+      "reach": 38,
       "saved": 0,
       "shares": 0,
       "likes": 1,
@@ -4357,8 +4357,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-11T20:34:57.417Z",
-      "views": 15,
-      "reach": 11,
+      "views": 17,
+      "reach": 13,
       "saved": 1,
       "shares": 0,
       "likes": 0,
@@ -4441,25 +4441,25 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-12T04:21:54.003Z",
-      "views": 13,
-      "reach": 15,
-      "saved": 0,
+      "views": 32,
+      "reach": 30,
+      "saved": 2,
       "shares": 0,
-      "likes": 0,
+      "likes": 2,
       "comments": 0,
-      "total_interactions": 0
+      "total_interactions": 4
     },
     "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-ig": {
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-12T04:23:13.004Z",
-      "views": 0,
-      "reach": 0,
-      "saved": 0,
+      "views": 7,
+      "reach": 7,
+      "saved": 1,
       "shares": 0,
       "likes": 0,
       "comments": 0,
-      "total_interactions": 0
+      "total_interactions": 1
     },
     "2026-11-30-story-lame-man-beautiful-gate-fb": {
       "platform": "fb",
@@ -4531,6 +4531,98 @@
       "reach": 96,
       "shares": 0,
       "clicks": 0
+    },
+    "2026-12-01-story-martha-mary-one-thing-needful-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-02T04:53:31.518Z",
+      "reactions": 80,
+      "comments": 0,
+      "engagementRate": 14.13,
+      "views": 566
+    },
+    "2026-12-01-story-philip-ethiopian-chariot-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-02T04:55:13.575Z",
+      "reactions": 14,
+      "comments": 1,
+      "engagementRate": 2.47,
+      "views": 608,
+      "shares": 0,
+      "reach": 582,
+      "totalTimeWatched": 80.65,
+      "averageTimeWatched": 7.47
+    },
+    "2026-12-01-story-philip-ethiopian-chariot-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-02T04:53:42.006Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.09,
+      "impressions": 183,
+      "reach": 173,
+      "shares": 0,
+      "clicks": 1
+    },
+    "2026-12-01-story-philip-ethiopian-chariot-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-02T04:53:31.824Z",
+      "reactions": 6,
+      "comments": 0,
+      "engagementRate": 3.75,
+      "views": 160
+    },
+    "2026-12-02-story-pool-of-bethesda-38-years-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-02T13:32:26.624Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 64,
+      "shares": 0,
+      "reach": 64,
+      "totalTimeWatched": 1.87,
+      "averageTimeWatched": 1.6
+    },
+    "2026-12-02-story-pool-of-bethesda-38-years-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-02T13:15:50.752Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 202,
+      "reach": 186,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-12-story-workers-vineyard-eleventh-hour-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-13T02:24:56.166Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-12-story-josiah-finds-the-book-of-the-law-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-13T02:25:41.087Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
     }
   }
 }
