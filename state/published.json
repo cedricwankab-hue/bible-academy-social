@@ -7640,10 +7640,13 @@
       "planned": "2026-12-12T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b1e02262efac0defcef77e3",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T02:28:41.087Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7718609744537079079",
+      "checkedAt": "2026-12-13T04:40:05.461Z",
+      "checks": 1,
+      "at": "2026-12-13T02:30:28.325Z"
     },
     "2026-12-12-story-workers-vineyard-eleventh-hour-fb": {
       "platform": "fb",
@@ -7651,10 +7654,13 @@
       "planned": "2026-12-12T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b1e02262efac0defcef77e4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T02:28:42.135Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/923443210795490/",
+      "checkedAt": "2026-12-13T04:40:05.566Z",
+      "checks": 1,
+      "at": "2026-12-13T02:28:57.255Z"
     },
     "2026-12-12-story-workers-vineyard-eleventh-hour-tt": {
       "platform": "tt",
@@ -7662,10 +7668,13 @@
       "planned": "2026-12-13T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b1e022774fb133409287021",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T02:28:42.766Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7718609849780538663",
+      "checkedAt": "2026-12-13T04:40:05.632Z",
+      "checks": 1,
+      "at": "2026-12-13T02:30:28.621Z"
     },
     "2026-12-12-story-workers-vineyard-eleventh-hour-yt": {
       "platform": "yt",
@@ -7673,10 +7682,13 @@
       "planned": "2026-12-13T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1e022757640054284fd574",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-13T02:28:43.183Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-13T04:40:05.718Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-12-12-story-josiah-finds-the-book-of-the-law-fb": {
       "platform": "fb",
@@ -7684,10 +7696,13 @@
       "planned": "2026-12-13T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1e022757640054284fd576",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T02:28:43.597Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1463870379066367/",
+      "checkedAt": "2026-12-13T04:40:05.801Z",
+      "checks": 1,
+      "at": "2026-12-13T02:28:57.450Z"
     },
     "2026-12-12-story-josiah-finds-the-book-of-the-law-tt": {
       "platform": "tt",
@@ -7695,9 +7710,23 @@
       "planned": "2026-12-13T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b1e022857640054284fd593",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T02:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7718609821792029991",
+      "checkedAt": "2026-12-13T04:40:05.984Z",
+      "checks": 1,
+      "at": "2026-12-13T02:31:58.906Z"
+    },
+    "2026-12-12-story-josiah-finds-the-book-of-the-law-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-13T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1e21a52efac0defcf7068d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-13T04:43:04.247Z",
       "permalink": null
     }
   },
@@ -7956,13 +7985,18 @@
       "id": "2026-12-04-story-elijah-chariot-of-fire-whirlwind-yt",
       "at": "2026-12-08T23:30:23.812Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-12-12-story-workers-vineyard-eleventh-hour-yt",
+      "at": "2026-12-13T04:40:05.801Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2286,
-    "resetIn": 1280118,
-    "at": "2026-12-13T02:25:44.911Z"
+    "left": 2273,
+    "resetIn": 1272057,
+    "at": "2026-12-13T04:40:06.127Z"
   }
 }
