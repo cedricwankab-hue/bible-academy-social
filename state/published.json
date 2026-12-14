@@ -7858,10 +7858,13 @@
       "planned": "2026-12-13T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b1f73705764005428bc9cb8",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-14T04:44:19.589Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-14T06:44:09.195Z",
+      "checks": 1,
+      "error": "Facebook was unable to process the media for this post. This can happen if the media URL is unreachable or the file format isn't supported. Try re-uploading the media and publishing again."
     },
     "2026-12-13-story-wise-and-foolish-builders-rock-sand-tt": {
       "platform": "tt",
@@ -7869,10 +7872,13 @@
       "planned": "2026-12-14T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b1f73715764005428bc9cbb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-14T04:44:20.906Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719015736978591009",
+      "checkedAt": "2026-12-14T06:44:09.329Z",
+      "checks": 1,
+      "at": "2026-12-14T04:46:13.404Z"
     },
     "2026-12-13-story-wise-and-foolish-builders-rock-sand-yt": {
       "platform": "yt",
@@ -7880,10 +7886,13 @@
       "planned": "2026-12-14T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1f73715f81751efe4b23cb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-14T04:44:21.486Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/vSr2eO3h-NM",
+      "checkedAt": "2026-12-14T06:44:09.404Z",
+      "checks": 1,
+      "at": "2026-12-14T04:44:32.229Z"
     },
     "2026-12-13-story-saul-obey-better-than-sacrifice-fb": {
       "platform": "fb",
@@ -7891,10 +7900,13 @@
       "planned": "2026-12-14T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1f73725764005428bc9cbd",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-14T04:44:21.850Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-14T06:44:09.494Z",
+      "checks": 1,
+      "error": "Facebook was unable to process the media for this post. This can happen if the media URL is unreachable or the file format isn't supported. Try re-uploading the media and publishing again."
     },
     "2026-12-13-story-saul-obey-better-than-sacrifice-tt": {
       "platform": "tt",
@@ -7902,10 +7914,13 @@
       "planned": "2026-12-14T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b1f73725764005428bc9cbe",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-14T04:44:22.432Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719015890175397153",
+      "checkedAt": "2026-12-14T06:44:09.587Z",
+      "checks": 1,
+      "at": "2026-12-14T04:46:13.268Z"
     },
     "2026-12-13-story-saul-obey-better-than-sacrifice-yt": {
       "platform": "yt",
@@ -7913,10 +7928,21 @@
       "planned": "2026-12-14T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b1f7373cc218f1d97e854c7",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-14T04:44:22.794Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/MZUzqYEsVXY",
+      "checkedAt": "2026-12-14T06:44:09.680Z",
+      "checks": 1,
+      "at": "2026-12-14T04:44:31.838Z"
+    },
+    "2026-12-13-story-saul-obey-better-than-sacrifice-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-14T06:44:09.194Z",
+      "planned": "2026-12-14T02:00:00.000Z",
+      "mediaId": "18178804888411995",
+      "permalink": "https://www.instagram.com/reel/Dg61jZ4BXO2/"
     }
   },
   "errors": [
@@ -8169,13 +8195,23 @@
       "id": "2026-12-13-story-saul-obey-better-than-sacrifice-ig",
       "at": "2026-12-14T04:41:19.589Z",
       "error": "POST /17841467603931873/media → 500 {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AYu5EIZ8zOcP0Pu-I7XifQe\"}"
+    },
+    {
+      "id": "2026-12-13-story-wise-and-foolish-builders-rock-sand-fb",
+      "at": "2026-12-14T06:44:09.329Z",
+      "error": "Buffer : Facebook was unable to process the media for this post. This can happen if the media URL is unreachable or the file format isn't supported. Try re-uploading the media and publishing again."
+    },
+    {
+      "id": "2026-12-13-story-saul-obey-better-than-sacrifice-fb",
+      "at": "2026-12-14T06:44:09.587Z",
+      "error": "Buffer : Facebook was unable to process the media for this post. This can happen if the media URL is unreachable or the file format isn't supported. Try re-uploading the media and publishing again."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2248,
-    "resetIn": 1185579,
-    "at": "2026-12-14T04:41:24.093Z"
+    "left": 2236,
+    "resetIn": 1178213,
+    "at": "2026-12-14T06:44:09.738Z"
   }
 }
