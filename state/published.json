@@ -5992,7 +5992,8 @@
       "permalink": "https://www.facebook.com/reel/1111508885265449/",
       "checkedAt": "2026-12-08T05:04:15.087Z",
       "checks": 1,
-      "at": "2026-12-03T13:15:39.223Z"
+      "at": "2026-12-03T13:15:39.223Z",
+      "metricsAt": "2026-12-14T04:42:06.886Z"
     },
     "2026-12-03-story-man-born-blind-one-thing-i-know-tt": {
       "platform": "tt",
@@ -6006,7 +6007,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715069642204613921?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T05:04:15.172Z",
       "checks": 1,
-      "at": "2026-12-03T13:32:18.768Z"
+      "at": "2026-12-03T13:32:18.768Z",
+      "metricsAt": "2026-12-14T04:42:07.053Z"
     },
     "2026-12-03-repost-story-jacob-wrestles-until-daybreak-fb": {
       "platform": "fb",
@@ -6020,7 +6022,8 @@
       "permalink": "https://www.facebook.com/reel/2174853086756077/",
       "checkedAt": "2026-12-08T05:04:15.239Z",
       "checks": 1,
-      "at": "2026-12-03T15:15:55.003Z"
+      "at": "2026-12-03T15:15:55.003Z",
+      "metricsAt": "2026-12-14T04:42:07.210Z"
     },
     "2026-12-03-repost-story-jacob-wrestles-until-daybreak-tt": {
       "platform": "tt",
@@ -6034,7 +6037,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715100535921265959?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T05:04:15.348Z",
       "checks": 1,
-      "at": "2026-12-03T15:32:03.069Z"
+      "at": "2026-12-03T15:32:03.069Z",
+      "metricsAt": "2026-12-14T04:42:07.341Z"
     },
     "2026-12-03-story-simeon-mine-eyes-have-seen-ig": {
       "platform": "ig",
@@ -6064,7 +6068,8 @@
       "permalink": "https://www.facebook.com/reel/1826129212027939/",
       "checkedAt": "2026-12-08T05:04:15.432Z",
       "checks": 1,
-      "at": "2026-12-04T04:49:56.848Z"
+      "at": "2026-12-04T04:49:56.848Z",
+      "metricsAt": "2026-12-14T04:42:18.048Z"
     },
     "2026-12-03-story-simeon-mine-eyes-have-seen-tt": {
       "platform": "tt",
@@ -6078,7 +6083,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715306458203606305?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T05:04:15.504Z",
       "checks": 1,
-      "at": "2026-12-04T04:51:28.622Z"
+      "at": "2026-12-04T04:51:28.622Z",
+      "metricsAt": "2026-12-14T04:42:18.236Z"
     },
     "2026-12-03-story-simeon-mine-eyes-have-seen-yt": {
       "platform": "yt",
@@ -7768,10 +7774,13 @@
       "planned": "2026-12-13T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ecf74bee0e9daaef20dda",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T17:04:39.404Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1150956141066416/",
+      "checkedAt": "2026-12-14T04:41:23.155Z",
+      "checks": 1,
+      "at": "2026-12-13T17:08:47.816Z"
     },
     "2026-12-13-story-joseph-dream-fear-not-call-his-name-jesus-tt": {
       "platform": "tt",
@@ -7779,10 +7788,13 @@
       "planned": "2026-12-13T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ecf7474fb1334096419e0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T17:04:40.489Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7718836724176129319",
+      "checkedAt": "2026-12-14T04:41:23.292Z",
+      "checks": 1,
+      "at": "2026-12-13T17:10:22.312Z"
     },
     "2026-12-13-repost-story-jeremiah-cistern-ebedmelech-rags-fb": {
       "platform": "fb",
@@ -7790,10 +7802,13 @@
       "planned": "2026-12-13T15:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ecf7557640054288d6b11",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T17:04:40.969Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1904473940709134/",
+      "checkedAt": "2026-12-14T04:41:23.446Z",
+      "checks": 1,
+      "at": "2026-12-13T17:08:46.056Z"
     },
     "2026-12-13-repost-story-jeremiah-cistern-ebedmelech-rags-tt": {
       "platform": "tt",
@@ -7801,10 +7816,13 @@
       "planned": "2026-12-13T15:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ecf76a50980c69c61b47b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T17:04:42.073Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7718836714000633121",
+      "checkedAt": "2026-12-14T04:41:23.619Z",
+      "checks": 1,
+      "at": "2026-12-13T17:10:18.650Z"
     },
     "2026-12-13-story-joseph-pharaoh-dreams-it-is-not-in-me-fb": {
       "platform": "fb",
@@ -7812,10 +7830,13 @@
       "planned": "2026-12-13T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ecf774e5641fbccd4e30d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1786409872430671/",
+      "checkedAt": "2026-12-14T04:41:23.784Z",
+      "checks": 1,
+      "at": "2026-12-13T17:15:28.718Z"
     },
     "2026-12-13-story-joseph-pharaoh-dreams-it-is-not-in-me-tt": {
       "platform": "tt",
@@ -7823,33 +7844,82 @@
       "planned": "2026-12-13T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b1ecf7774fb133409641a03",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-13T17:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7718842342681201953",
+      "checkedAt": "2026-12-14T04:41:23.960Z",
+      "checks": 1,
+      "at": "2026-12-13T17:31:51.226Z"
+    },
+    "2026-12-13-story-wise-and-foolish-builders-rock-sand-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-13T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1f73705764005428bc9cb8",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-14T04:44:19.589Z",
+      "permalink": null
+    },
+    "2026-12-13-story-wise-and-foolish-builders-rock-sand-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-14T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1f73715764005428bc9cbb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-14T04:44:20.906Z",
+      "permalink": null
+    },
+    "2026-12-13-story-wise-and-foolish-builders-rock-sand-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-14T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1f73715f81751efe4b23cb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-14T04:44:21.486Z",
+      "permalink": null
+    },
+    "2026-12-13-story-saul-obey-better-than-sacrifice-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-14T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1f73725764005428bc9cbd",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-14T04:44:21.850Z",
+      "permalink": null
+    },
+    "2026-12-13-story-saul-obey-better-than-sacrifice-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-14T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1f73725764005428bc9cbe",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-14T04:44:22.432Z",
+      "permalink": null
+    },
+    "2026-12-13-story-saul-obey-better-than-sacrifice-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-14T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b1f7373cc218f1d97e854c7",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-14T04:44:22.794Z",
       "permalink": null
     }
   },
   "errors": [
-    {
-      "id": "2026-11-07-guess-who-ruth-tt",
-      "at": "2026-11-07T08:52:24.187Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-07-guess-who-ruth-fb",
-      "at": "2026-11-07T08:52:24.322Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-07-guess-who-ruth-tt",
-      "at": "2026-11-07T10:50:37.749Z",
-      "error": "Buffer 429 [{\"message\":\"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade\",\"extensions\":{\"code\":\"RATE_LIMIT_EXCEEDED\",\"window\":\"30d\"}}]"
-    },
-    {
-      "id": "2026-11-10-guess-who-joseph-ig",
-      "at": "2026-11-10T13:05:55.786Z",
-      "error": "reel : traitement Instagram ERROR ERROR"
-    },
     {
       "id": "2026-11-10-guess-who-joseph-tt",
       "at": "2026-11-10T13:05:56.027Z",
@@ -8089,13 +8159,23 @@
       "id": "2026-12-12-story-workers-vineyard-eleventh-hour-yt",
       "at": "2026-12-13T04:40:05.801Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-12-13-story-wise-and-foolish-builders-rock-sand-ig",
+      "at": "2026-12-14T04:41:15.981Z",
+      "error": "POST /17841467603931873/media → 500 {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"A6Z9GtQe877OkynjVd8Cgb8\"}"
+    },
+    {
+      "id": "2026-12-13-story-saul-obey-better-than-sacrifice-ig",
+      "at": "2026-12-14T04:41:19.589Z",
+      "error": "POST /17841467603931873/media → 500 {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AYu5EIZ8zOcP0Pu-I7XifQe\"}"
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2266,
-    "resetIn": 1227559,
-    "at": "2026-12-13T17:01:44.098Z"
+    "left": 2248,
+    "resetIn": 1185579,
+    "at": "2026-12-14T04:41:24.093Z"
   }
 }
