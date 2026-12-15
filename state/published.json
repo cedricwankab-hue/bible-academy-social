@@ -7972,10 +7972,13 @@
       "planned": "2026-12-14T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b20ab96ac21d036a8d28fc1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T02:56:09.622Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/3879969998810911/",
+      "checkedAt": "2026-12-15T04:39:21.550Z",
+      "checks": 1,
+      "at": "2026-12-15T02:56:28.773Z"
     },
     "2026-12-14-story-unforgiving-servant-seventy-times-seven-tt": {
       "platform": "tt",
@@ -7983,10 +7986,13 @@
       "planned": "2026-12-15T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b20ab968f61f5c2da4a3d43",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T02:56:10.363Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719358949622910241",
+      "checkedAt": "2026-12-15T04:39:21.888Z",
+      "checks": 1,
+      "at": "2026-12-15T02:57:58.486Z"
     },
     "2026-12-14-story-unforgiving-servant-seventy-times-seven-yt": {
       "platform": "yt",
@@ -7994,10 +8000,13 @@
       "planned": "2026-12-15T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b20ab9748a3319c55129ed1",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-15T02:56:10.845Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-15T04:39:22.024Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-12-14-story-nathan-thou-art-the-man-fb": {
       "platform": "fb",
@@ -8005,10 +8014,13 @@
       "planned": "2026-12-15T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b20ab97de170f7913c5ac48",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T02:56:11.249Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1502948021769880/",
+      "checkedAt": "2026-12-15T04:39:22.191Z",
+      "checks": 1,
+      "at": "2026-12-15T02:56:29.791Z"
     },
     "2026-12-14-story-nathan-thou-art-the-man-tt": {
       "platform": "tt",
@@ -8016,10 +8028,13 @@
       "planned": "2026-12-15T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b20ab98de170f7913c5acb8",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T02:56:11.861Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719358817410075943",
+      "checkedAt": "2026-12-15T04:39:22.381Z",
+      "checks": 1,
+      "at": "2026-12-15T02:57:58.478Z"
     },
     "2026-12-14-story-nathan-thou-art-the-man-yt": {
       "platform": "yt",
@@ -8027,10 +8042,13 @@
       "planned": "2026-12-15T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b20ab98de170f7913c5acb9",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-15T02:56:12.254Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-15T04:39:22.540Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   },
   "errors": [
@@ -8293,13 +8311,23 @@
       "id": "2026-12-13-story-saul-obey-better-than-sacrifice-fb",
       "at": "2026-12-14T06:44:09.587Z",
       "error": "Buffer : Facebook was unable to process the media for this post. This can happen if the media URL is unreachable or the file format isn't supported. Try re-uploading the media and publishing again."
+    },
+    {
+      "id": "2026-12-14-story-unforgiving-servant-seventy-times-seven-yt",
+      "at": "2026-12-15T04:39:22.191Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-12-14-story-nathan-thou-art-the-man-yt",
+      "at": "2026-12-15T04:39:22.678Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2230,
-    "resetIn": 1105670,
-    "at": "2026-12-15T02:53:12.624Z"
+    "left": 2218,
+    "resetIn": 1099300,
+    "at": "2026-12-15T04:39:22.678Z"
   }
 }
