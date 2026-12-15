@@ -6204,7 +6204,8 @@
       "permalink": "https://www.facebook.com/reel/1151171024288488/",
       "checkedAt": "2026-12-08T11:18:32.545Z",
       "checks": 1,
-      "at": "2026-12-04T17:11:08.740Z"
+      "at": "2026-12-04T17:11:08.740Z",
+      "metricsAt": "2026-12-15T23:30:52.813Z"
     },
     "2026-12-04-repost-story-elisha-axe-head-floats-tt": {
       "platform": "tt",
@@ -6218,7 +6219,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715497592486071591?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T11:18:32.651Z",
       "checks": 1,
-      "at": "2026-12-04T17:11:56.837Z"
+      "at": "2026-12-04T17:11:56.837Z",
+      "metricsAt": "2026-12-15T23:30:53.066Z"
     },
     "2026-12-04-story-hagar-thou-god-seest-me-fb": {
       "platform": "fb",
@@ -6232,7 +6234,8 @@
       "permalink": "https://www.facebook.com/reel/1876905627087061/",
       "checkedAt": "2026-12-08T11:18:32.826Z",
       "checks": 1,
-      "at": "2026-12-04T17:15:38.259Z"
+      "at": "2026-12-04T17:15:38.259Z",
+      "metricsAt": "2026-12-15T23:30:53.272Z"
     },
     "2026-12-04-story-hagar-thou-god-seest-me-tt": {
       "platform": "tt",
@@ -6246,7 +6249,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715502585876139297?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T11:18:33.341Z",
       "checks": 1,
-      "at": "2026-12-04T17:32:35.235Z"
+      "at": "2026-12-04T17:32:35.235Z",
+      "metricsAt": "2026-12-15T23:30:53.425Z"
     },
     "2026-12-04-story-coin-in-the-fish-mouth-ig": {
       "platform": "ig",
@@ -6268,7 +6272,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122115974505534302",
       "checkedAt": "2026-12-08T23:30:22.181Z",
       "checks": 1,
-      "at": "2026-12-04T23:34:14.043Z"
+      "at": "2026-12-04T23:34:14.043Z",
+      "metricsAt": "2026-12-15T23:30:54.187Z"
     },
     "2026-12-04-hidden-details-8-peter-married-honey-serpent-tt": {
       "platform": "tt",
@@ -6282,7 +6287,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715596220080721185?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T23:30:22.338Z",
       "checks": 1,
-      "at": "2026-12-04T23:35:44.263Z"
+      "at": "2026-12-04T23:35:44.263Z",
+      "metricsAt": "2026-12-15T23:30:54.393Z"
     },
     "2026-12-04-story-coin-in-the-fish-mouth-fb": {
       "platform": "fb",
@@ -8049,6 +8055,88 @@
       "checkedAt": "2026-12-15T04:39:22.540Z",
       "checks": 1,
       "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    "2026-12-15-story-shunammite-it-is-well-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-15T22:46:37.874Z",
+      "planned": "2026-12-15T17:00:00.000Z",
+      "mediaId": "18111679523353462",
+      "permalink": "https://www.instagram.com/reel/Dg_IhNnJAAs/"
+    },
+    "2026-12-15-story-ten-virgins-door-was-shut-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-15T23:30:44.893Z",
+      "planned": "2026-12-15T23:30:00.000Z",
+      "mediaId": "18135267700867830",
+      "permalink": "https://www.instagram.com/reel/Dg_Nktmg_hb/"
+    },
+    "2026-12-15-story-shunammite-it-is-well-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-15T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b21cda5fd8f7c921cd6ffc5",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-15T23:33:44.893Z",
+      "permalink": null
+    },
+    "2026-12-15-story-shunammite-it-is-well-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-15T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b21cda671a67a0ed8d66ac8",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-15T23:33:45.833Z",
+      "permalink": null
+    },
+    "2026-12-15-repost-hidden-details-10-christmas-mary-went-with-haste-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-15T18:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b21cda696e59724dcbb770d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-15T23:33:46.292Z",
+      "permalink": null
+    },
+    "2026-12-15-repost-hidden-details-10-christmas-mary-went-with-haste-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-15T19:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b21cda77c4af8f7e6ae0934",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-15T23:33:46.767Z",
+      "permalink": null
+    },
+    "2026-12-15-christmas-break-quiet-time-home-edition-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-15T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b21cda847f497f327605b1c",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-15T23:33:47.823Z",
+      "permalink": null
+    },
+    "2026-12-15-christmas-break-quiet-time-home-edition-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-15T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b21cda947f497f327605b33",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-15T23:33:48.306Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -8326,8 +8414,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2218,
-    "resetIn": 1099300,
-    "at": "2026-12-15T04:39:22.678Z"
+    "left": 2212,
+    "resetIn": 1031414,
+    "at": "2026-12-15T23:30:49.285Z"
   }
 }
