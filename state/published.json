@@ -8078,10 +8078,13 @@
       "planned": "2026-12-15T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b21cda5fd8f7c921cd6ffc5",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T23:33:44.893Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1201467369219249/",
+      "checkedAt": "2026-12-16T04:44:09.594Z",
+      "checks": 1,
+      "at": "2026-12-15T23:33:56.746Z"
     },
     "2026-12-15-story-shunammite-it-is-well-tt": {
       "platform": "tt",
@@ -8089,10 +8092,13 @@
       "planned": "2026-12-15T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b21cda671a67a0ed8d66ac8",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T23:33:45.833Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719678172526071079",
+      "checkedAt": "2026-12-16T04:44:09.754Z",
+      "checks": 1,
+      "at": "2026-12-15T23:35:43.638Z"
     },
     "2026-12-15-repost-hidden-details-10-christmas-mary-went-with-haste-fb": {
       "platform": "fb",
@@ -8100,10 +8106,13 @@
       "planned": "2026-12-15T18:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b21cda696e59724dcbb770d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T23:33:46.292Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122118922599534302",
+      "checkedAt": "2026-12-16T04:44:09.899Z",
+      "checks": 1,
+      "at": "2026-12-15T23:34:12.979Z"
     },
     "2026-12-15-repost-hidden-details-10-christmas-mary-went-with-haste-tt": {
       "platform": "tt",
@@ -8111,10 +8120,13 @@
       "planned": "2026-12-15T19:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b21cda77c4af8f7e6ae0934",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T23:33:46.767Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719678061251185953",
+      "checkedAt": "2026-12-16T04:44:10.038Z",
+      "checks": 1,
+      "at": "2026-12-15T23:35:43.503Z"
     },
     "2026-12-15-christmas-break-quiet-time-home-edition-fb": {
       "platform": "fb",
@@ -8122,10 +8134,13 @@
       "planned": "2026-12-15T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b21cda847f497f327605b1c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T23:33:47.823Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122118922593534302",
+      "checkedAt": "2026-12-16T04:44:10.212Z",
+      "checks": 1,
+      "at": "2026-12-15T23:34:12.829Z"
     },
     "2026-12-15-christmas-break-quiet-time-home-edition-tt": {
       "platform": "tt",
@@ -8133,38 +8148,79 @@
       "planned": "2026-12-15T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b21cda947f497f327605b33",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-15T23:33:48.306Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719678098161044775",
+      "checkedAt": "2026-12-16T04:44:10.376Z",
+      "checks": 1,
+      "at": "2026-12-15T23:35:43.378Z"
+    },
+    "2026-12-15-story-joash-boy-king-hidden-six-years-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-16T04:44:06.909Z",
+      "planned": "2026-12-16T02:00:00.000Z",
+      "mediaId": "18161241175590179",
+      "permalink": "https://www.instagram.com/reel/Dg_xaT8g-el/"
+    },
+    "2026-12-15-story-ten-virgins-door-was-shut-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-15T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2217175737ad864467bb11",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-16T04:47:06.910Z",
+      "permalink": null
+    },
+    "2026-12-15-story-ten-virgins-door-was-shut-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-16T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b221717392630679040c79f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-16T04:47:07.529Z",
+      "permalink": null
+    },
+    "2026-12-15-story-ten-virgins-door-was-shut-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-16T00:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b22171815fab30c3c57638c",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-16T04:47:07.959Z",
+      "permalink": null
+    },
+    "2026-12-15-story-joash-boy-king-hidden-six-years-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-16T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b22171815fab30c3c57638d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-16T04:47:08.386Z",
+      "permalink": null
+    },
+    "2026-12-15-story-joash-boy-king-hidden-six-years-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-16T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b22171911a78920f86740eb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-16T04:47:08.914Z",
       "permalink": null
     }
   },
   "errors": [
-    {
-      "id": "2026-11-10-guess-who-joseph-tt",
-      "at": "2026-11-10T13:05:56.027Z",
-      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
-    },
-    {
-      "id": "2026-11-10-guess-who-joseph-fb",
-      "at": "2026-11-10T13:05:56.182Z",
-      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
-    },
-    {
-      "id": "2026-11-10-woman-at-the-well-john-4-fb",
-      "at": "2026-11-10T13:05:56.478Z",
-      "error": "Buffer refuse (InvalidInputError) : Invalid post: Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL.,"
-    },
-    {
-      "id": "2026-11-10-woman-at-the-well-john-4-tt",
-      "at": "2026-11-10T13:05:56.746Z",
-      "error": "Buffer refuse (InvalidInputError) : Invalid post: Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL.,"
-    },
-    {
-      "id": "2026-11-10-guess-who-joseph-ig",
-      "at": "2026-11-10T13:09:14.066Z",
-      "error": "reel : traitement Instagram ERROR ERROR"
-    },
     {
       "id": "2026-11-12-peter-character-7-slides-tt",
       "at": "2026-11-12T20:18:47.372Z",
@@ -8409,13 +8465,18 @@
       "id": "2026-12-14-story-nathan-thou-art-the-man-yt",
       "at": "2026-12-15T04:39:22.678Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-12-15-story-joash-boy-king-hidden-six-years-yt",
+      "at": "2026-12-16T04:44:09.593Z",
+      "error": "Buffer refuse (LimitReachedError) : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2212,
-    "resetIn": 1031414,
-    "at": "2026-12-15T23:30:49.285Z"
+    "left": 2194,
+    "resetIn": 1012612,
+    "at": "2026-12-16T04:44:10.513Z"
   }
 }
