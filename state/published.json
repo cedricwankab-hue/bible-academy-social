@@ -8223,11 +8223,6 @@
   "errors": [
     {
       "id": "2026-11-12-peter-character-7-slides-tt",
-      "at": "2026-11-12T20:18:47.372Z",
-      "error": "Buffer refuse (InvalidInputError) : Invalid post: TikTok posts cannot have more than 10 assets."
-    },
-    {
-      "id": "2026-11-12-peter-character-7-slides-tt",
       "at": "2026-11-13T02:00:32.994Z",
       "error": "Buffer refuse (InvalidInputError) : Invalid post: TikTok posts cannot have more than 10 assets."
     },
@@ -8470,13 +8465,18 @@
       "id": "2026-12-15-story-joash-boy-king-hidden-six-years-yt",
       "at": "2026-12-16T04:44:09.593Z",
       "error": "Buffer refuse (LimitReachedError) : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+    },
+    {
+      "id": "2026-12-15-story-joash-boy-king-hidden-six-years-yt",
+      "at": "2026-12-16T04:47:14.697Z",
+      "error": "Buffer refuse (LimitReachedError) : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2194,
-    "resetIn": 1012612,
-    "at": "2026-12-16T04:44:10.513Z"
+    "left": 2193,
+    "resetIn": 1012428,
+    "at": "2026-12-16T04:47:14.698Z"
   }
 }
