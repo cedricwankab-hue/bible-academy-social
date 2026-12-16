@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15T23:30:49.446Z",
+  "at": "2026-12-16T10:07:06.472Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -4986,8 +4986,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-15T22:46:37.874Z",
-      "views": 1,
-      "reach": 0,
+      "views": 2,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -4998,13 +4998,97 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-15T23:30:44.893Z",
-      "views": 0,
-      "reach": 0,
-      "saved": 0,
+      "views": 5,
+      "reach": 5,
+      "saved": 1,
       "shares": 0,
       "likes": 0,
       "comments": 0,
-      "total_interactions": 0
+      "total_interactions": 1
+    },
+    "2026-12-04-story-coin-in-the-fish-mouth-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-04T23:45:18.806Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 234,
+      "reach": 220,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-04-story-coin-in-the-fish-mouth-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-05T00:04:27.397Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 2,
+      "shares": 0,
+      "reach": 2,
+      "totalTimeWatched": 0.05,
+      "averageTimeWatched": 1.5
+    },
+    "2026-12-04-story-coin-in-the-fish-mouth-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-05T00:15:10.625Z",
+      "reactions": 4,
+      "comments": 1,
+      "engagementRate": 12.82,
+      "views": 39
+    },
+    "2026-12-04-story-elijah-chariot-of-fire-whirlwind-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-05T02:15:33.669Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.5,
+      "impressions": 199,
+      "reach": 190,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-04-story-elijah-chariot-of-fire-whirlwind-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-05T04:46:47.131Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 8.33,
+      "views": 12,
+      "shares": 0,
+      "reach": 9,
+      "totalTimeWatched": 0.25,
+      "averageTimeWatched": 1.15
+    },
+    "2026-12-05-story-road-to-emmaus-hearts-burn-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-05T13:54:44.622Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 3,
+      "shares": 0,
+      "reach": 2,
+      "totalTimeWatched": 0.03,
+      "averageTimeWatched": 0.67
+    },
+    "2026-12-15-story-joash-boy-king-hidden-six-years-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-16T04:44:06.909Z",
+      "views": 13,
+      "reach": 10,
+      "saved": 1,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0,
+      "total_interactions": 2
     }
   }
 }

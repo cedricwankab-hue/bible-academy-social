@@ -6302,7 +6302,8 @@
       "permalink": "https://www.facebook.com/reel/1521588519860001/",
       "checkedAt": "2026-12-08T23:30:22.615Z",
       "checks": 1,
-      "at": "2026-12-04T23:45:18.806Z"
+      "at": "2026-12-04T23:45:18.806Z",
+      "metricsAt": "2026-12-16T10:07:07.930Z"
     },
     "2026-12-04-story-coin-in-the-fish-mouth-tt": {
       "platform": "tt",
@@ -6316,7 +6317,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715603129915493671?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T23:30:22.962Z",
       "checks": 1,
-      "at": "2026-12-05T00:04:27.397Z"
+      "at": "2026-12-05T00:04:27.397Z",
+      "metricsAt": "2026-12-16T10:07:08.013Z"
     },
     "2026-12-04-story-coin-in-the-fish-mouth-yt": {
       "platform": "yt",
@@ -6330,7 +6332,8 @@
       "permalink": "https://www.youtube.com/shorts/I6g2okfe8eM",
       "checkedAt": "2026-12-08T23:30:23.242Z",
       "checks": 1,
-      "at": "2026-12-05T00:15:10.625Z"
+      "at": "2026-12-05T00:15:10.625Z",
+      "metricsAt": "2026-12-16T10:07:08.133Z"
     },
     "2026-12-04-story-elijah-chariot-of-fire-whirlwind-fb": {
       "platform": "fb",
@@ -6344,7 +6347,8 @@
       "permalink": "https://www.facebook.com/reel/1733433171446237/",
       "checkedAt": "2026-12-08T23:30:23.395Z",
       "checks": 1,
-      "at": "2026-12-05T02:15:33.669Z"
+      "at": "2026-12-05T02:15:33.669Z",
+      "metricsAt": "2026-12-16T10:07:08.285Z"
     },
     "2026-12-04-story-elijah-chariot-of-fire-whirlwind-ig": {
       "platform": "ig",
@@ -6366,7 +6370,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715676326811684129?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-08T23:30:23.544Z",
       "checks": 1,
-      "at": "2026-12-05T04:46:47.131Z"
+      "at": "2026-12-05T04:46:47.131Z",
+      "metricsAt": "2026-12-16T10:07:08.581Z"
     },
     "2026-12-04-story-elijah-chariot-of-fire-whirlwind-yt": {
       "platform": "yt",
@@ -6402,7 +6407,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7715817658930842919?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-09T04:42:03.752Z",
       "checks": 1,
-      "at": "2026-12-05T13:54:44.622Z"
+      "at": "2026-12-05T13:54:44.622Z",
+      "metricsAt": "2026-12-16T10:07:08.814Z"
     },
     "2026-12-05-story-road-to-emmaus-hearts-burn-fb": {
       "platform": "fb",
@@ -8170,10 +8176,13 @@
       "planned": "2026-12-15T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2217175737ad864467bb11",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T04:47:06.910Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/4464412997203974/",
+      "checkedAt": "2026-12-16T10:07:05.290Z",
+      "checks": 1,
+      "at": "2026-12-16T04:47:26.473Z"
     },
     "2026-12-15-story-ten-virgins-door-was-shut-tt": {
       "platform": "tt",
@@ -8181,10 +8190,13 @@
       "planned": "2026-12-16T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b221717392630679040c79f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T04:47:07.529Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719758899842256161",
+      "checkedAt": "2026-12-16T10:07:05.450Z",
+      "checks": 1,
+      "at": "2026-12-16T04:48:58.771Z"
     },
     "2026-12-15-story-ten-virgins-door-was-shut-yt": {
       "platform": "yt",
@@ -8192,10 +8204,13 @@
       "planned": "2026-12-16T00:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b22171815fab30c3c57638c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T04:47:07.959Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/_d85FfK2gfE",
+      "checkedAt": "2026-12-16T10:07:05.672Z",
+      "checks": 1,
+      "at": "2026-12-16T04:47:16.889Z"
     },
     "2026-12-15-story-joash-boy-king-hidden-six-years-fb": {
       "platform": "fb",
@@ -8203,10 +8218,13 @@
       "planned": "2026-12-16T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b22171815fab30c3c57638d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T04:47:08.386Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1700455828543787/",
+      "checkedAt": "2026-12-16T10:07:06.004Z",
+      "checks": 1,
+      "at": "2026-12-16T04:47:27.748Z"
     },
     "2026-12-15-story-joash-boy-king-hidden-six-years-tt": {
       "platform": "tt",
@@ -8214,9 +8232,34 @@
       "planned": "2026-12-16T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b22171911a78920f86740eb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T04:47:08.914Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719758932981320999",
+      "checkedAt": "2026-12-16T10:07:06.168Z",
+      "checks": 1,
+      "at": "2026-12-16T04:48:58.405Z"
+    },
+    "2026-12-16-story-father-believe-help-thou-mine-unbelief-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-16T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2262c878083b44cb28e79d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-16T13:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-16-story-father-believe-help-thou-mine-unbelief-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-16T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2262c949a8613af830c167",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-16T13:30:00.000Z",
       "permalink": null
     }
   },
@@ -8475,8 +8518,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2193,
-    "resetIn": 1012428,
-    "at": "2026-12-16T04:47:14.698Z"
+    "left": 2186,
+    "resetIn": 993237,
+    "at": "2026-12-16T10:07:06.254Z"
   }
 }
