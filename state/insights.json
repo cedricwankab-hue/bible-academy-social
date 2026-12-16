@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T10:07:06.472Z",
+  "at": "2026-12-16T19:59:03.082Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -5082,13 +5082,112 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-16T04:44:06.909Z",
-      "views": 13,
-      "reach": 10,
+      "views": 16,
+      "reach": 13,
       "saved": 1,
       "shares": 0,
       "likes": 1,
       "comments": 0,
       "total_interactions": 2
+    },
+    "2026-12-05-story-road-to-emmaus-hearts-burn-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-05T13:53:10.667Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 3.29,
+      "impressions": 213,
+      "reach": 199,
+      "shares": 1,
+      "clicks": 2
+    },
+    "2026-12-05-story-esau-sells-birthright-red-pottage-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-05T17:31:56.019Z",
+      "reactions": 8,
+      "comments": 0,
+      "engagementRate": 1.59,
+      "views": 504,
+      "shares": 0,
+      "reach": 504,
+      "totalTimeWatched": 31.8,
+      "averageTimeWatched": 3.26
+    },
+    "2026-12-05-story-esau-sells-birthright-red-pottage-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-05T17:15:39.903Z",
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 1.44,
+      "impressions": 209,
+      "reach": 193,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-05-saturday-reset-faith-edition-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "at": "2026-12-05T21:49:58.267Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-05-saturday-reset-faith-edition-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "at": "2026-12-05T21:51:28.616Z",
+      "reactions": 15,
+      "comments": 0,
+      "engagementRate": 2.45,
+      "views": 613,
+      "shares": 0,
+      "reach": 580,
+      "totalTimeWatched": 74.82,
+      "averageTimeWatched": 6.69
+    },
+    "2026-12-05-story-jesus-blesses-the-children-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-06T00:02:56.088Z",
+      "reactions": 21,
+      "comments": 0,
+      "engagementRate": 3,
+      "views": 701,
+      "shares": 0,
+      "reach": 685,
+      "totalTimeWatched": 39.08,
+      "averageTimeWatched": 3
+    },
+    "2026-12-16-story-deborah-barak-if-thou-wilt-go-with-me-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-16T19:57:16.964Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-16-repost-story-legion-man-among-the-tombs-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-16T19:58:58.062Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
     }
   }
 }
