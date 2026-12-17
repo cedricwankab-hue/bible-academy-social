@@ -6732,7 +6732,8 @@
       "permalink": "https://www.facebook.com/reel/2238747150370615/",
       "checkedAt": "2026-12-09T23:30:45.980Z",
       "checks": 1,
-      "at": "2026-12-06T23:45:21.286Z"
+      "at": "2026-12-06T23:45:21.286Z",
+      "metricsAt": "2026-12-17T23:30:58.301Z"
     },
     "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-ig": {
       "platform": "ig",
@@ -6762,7 +6763,8 @@
       "permalink": "https://www.youtube.com/shorts/r1CU6Rzg8rM",
       "checkedAt": "2026-12-09T23:30:46.122Z",
       "checks": 1,
-      "at": "2026-12-07T02:04:16.740Z"
+      "at": "2026-12-07T02:04:16.740Z",
+      "metricsAt": "2026-12-17T23:30:58.797Z"
     },
     "2026-12-06-story-hezekiah-fifteen-years-shadow-back-tt": {
       "platform": "tt",
@@ -6776,7 +6778,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716383648668257569?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-09T23:30:46.273Z",
       "checks": 1,
-      "at": "2026-12-07T02:31:49.541Z"
+      "at": "2026-12-07T02:31:49.541Z",
+      "metricsAt": "2026-12-17T23:30:58.909Z"
     },
     "2026-12-06-story-hezekiah-fifteen-years-shadow-back-fb": {
       "platform": "fb",
@@ -6790,7 +6793,8 @@
       "permalink": "https://www.facebook.com/reel/1179711181682287/",
       "checkedAt": "2026-12-09T23:30:46.461Z",
       "checks": 1,
-      "at": "2026-12-07T02:15:21.065Z"
+      "at": "2026-12-07T02:15:21.065Z",
+      "metricsAt": "2026-12-17T23:30:59.008Z"
     },
     "2026-12-06-story-hezekiah-fifteen-years-shadow-back-yt": {
       "platform": "yt",
@@ -6804,7 +6808,8 @@
       "permalink": "https://www.youtube.com/shorts/bCGF-GxBwVI",
       "checkedAt": "2026-12-09T23:30:46.599Z",
       "checks": 1,
-      "at": "2026-12-07T02:45:10.063Z"
+      "at": "2026-12-07T02:45:10.063Z",
+      "metricsAt": "2026-12-17T23:30:59.104Z"
     },
     "2026-12-07-story-withered-hand-stretch-forth-tt": {
       "platform": "tt",
@@ -6818,7 +6823,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7716554064712060193",
       "checkedAt": "2026-12-10T04:43:16.305Z",
       "checks": 1,
-      "at": "2026-12-07T13:32:29.778Z"
+      "at": "2026-12-07T13:32:29.778Z",
+      "metricsAt": "2026-12-17T23:30:59.205Z"
     },
     "2026-12-07-story-withered-hand-stretch-forth-fb": {
       "platform": "fb",
@@ -8594,10 +8600,13 @@
       "planned": "2026-12-17T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b24370078fc2021b70f0070",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-17T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122119308429534302",
+      "checkedAt": "2026-12-17T23:30:55.241Z",
+      "checks": 1,
+      "at": "2026-12-17T20:15:42.278Z"
     },
     "2026-12-17-read-luke-by-christmas-8-days-tt": {
       "platform": "tt",
@@ -8605,10 +8614,13 @@
       "planned": "2026-12-17T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b243701978e13739a44d14d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-17T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720372939018849575",
+      "checkedAt": "2026-12-17T23:30:55.342Z",
+      "checks": 1,
+      "at": "2026-12-17T20:31:53.078Z"
     },
     "2026-12-17-story-flight-to-egypt-by-night-fb": {
       "platform": "fb",
@@ -8630,6 +8642,47 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-18T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-17-story-flight-to-egypt-by-night-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-17T23:30:53.913Z",
+      "planned": "2026-12-17T23:30:00.000Z",
+      "mediaId": "18461554942121288",
+      "permalink": "https://www.instagram.com/reel/DhEXKeGRbm2/"
+    },
+    "2026-12-17-story-joseph-potiphar-left-his-garment-and-ran-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-18T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2470ae1944729d88944e72",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-17-story-joseph-potiphar-left-his-garment-and-ran-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-18T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2470ae51188606e6fcc977",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-17-story-joseph-potiphar-left-his-garment-and-ran-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-18T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2470af9ad967ec1ed931a0",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T02:45:00.000Z",
       "permalink": null
     }
   },
@@ -8893,8 +8946,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2122,
-    "resetIn": 873372,
-    "at": "2026-12-17T19:24:50.810Z"
+    "left": 2117,
+    "resetIn": 858607,
+    "at": "2026-12-17T23:30:55.435Z"
   }
 }

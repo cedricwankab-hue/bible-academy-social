@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T14:39:51.960Z",
+  "at": "2026-12-17T23:30:55.552Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -5285,13 +5285,13 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-17T02:01:49.424Z",
-      "views": 7,
-      "reach": 7,
-      "saved": 0,
+      "views": 16,
+      "reach": 14,
+      "saved": 3,
       "shares": 0,
       "likes": 1,
       "comments": 0,
-      "total_interactions": 1
+      "total_interactions": 4
     },
     "2026-12-06-story-leper-if-thou-wilt-fb": {
       "platform": "fb",
@@ -5372,6 +5372,110 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-17T14:39:48.544Z",
+      "views": 5,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-06T23:45:21.286Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 217,
+      "reach": 209,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-07T02:04:16.740Z",
+      "reactions": 13,
+      "comments": 0,
+      "engagementRate": 10.24,
+      "views": 127
+    },
+    "2026-12-06-story-hezekiah-fifteen-years-shadow-back-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-07T02:31:49.541Z",
+      "reactions": 15,
+      "comments": 0,
+      "engagementRate": 2.6,
+      "views": 616,
+      "shares": 1,
+      "reach": 602,
+      "totalTimeWatched": 47.9,
+      "averageTimeWatched": 4.14
+    },
+    "2026-12-06-story-hezekiah-fifteen-years-shadow-back-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-07T02:15:21.065Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.96,
+      "impressions": 51,
+      "reach": 43,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-06-story-hezekiah-fifteen-years-shadow-back-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-07T02:45:10.063Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 5.48,
+      "views": 73
+    },
+    "2026-12-07-story-withered-hand-stretch-forth-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-07T13:32:29.778Z",
+      "reactions": 10,
+      "comments": 0,
+      "engagementRate": 1.83,
+      "views": 545,
+      "shares": 0,
+      "reach": 545,
+      "totalTimeWatched": 32.35,
+      "averageTimeWatched": 3.15
+    },
+    "2026-12-17-story-solomon-two-mothers-bring-me-a-sword-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-17T19:23:36.639Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-17-repost-story-father-believe-help-thou-mine-unbelief-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-17T19:24:47.806Z",
+      "views": 4,
+      "reach": 3,
+      "saved": 1,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 1
+    },
+    "2026-12-17-story-flight-to-egypt-by-night-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-17T23:30:53.913Z",
       "views": 0,
       "reach": 0,
       "saved": 0,
