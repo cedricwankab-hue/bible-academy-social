@@ -6520,7 +6520,8 @@
       "permalink": "https://www.facebook.com/reel/1557033456305863/",
       "checkedAt": "2026-12-09T04:42:04.888Z",
       "checks": 1,
-      "at": "2026-12-05T23:45:23.324Z"
+      "at": "2026-12-05T23:45:23.324Z",
+      "metricsAt": "2026-12-17T02:02:01.028Z"
     },
     "2026-12-05-story-jesus-blesses-the-children-yt": {
       "platform": "yt",
@@ -6534,7 +6535,8 @@
       "permalink": "https://www.youtube.com/shorts/ONgLLwv3bJ8",
       "checkedAt": "2026-12-09T07:11:06.740Z",
       "checks": 1,
-      "at": "2026-12-06T00:15:05.325Z"
+      "at": "2026-12-06T00:15:05.325Z",
+      "metricsAt": "2026-12-17T02:02:01.195Z"
     },
     "2026-12-05-story-isaiah-here-am-i-send-me-tt": {
       "platform": "tt",
@@ -6548,7 +6550,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716012678275206433?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-09T07:11:07.123Z",
       "checks": 1,
-      "at": "2026-12-06T02:31:52.808Z"
+      "at": "2026-12-06T02:31:52.808Z",
+      "metricsAt": "2026-12-17T02:02:01.302Z"
     },
     "2026-12-05-story-jesus-blesses-the-children-ig": {
       "platform": "ig",
@@ -6578,7 +6581,8 @@
       "permalink": "https://www.facebook.com/reel/1203329535556428/",
       "checkedAt": "2026-12-09T07:11:07.391Z",
       "checks": 1,
-      "at": "2026-12-06T03:06:56.976Z"
+      "at": "2026-12-06T03:06:56.976Z",
+      "metricsAt": "2026-12-17T02:02:02.072Z"
     },
     "2026-12-05-story-isaiah-here-am-i-send-me-yt": {
       "platform": "yt",
@@ -6592,7 +6596,8 @@
       "permalink": "https://www.youtube.com/shorts/VIx-MaGgXhU",
       "checkedAt": "2026-12-09T07:11:07.596Z",
       "checks": 1,
-      "at": "2026-12-06T03:06:46.575Z"
+      "at": "2026-12-06T03:06:46.575Z",
+      "metricsAt": "2026-12-17T02:02:02.208Z"
     },
     "2026-12-06-story-leper-if-thou-wilt-ig": {
       "platform": "ig",
@@ -6614,7 +6619,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716182845353495841?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-09T07:11:07.814Z",
       "checks": 1,
-      "at": "2026-12-06T13:32:00.196Z"
+      "at": "2026-12-06T13:32:00.196Z",
+      "metricsAt": "2026-12-17T02:02:02.581Z"
     },
     "2026-12-06-story-leper-if-thou-wilt-fb": {
       "platform": "fb",
@@ -8296,10 +8302,13 @@
       "planned": "2026-12-16T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b22ed826cc3958aef07f293",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T20:01:58.062Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1695537532079682/",
+      "checkedAt": "2026-12-17T02:01:54.407Z",
+      "checks": 1,
+      "at": "2026-12-16T20:06:42.377Z"
     },
     "2026-12-16-story-deborah-barak-if-thou-wilt-go-with-me-tt": {
       "platform": "tt",
@@ -8307,10 +8316,13 @@
       "planned": "2026-12-16T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b22ed833cd13139e9caccb1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T20:01:59.052Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719995839959092519",
+      "checkedAt": "2026-12-17T02:01:54.511Z",
+      "checks": 1,
+      "at": "2026-12-16T20:08:17.046Z"
     },
     "2026-12-16-repost-story-legion-man-among-the-tombs-fb": {
       "platform": "fb",
@@ -8318,10 +8330,13 @@
       "planned": "2026-12-16T18:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b22ed845ee1b74468d55c85",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T20:01:59.492Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1161644950112004/",
+      "checkedAt": "2026-12-17T02:01:54.584Z",
+      "checks": 1,
+      "at": "2026-12-16T20:06:42.401Z"
     },
     "2026-12-16-repost-story-legion-man-among-the-tombs-tt": {
       "platform": "tt",
@@ -8329,10 +8344,13 @@
       "planned": "2026-12-16T19:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b22ed84c1701d6494a2cd5a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T20:02:00.233Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7719995872586550561",
+      "checkedAt": "2026-12-17T02:01:54.677Z",
+      "checks": 1,
+      "at": "2026-12-16T20:08:14.450Z"
     },
     "2026-12-16-bible-quiz-14-christmas-edition-titles-egypt-doves-fb": {
       "platform": "fb",
@@ -8340,10 +8358,13 @@
       "planned": "2026-12-16T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b22ed855ee1b74468d55c87",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122119101393534302",
+      "checkedAt": "2026-12-17T02:01:54.742Z",
+      "checks": 1,
+      "at": "2026-12-16T20:15:46.155Z"
     },
     "2026-12-16-bible-quiz-14-christmas-edition-titles-egypt-doves-tt": {
       "platform": "tt",
@@ -8351,9 +8372,102 @@
       "planned": "2026-12-16T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b22ed863fa8ea8f4f46a3cb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-16T20:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720001925709679911",
+      "checkedAt": "2026-12-17T02:01:54.828Z",
+      "checks": 1,
+      "at": "2026-12-16T20:32:15.571Z"
+    },
+    "2026-12-16-repost-story-belshazzar-handwriting-on-the-wall-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-17T01:21:41.786Z",
+      "planned": "2026-12-16T21:30:00.000Z",
+      "mediaId": "18132576244856170",
+      "permalink": "https://www.instagram.com/reel/DhB_Ck8BtA-/"
+    },
+    "2026-12-16-story-talents-buried-in-the-ground-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-17T01:23:10.749Z",
+      "planned": "2026-12-16T23:30:00.000Z",
+      "mediaId": "18126036037989062",
+      "permalink": "https://www.instagram.com/reel/DhB_NRrhiqe/"
+    },
+    "2026-12-16-story-job-lost-everything-and-worshipped-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-17T02:01:49.424Z",
+      "planned": "2026-12-17T02:00:00.000Z",
+      "mediaId": "18118836788606561",
+      "permalink": "https://www.instagram.com/reel/DhCDoodhHX5/"
+    },
+    "2026-12-16-repost-story-belshazzar-handwriting-on-the-wall-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-16T21:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b23428fb22d0a9fb23d9d9e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T02:04:49.424Z",
+      "permalink": null
+    },
+    "2026-12-16-repost-story-belshazzar-handwriting-on-the-wall-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-16T22:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b234290f2e4ce8c6e527a69",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T02:04:51.789Z",
+      "permalink": null
+    },
+    "2026-12-16-story-talents-buried-in-the-ground-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-16T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2342904de1011d29ecf695",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T02:04:52.179Z",
+      "permalink": null
+    },
+    "2026-12-16-story-talents-buried-in-the-ground-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-17T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b234290a514303c4dcaddb4",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T02:04:52.640Z",
+      "permalink": null
+    },
+    "2026-12-16-story-job-lost-everything-and-worshipped-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-17T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b234291f2e4ce8c6e527d6b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-16-story-job-lost-everything-and-worshipped-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-17T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b234292f2e4ce8c6e527d7b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T02:30:00.000Z",
       "permalink": null
     }
   },
@@ -8612,8 +8726,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2172,
-    "resetIn": 957720,
-    "at": "2026-12-16T19:59:02.918Z"
+    "left": 2154,
+    "resetIn": 935948,
+    "at": "2026-12-17T02:01:54.892Z"
   }
 }
