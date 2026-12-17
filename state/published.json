@@ -6634,7 +6634,8 @@
       "permalink": "https://www.facebook.com/reel/1169987918909878/",
       "checkedAt": "2026-12-09T07:11:07.982Z",
       "checks": 1,
-      "at": "2026-12-06T13:15:29.985Z"
+      "at": "2026-12-06T13:15:29.985Z",
+      "metricsAt": "2026-12-17T14:39:55.547Z"
     },
     "2026-12-06-story-rahab-scarlet-cord-ig": {
       "platform": "ig",
@@ -6656,7 +6657,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716286940127055137?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-09T07:11:08.173Z",
       "checks": 1,
-      "at": "2026-12-06T20:15:44.737Z"
+      "at": "2026-12-06T20:15:44.737Z",
+      "metricsAt": "2026-12-17T14:39:55.951Z"
     },
     "2026-12-06-story-rahab-scarlet-cord-fb": {
       "platform": "fb",
@@ -6670,7 +6672,8 @@
       "permalink": "https://www.facebook.com/reel/29337207985902026/",
       "checkedAt": "2026-12-09T07:11:08.346Z",
       "checks": 1,
-      "at": "2026-12-06T20:14:13.180Z"
+      "at": "2026-12-06T20:14:13.180Z",
+      "metricsAt": "2026-12-17T14:39:56.053Z"
     },
     "2026-12-06-bible-quiz-12-cleopas-uzziah-hagar-fb": {
       "platform": "fb",
@@ -6684,7 +6687,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122116471857534302",
       "checkedAt": "2026-12-09T23:30:45.570Z",
       "checks": 1,
-      "at": "2026-12-06T20:15:17.580Z"
+      "at": "2026-12-06T20:15:17.580Z",
+      "metricsAt": "2026-12-17T14:39:56.151Z"
     },
     "2026-12-06-bible-quiz-12-cleopas-uzziah-hagar-tt": {
       "platform": "tt",
@@ -6698,7 +6702,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716291026498932007?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-09T23:30:45.699Z",
       "checks": 1,
-      "at": "2026-12-06T20:31:53.408Z"
+      "at": "2026-12-06T20:31:53.408Z",
+      "metricsAt": "2026-12-17T14:39:56.254Z"
     },
     "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-tt": {
       "platform": "tt",
@@ -6712,7 +6717,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7716345230361890081?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-09T23:30:45.830Z",
       "checks": 1,
-      "at": "2026-12-07T00:01:29.285Z"
+      "at": "2026-12-07T00:01:29.285Z",
+      "metricsAt": "2026-12-17T14:39:56.368Z"
     },
     "2026-12-06-story-woman-caught-neither-do-i-condemn-thee-fb": {
       "platform": "fb",
@@ -8501,6 +8507,58 @@
       "checkedAt": "2026-12-17T07:38:36.283Z",
       "checks": 1,
       "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    "2026-12-17-story-bent-woman-eighteen-years-loosed-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-17T14:39:48.544Z",
+      "planned": "2026-12-17T13:00:00.000Z",
+      "mediaId": "18145900198627981",
+      "permalink": "https://www.instagram.com/reel/DhDaYNwxETx/"
+    },
+    "2026-12-17-story-bent-woman-eighteen-years-loosed-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-17T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b23f43670b907478f253a2a",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T14:42:48.545Z",
+      "permalink": null
+    },
+    "2026-12-17-story-bent-woman-eighteen-years-loosed-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-17T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b23f436bf80dbf1b5de8acb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T14:42:50.445Z",
+      "permalink": null
+    },
+    "2026-12-17-story-solomon-two-mothers-bring-me-a-sword-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-17T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b23f437df6b24cbe647cb57",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T17:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-17-story-solomon-two-mothers-bring-me-a-sword-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-17T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b23f437bf80dbf1b5de8b00",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T17:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -8763,8 +8821,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2140,
-    "resetIn": 915746,
-    "at": "2026-12-17T07:38:36.464Z"
+    "left": 2136,
+    "resetIn": 890471,
+    "at": "2026-12-17T14:39:51.790Z"
   }
 }
