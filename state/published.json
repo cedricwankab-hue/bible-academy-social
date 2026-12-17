@@ -8494,10 +8494,13 @@
       "planned": "2026-12-17T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2366bc4de1011d29f89064",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-17T04:39:11.679Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-17T07:38:36.283Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   },
   "errors": [
@@ -8750,13 +8753,18 @@
       "id": "2026-12-15-story-joash-boy-king-hidden-six-years-yt",
       "at": "2026-12-16T04:47:14.697Z",
       "error": "Buffer refuse (LimitReachedError) : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+    },
+    {
+      "id": "2026-12-16-story-job-lost-everything-and-worshipped-yt",
+      "at": "2026-12-17T07:38:36.464Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2141,
-    "resetIn": 926690,
-    "at": "2026-12-17T04:36:13.057Z"
+    "left": 2140,
+    "resetIn": 915746,
+    "at": "2026-12-17T07:38:36.464Z"
   }
 }
