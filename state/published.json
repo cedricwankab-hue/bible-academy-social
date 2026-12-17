@@ -8410,10 +8410,13 @@
       "planned": "2026-12-16T21:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b23428fb22d0a9fb23d9d9e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-17T02:04:49.424Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1693224126153768/",
+      "checkedAt": "2026-12-17T04:36:12.666Z",
+      "checks": 1,
+      "at": "2026-12-17T02:05:14.913Z"
     },
     "2026-12-16-repost-story-belshazzar-handwriting-on-the-wall-tt": {
       "platform": "tt",
@@ -8421,10 +8424,13 @@
       "planned": "2026-12-16T22:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b234290f2e4ce8c6e527a69",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-17T02:04:51.789Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720087979519216935",
+      "checkedAt": "2026-12-17T04:36:12.739Z",
+      "checks": 1,
+      "at": "2026-12-17T02:06:48.035Z"
     },
     "2026-12-16-story-talents-buried-in-the-ground-fb": {
       "platform": "fb",
@@ -8432,10 +8438,13 @@
       "planned": "2026-12-16T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2342904de1011d29ecf695",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-17T02:04:52.179Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1493439988809941/",
+      "checkedAt": "2026-12-17T04:36:12.799Z",
+      "checks": 1,
+      "at": "2026-12-17T02:05:16.299Z"
     },
     "2026-12-16-story-talents-buried-in-the-ground-tt": {
       "platform": "tt",
@@ -8443,10 +8452,13 @@
       "planned": "2026-12-17T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b234290a514303c4dcaddb4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-17T02:04:52.640Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720087902721412391",
+      "checkedAt": "2026-12-17T04:36:12.878Z",
+      "checks": 1,
+      "at": "2026-12-17T02:06:47.979Z"
     },
     "2026-12-16-story-job-lost-everything-and-worshipped-fb": {
       "platform": "fb",
@@ -8454,10 +8466,13 @@
       "planned": "2026-12-17T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b234291f2e4ce8c6e527d6b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-17T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2326749911437778/",
+      "checkedAt": "2026-12-17T04:36:12.944Z",
+      "checks": 1,
+      "at": "2026-12-17T02:15:37.639Z"
     },
     "2026-12-16-story-job-lost-everything-and-worshipped-tt": {
       "platform": "tt",
@@ -8465,9 +8480,23 @@
       "planned": "2026-12-17T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b234292f2e4ce8c6e527d7b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-17T02:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720094298997280039",
+      "checkedAt": "2026-12-17T04:36:13.004Z",
+      "checks": 1,
+      "at": "2026-12-17T02:31:52.198Z"
+    },
+    "2026-12-16-story-job-lost-everything-and-worshipped-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-17T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2366bc4de1011d29f89064",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-17T04:39:11.679Z",
       "permalink": null
     }
   },
@@ -8726,8 +8755,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2154,
-    "resetIn": 935948,
-    "at": "2026-12-17T02:01:54.892Z"
+    "left": 2141,
+    "resetIn": 926690,
+    "at": "2026-12-17T04:36:13.057Z"
   }
 }
