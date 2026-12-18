@@ -8748,10 +8748,13 @@
       "planned": "2026-12-18T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b254e0860678e1b1d358f49",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T15:18:19.478Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7720663804631158049?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-18T19:50:43.668Z",
+      "checks": 1,
+      "at": "2026-12-18T15:20:14.804Z"
     },
     "2026-12-18-story-caleb-give-me-this-mountain-tt": {
       "platform": "tt",
@@ -8759,10 +8762,13 @@
       "planned": "2026-12-18T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b254e09a03edf1240c0136d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7720697862144740647?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-18T19:50:43.758Z",
+      "checks": 1,
+      "at": "2026-12-18T17:32:43.541Z"
     },
     "2026-12-18-story-caleb-give-me-this-mountain-fb": {
       "platform": "fb",
@@ -8770,9 +8776,64 @@
       "planned": "2026-12-18T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b254e0aa836adf36fa2a5c1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T17:15:00.000Z",
+      "permalink": "https://www.facebook.com/reel/1080359524464029/",
+      "checkedAt": "2026-12-18T19:50:43.948Z",
+      "checks": 1,
+      "at": "2026-12-18T17:19:19.632Z"
+    },
+    "2026-12-18-story-caleb-give-me-this-mountain-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-18T19:50:40.490Z",
+      "planned": "2026-12-18T17:00:00.000Z",
+      "mediaId": "18105170192414442",
+      "permalink": "https://www.instagram.com/reel/DhGiv8zN8oE/"
+    },
+    "2026-12-18-hidden-details-11-christmas-jesus-family-tree-five-women-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-18T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b258e916fd6c774bcc65fe2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-18-hidden-details-11-christmas-jesus-family-tree-five-women-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-18T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b258e92e7c97fdf6b2ffb97",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T20:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-18-story-malchus-ear-healed-in-the-garden-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-19T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b258e932b182f5020c34bb4",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-19T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-18-story-malchus-ear-healed-in-the-garden-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-18T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b258e936fd6c774bcc6611c",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T23:45:00.000Z",
       "permalink": null
     }
   },
@@ -9036,8 +9097,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2095,
-    "resetIn": 801940,
-    "at": "2026-12-18T15:15:22.780Z"
+    "left": 2082,
+    "resetIn": 785419,
+    "at": "2026-12-18T19:50:44.046Z"
   }
 }
