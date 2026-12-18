@@ -7050,7 +7050,8 @@
       "permalink": "https://www.facebook.com/reel/1469399028047183/",
       "checkedAt": "2026-12-10T10:42:56.593Z",
       "checks": 1,
-      "at": "2026-12-09T04:45:26.196Z"
+      "at": "2026-12-09T04:45:26.196Z",
+      "metricsAt": "2026-12-18T23:30:48.869Z"
     },
     "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-yt": {
       "platform": "yt",
@@ -7064,7 +7065,8 @@
       "permalink": "https://www.youtube.com/shorts/RZyrYKq3X_Y",
       "checkedAt": "2026-12-10T10:42:56.657Z",
       "checks": 1,
-      "at": "2026-12-09T04:45:16.507Z"
+      "at": "2026-12-09T04:45:16.507Z",
+      "metricsAt": "2026-12-18T23:30:49.028Z"
     },
     "2026-12-08-story-cain-abel-my-brothers-keeper-tt": {
       "platform": "tt",
@@ -7078,7 +7080,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7717160480611093793",
       "checkedAt": "2026-12-10T10:42:56.745Z",
       "checks": 1,
-      "at": "2026-12-09T04:46:58.731Z"
+      "at": "2026-12-09T04:46:58.731Z",
+      "metricsAt": "2026-12-18T23:30:49.109Z"
     },
     "2026-12-08-story-cain-abel-my-brothers-keeper-fb": {
       "platform": "fb",
@@ -7092,7 +7095,8 @@
       "permalink": "https://www.facebook.com/reel/1688510086111748/",
       "checkedAt": "2026-12-11T03:57:41.541Z",
       "checks": 1,
-      "at": "2026-12-09T04:45:26.210Z"
+      "at": "2026-12-09T04:45:26.210Z",
+      "metricsAt": "2026-12-18T23:30:49.194Z"
     },
     "2026-12-08-story-cain-abel-my-brothers-keeper-yt": {
       "platform": "yt",
@@ -7106,7 +7110,8 @@
       "permalink": "https://www.youtube.com/shorts/Aw4TPd3dmIk",
       "checkedAt": "2026-12-11T03:57:41.610Z",
       "checks": 1,
-      "at": "2026-12-09T04:45:16.626Z"
+      "at": "2026-12-09T04:45:16.626Z",
+      "metricsAt": "2026-12-18T23:30:49.302Z"
     },
     "2026-12-09-story-daniel-ten-day-test-kings-meat-ig": {
       "platform": "ig",
@@ -7136,7 +7141,8 @@
       "permalink": "https://www.facebook.com/reel/1196222676171814/",
       "checkedAt": "2026-12-11T03:57:41.685Z",
       "checks": 1,
-      "at": "2026-12-09T23:33:57.110Z"
+      "at": "2026-12-09T23:33:57.110Z",
+      "metricsAt": "2026-12-18T23:30:49.925Z"
     },
     "2026-12-09-story-daniel-ten-day-test-kings-meat-tt": {
       "platform": "tt",
@@ -8798,10 +8804,13 @@
       "planned": "2026-12-18T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b258e916fd6c774bcc65fe2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122119494651534302",
+      "checkedAt": "2026-12-18T23:30:42.579Z",
+      "checks": 1,
+      "at": "2026-12-18T20:15:44.508Z"
     },
     "2026-12-18-hidden-details-11-christmas-jesus-family-tree-five-women-tt": {
       "platform": "tt",
@@ -8809,10 +8818,13 @@
       "planned": "2026-12-18T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b258e92e7c97fdf6b2ffb97",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720744149632240929",
+      "checkedAt": "2026-12-18T23:30:42.699Z",
+      "checks": 1,
+      "at": "2026-12-18T20:32:19.962Z"
     },
     "2026-12-18-story-malchus-ear-healed-in-the-garden-tt": {
       "platform": "tt",
@@ -8834,6 +8846,47 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-18T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-18-story-malchus-ear-healed-in-the-garden-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-18T23:30:40.929Z",
+      "planned": "2026-12-18T23:30:00.000Z",
+      "mediaId": "18204731164384299",
+      "permalink": "https://www.instagram.com/reel/DhG79PKMtqF/"
+    },
+    "2026-12-18-story-solomon-temple-fire-from-heaven-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-19T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b25c22147b676a506381d77",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-19T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-18-story-solomon-temple-fire-from-heaven-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-19T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b25c22247b676a506381d79",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-19T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-18-story-solomon-temple-fire-from-heaven-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-19T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b25c222f769fff115134172",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-19T02:45:00.000Z",
       "permalink": null
     }
   },
@@ -9097,8 +9150,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2082,
-    "resetIn": 785419,
-    "at": "2026-12-18T19:50:44.046Z"
+    "left": 2077,
+    "resetIn": 772220,
+    "at": "2026-12-18T23:30:42.785Z"
   }
 }
