@@ -8664,10 +8664,13 @@
       "planned": "2026-12-18T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2470ae1944729d88944e72",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1187796980309621/",
+      "checkedAt": "2026-12-18T04:37:34.412Z",
+      "checks": 1,
+      "at": "2026-12-18T02:15:24.812Z"
     },
     "2026-12-17-story-joseph-potiphar-left-his-garment-and-ran-tt": {
       "platform": "tt",
@@ -8675,10 +8678,13 @@
       "planned": "2026-12-18T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2470ae51188606e6fcc977",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720465349816241441",
+      "checkedAt": "2026-12-18T04:37:34.734Z",
+      "checks": 1,
+      "at": "2026-12-18T02:31:55.679Z"
     },
     "2026-12-17-story-joseph-potiphar-left-his-garment-and-ran-yt": {
       "platform": "yt",
@@ -8686,10 +8692,13 @@
       "planned": "2026-12-18T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2470af9ad967ec1ed931a0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/llEco6m9FeM",
+      "checkedAt": "2026-12-18T04:37:34.870Z",
+      "checks": 1,
+      "at": "2026-12-18T02:45:09.361Z"
     },
     "2026-12-17-story-joseph-potiphar-left-his-garment-and-ran-ig": {
       "platform": "ig",
@@ -8960,8 +8969,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2109,
-    "resetIn": 849347,
-    "at": "2026-12-18T02:05:15.736Z"
+    "left": 2106,
+    "resetIn": 840208,
+    "at": "2026-12-18T04:37:34.991Z"
   }
 }
