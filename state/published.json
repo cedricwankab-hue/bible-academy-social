@@ -6936,7 +6936,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7716754910993272097",
       "checkedAt": "2026-12-10T04:43:16.999Z",
       "checks": 1,
-      "at": "2026-12-08T02:32:02.511Z"
+      "at": "2026-12-08T02:32:02.511Z",
+      "metricsAt": "2026-12-18T15:15:27.078Z"
     },
     "2026-12-07-story-moses-hands-held-up-amalek-ig": {
       "platform": "ig",
@@ -6958,7 +6959,8 @@
       "permalink": "https://www.facebook.com/reel/969805622878952/",
       "checkedAt": "2026-12-10T10:42:56.250Z",
       "checks": 1,
-      "at": "2026-12-08T05:07:29.189Z"
+      "at": "2026-12-08T05:07:29.189Z",
+      "metricsAt": "2026-12-18T15:15:28.879Z"
     },
     "2026-12-07-story-moses-hands-held-up-amalek-yt": {
       "platform": "yt",
@@ -6972,7 +6974,8 @@
       "permalink": "https://www.youtube.com/shorts/ZL0XaCmvSIE",
       "checkedAt": "2026-12-10T10:42:56.324Z",
       "checks": 1,
-      "at": "2026-12-08T05:07:16.512Z"
+      "at": "2026-12-08T05:07:16.512Z",
+      "metricsAt": "2026-12-18T15:15:30.255Z"
     },
     "2026-12-08-repost-story-manna-bread-from-heaven-fb": {
       "platform": "fb",
@@ -6986,7 +6989,8 @@
       "permalink": "https://www.facebook.com/reel/1153168597467072/",
       "checkedAt": "2026-12-10T10:42:56.395Z",
       "checks": 1,
-      "at": "2026-12-08T15:15:56.149Z"
+      "at": "2026-12-08T15:15:56.149Z",
+      "metricsAt": "2026-12-18T15:15:30.590Z"
     },
     "2026-12-08-repost-story-manna-bread-from-heaven-tt": {
       "platform": "tt",
@@ -7000,7 +7004,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7716956155481689383",
       "checkedAt": "2026-12-10T10:42:56.469Z",
       "checks": 1,
-      "at": "2026-12-08T15:32:49.406Z"
+      "at": "2026-12-08T15:32:49.406Z",
+      "metricsAt": "2026-12-18T15:15:31.118Z"
     },
     "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-ig": {
       "platform": "ig",
@@ -7030,7 +7035,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7717160512668159265",
       "checkedAt": "2026-12-10T10:42:56.529Z",
       "checks": 1,
-      "at": "2026-12-09T04:46:58.189Z"
+      "at": "2026-12-09T04:46:58.189Z",
+      "metricsAt": "2026-12-18T15:15:32.563Z"
     },
     "2026-12-08-story-jesus-cleanses-temple-zeal-of-thine-house-fb": {
       "platform": "fb",
@@ -8720,9 +8726,53 @@
       "planned": "2026-12-18T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b24ec484242b7afb639b54c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T13:15:00.000Z",
+      "permalink": "https://www.facebook.com/reel/1754685602708919/",
+      "checkedAt": "2026-12-18T15:15:22.613Z",
+      "checks": 1,
+      "at": "2026-12-18T13:15:43.325Z"
+    },
+    "2026-12-18-story-deaf-man-ephphatha-be-opened-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-18T15:15:19.478Z",
+      "planned": "2026-12-18T13:00:00.000Z",
+      "mediaId": "17959615596303083",
+      "permalink": "https://www.instagram.com/reel/DhGDPHRu92F/"
+    },
+    "2026-12-18-story-deaf-man-ephphatha-be-opened-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-18T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b254e0860678e1b1d358f49",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T15:18:19.478Z",
+      "permalink": null
+    },
+    "2026-12-18-story-caleb-give-me-this-mountain-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-18T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b254e09a03edf1240c0136d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T17:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-18-story-caleb-give-me-this-mountain-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-18T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b254e0aa836adf36fa2a5c1",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-18T17:15:00.000Z",
       "permalink": null
     }
   },
@@ -8986,8 +9036,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2105,
-    "resetIn": 826967,
-    "at": "2026-12-18T08:18:16.649Z"
+    "left": 2095,
+    "resetIn": 801940,
+    "at": "2026-12-18T15:15:22.780Z"
   }
 }
