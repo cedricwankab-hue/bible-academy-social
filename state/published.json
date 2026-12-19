@@ -8952,10 +8952,13 @@
       "planned": "2026-12-19T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2695af7424fca923e47f26",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-19T14:36:18.884Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721024023894838567",
+      "checkedAt": "2026-12-19T18:53:11.110Z",
+      "checks": 1,
+      "at": "2026-12-19T14:38:13.604Z"
     },
     "2026-12-19-story-creation-let-there-be-light-tt": {
       "platform": "tt",
@@ -8963,10 +8966,13 @@
       "planned": "2026-12-19T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2695b03f69accb1ccd7c91",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-19T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721068841907801377",
+      "checkedAt": "2026-12-19T18:53:11.291Z",
+      "checks": 1,
+      "at": "2026-12-19T17:32:18.565Z"
     },
     "2026-12-19-story-creation-let-there-be-light-fb": {
       "platform": "fb",
@@ -8974,9 +8980,53 @@
       "planned": "2026-12-19T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2695b0bd21f8f7dd2378bb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-19T17:15:00.000Z",
+      "permalink": "https://www.facebook.com/reel/1800944497652469/",
+      "checkedAt": "2026-12-19T18:53:11.441Z",
+      "checks": 1,
+      "at": "2026-12-19T17:15:39.860Z"
+    },
+    "2026-12-19-story-creation-let-there-be-light-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-19T18:53:08.599Z",
+      "planned": "2026-12-19T17:00:00.000Z",
+      "mediaId": "18089818580331520",
+      "permalink": "https://www.instagram.com/reel/DhJA_AgvjV5/"
+    },
+    "2026-12-19-longest-night-faith-edition-winter-solstice-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-19T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b26d295544619e160b5ea3b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-19T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-19-longest-night-faith-edition-winter-solstice-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-19T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b26d295544619e160b5ea8a",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-19T20:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-19-story-rich-fool-bigger-barns-this-night-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-19T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b26d2978853afb10bde482b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-19T23:45:00.000Z",
       "permalink": null
     }
   },
@@ -9245,8 +9295,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2055,
-    "resetIn": 718062,
-    "at": "2026-12-19T14:33:21.188Z"
+    "left": 2043,
+    "resetIn": 702471,
+    "at": "2026-12-19T18:53:11.585Z"
   }
 }
