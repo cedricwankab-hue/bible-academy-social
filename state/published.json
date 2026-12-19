@@ -8868,10 +8868,13 @@
       "planned": "2026-12-19T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b25c22147b676a506381d77",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-19T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720836651626351905",
+      "checkedAt": "2026-12-19T04:42:43.610Z",
+      "checks": 1,
+      "at": "2026-12-19T02:31:52.924Z"
     },
     "2026-12-18-story-solomon-temple-fire-from-heaven-fb": {
       "platform": "fb",
@@ -8893,10 +8896,13 @@
       "planned": "2026-12-19T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b25c222f769fff115134172",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-19T02:45:00.000Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-19T04:42:43.839Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-12-18-story-solomon-temple-fire-from-heaven-ig": {
       "platform": "ig",
@@ -9162,13 +9168,18 @@
       "id": "2026-12-16-story-job-lost-everything-and-worshipped-yt",
       "at": "2026-12-17T07:38:36.464Z",
       "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+    },
+    {
+      "id": "2026-12-18-story-solomon-temple-fire-from-heaven-yt",
+      "at": "2026-12-19T04:42:43.943Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2068,
-    "resetIn": 761441,
-    "at": "2026-12-19T02:30:22.262Z"
+    "left": 2066,
+    "resetIn": 753499,
+    "at": "2026-12-19T04:42:43.943Z"
   }
 }
