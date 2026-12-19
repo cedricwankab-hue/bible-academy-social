@@ -8832,10 +8832,13 @@
       "planned": "2026-12-19T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b258e932b182f5020c34bb4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-19T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7720798381148212513",
+      "checkedAt": "2026-12-19T02:30:21.862Z",
+      "checks": 1,
+      "at": "2026-12-19T00:02:51.885Z"
     },
     "2026-12-18-story-malchus-ear-healed-in-the-garden-fb": {
       "platform": "fb",
@@ -8843,10 +8846,13 @@
       "planned": "2026-12-18T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b258e936fd6c774bcc6611c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-18T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1344024154519598/",
+      "checkedAt": "2026-12-19T02:30:22.016Z",
+      "checks": 1,
+      "at": "2026-12-18T23:45:28.188Z"
     },
     "2026-12-18-story-malchus-ear-healed-in-the-garden-ig": {
       "platform": "ig",
@@ -8873,10 +8879,13 @@
       "planned": "2026-12-19T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b25c22247b676a506381d79",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-19T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1175237288723528/",
+      "checkedAt": "2026-12-19T02:30:22.107Z",
+      "checks": 1,
+      "at": "2026-12-19T02:15:27.905Z"
     },
     "2026-12-18-story-solomon-temple-fire-from-heaven-yt": {
       "platform": "yt",
@@ -8888,6 +8897,14 @@
       "mode": "automatic",
       "dueAt": "2026-12-19T02:45:00.000Z",
       "permalink": null
+    },
+    "2026-12-18-story-solomon-temple-fire-from-heaven-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-19T02:30:21.861Z",
+      "planned": "2026-12-19T02:00:00.000Z",
+      "mediaId": "18122336648048446",
+      "permalink": "https://www.instagram.com/reel/DhHQghuv4BS/"
     }
   },
   "errors": [
@@ -9150,8 +9167,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2077,
-    "resetIn": 772220,
-    "at": "2026-12-18T23:30:42.785Z"
+    "left": 2068,
+    "resetIn": 761441,
+    "at": "2026-12-19T02:30:22.262Z"
   }
 }
