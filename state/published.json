@@ -7662,7 +7662,8 @@
       "permalink": "https://www.youtube.com/shorts/op1AVFICStY",
       "checkedAt": "2026-12-12T10:45:09.321Z",
       "checks": 1,
-      "at": "2026-12-12T04:26:31.235Z"
+      "at": "2026-12-12T04:26:31.235Z",
+      "metricsAt": "2026-12-20T20:07:45.831Z"
     },
     "2026-12-12-story-mary-of-bethany-ointment-let-her-alone-fb": {
       "platform": "fb",
@@ -7676,7 +7677,8 @@
       "permalink": "https://www.facebook.com/reel/1161065973298856/",
       "checkedAt": "2026-12-13T02:25:44.455Z",
       "checks": 1,
-      "at": "2026-12-12T13:15:44.151Z"
+      "at": "2026-12-12T13:15:44.151Z",
+      "metricsAt": "2026-12-20T20:07:45.967Z"
     },
     "2026-12-12-story-mary-of-bethany-ointment-let-her-alone-tt": {
       "platform": "tt",
@@ -7690,7 +7692,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7718409384161791271",
       "checkedAt": "2026-12-13T02:25:44.558Z",
       "checks": 1,
-      "at": "2026-12-12T13:32:00.330Z"
+      "at": "2026-12-12T13:32:00.330Z",
+      "metricsAt": "2026-12-20T20:07:46.055Z"
     },
     "2026-12-12-repost-story-canaanite-woman-crumbs-great-faith-fb": {
       "platform": "fb",
@@ -7704,7 +7707,8 @@
       "permalink": "https://www.facebook.com/reel/1195699013573473/",
       "checkedAt": "2026-12-13T02:25:44.659Z",
       "checks": 1,
-      "at": "2026-12-12T15:15:32.291Z"
+      "at": "2026-12-12T15:15:32.291Z",
+      "metricsAt": "2026-12-20T20:07:46.144Z"
     },
     "2026-12-12-repost-story-canaanite-woman-crumbs-great-faith-tt": {
       "platform": "tt",
@@ -7718,7 +7722,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7718440310820392231",
       "checkedAt": "2026-12-13T02:25:44.765Z",
       "checks": 1,
-      "at": "2026-12-12T15:32:01.709Z"
+      "at": "2026-12-12T15:32:01.709Z",
+      "metricsAt": "2026-12-20T20:07:46.293Z"
     },
     "2026-12-12-story-workers-vineyard-eleventh-hour-ig": {
       "platform": "ig",
@@ -7748,7 +7753,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7718609744537079079",
       "checkedAt": "2026-12-13T04:40:05.461Z",
       "checks": 1,
-      "at": "2026-12-13T02:30:28.325Z"
+      "at": "2026-12-13T02:30:28.325Z",
+      "metricsAt": "2026-12-20T20:07:46.923Z"
     },
     "2026-12-12-story-workers-vineyard-eleventh-hour-fb": {
       "platform": "fb",
@@ -9192,10 +9198,13 @@
       "planned": "2026-12-20T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2809c9cdca2b4c2a9b9622",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-20T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/931039596702015/",
+      "checkedAt": "2026-12-20T20:07:41.441Z",
+      "checks": 1,
+      "at": "2026-12-20T17:15:38.173Z"
     },
     "2026-12-20-story-abraham-count-the-stars-tt": {
       "platform": "tt",
@@ -9203,10 +9212,13 @@
       "planned": "2026-12-20T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2809cb1ade8fa540ac4665",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-20T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721439869649603879",
+      "checkedAt": "2026-12-20T20:07:41.500Z",
+      "checks": 1,
+      "at": "2026-12-20T17:31:12.714Z"
     },
     "2026-12-20-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-fb": {
       "platform": "fb",
@@ -9228,6 +9240,28 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-20T20:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-story-lost-coin-light-a-candle-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-20T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b28358cf2c012c1b77ade65",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-20T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-story-lost-coin-light-a-candle-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-21T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b28358dc7a6e541bd5f9b92",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T00:00:00.000Z",
       "permalink": null
     }
   },
@@ -9506,8 +9540,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2004,
-    "resetIn": 622794,
-    "at": "2026-12-20T17:01:09.293Z"
+    "left": 2000,
+    "resetIn": 611601,
+    "at": "2026-12-20T20:07:41.573Z"
   }
 }

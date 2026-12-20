@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T11:13:04.946Z",
+  "at": "2026-12-20T20:07:41.815Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -5452,8 +5452,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-17T19:23:36.639Z",
-      "views": 0,
-      "reach": 0,
+      "views": 2,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -5985,8 +5985,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-19T18:53:08.599Z",
-      "views": 8,
-      "reach": 6,
+      "views": 11,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6080,8 +6080,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-20T04:44:55.006Z",
-      "views": 0,
-      "reach": 0,
+      "views": 2,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6159,6 +6159,102 @@
       "reach": 621,
       "totalTimeWatched": 42.37,
       "averageTimeWatched": 3.65
+    },
+    "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-12T04:26:31.235Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 10,
+      "views": 40
+    },
+    "2026-12-12-story-mary-of-bethany-ointment-let-her-alone-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-12T13:15:44.151Z",
+      "reactions": 3,
+      "comments": 0,
+      "engagementRate": 1.46,
+      "impressions": 206,
+      "reach": 193,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-12-story-mary-of-bethany-ointment-let-her-alone-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-12T13:32:00.330Z",
+      "reactions": 17,
+      "comments": 0,
+      "engagementRate": 3.44,
+      "views": 494,
+      "shares": 0,
+      "reach": 494,
+      "totalTimeWatched": 32.13,
+      "averageTimeWatched": 3.46
+    },
+    "2026-12-12-repost-story-canaanite-woman-crumbs-great-faith-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-12T15:15:32.291Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 120,
+      "reach": 114,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-12-repost-story-canaanite-woman-crumbs-great-faith-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-12T15:32:01.709Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 1,
+      "shares": 0,
+      "reach": 1,
+      "totalTimeWatched": 0.6,
+      "averageTimeWatched": 36.88
+    },
+    "2026-12-12-bible-quiz-13-crumbs-ajalon-elijah-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "at": "2026-12-13T02:30:28.325Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 318,
+      "shares": 0,
+      "reach": 299,
+      "totalTimeWatched": 65.85,
+      "averageTimeWatched": 11.49
+    },
+    "2026-12-20-story-mary-visits-elisabeth-babe-leaped-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-20T16:13:07.322Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-20-story-abraham-count-the-stars-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-20T17:00:54.608Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
     }
   }
 }
