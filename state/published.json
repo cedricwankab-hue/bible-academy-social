@@ -9226,10 +9226,13 @@
       "planned": "2026-12-20T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2809cc0a2e7b2b42815016",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-20T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122119923363534302",
+      "checkedAt": "2026-12-20T23:36:12.065Z",
+      "checks": 1,
+      "at": "2026-12-20T20:15:25.902Z"
     },
     "2026-12-20-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-tt": {
       "platform": "tt",
@@ -9237,10 +9240,13 @@
       "planned": "2026-12-20T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2809d2544619e16022b9a4",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-20T20:30:00.000Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-20T23:36:12.213Z",
+      "checks": 1,
+      "error": "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
     },
     "2026-12-20-story-lost-coin-light-a-candle-fb": {
       "platform": "fb",
@@ -9262,6 +9268,47 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-21T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-story-lost-coin-light-a-candle-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-20T23:36:10.521Z",
+      "planned": "2026-12-20T23:30:00.000Z",
+      "mediaId": "18325377943303926",
+      "permalink": "https://www.instagram.com/reel/DhMGLkYuU4n/"
+    },
+    "2026-12-20-story-moses-strikes-the-rock-twice-meribah-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-21T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b28666b544619e1604754d4",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-story-moses-strikes-the-rock-twice-meribah-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-21T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b28666b544619e1604754dc",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-story-moses-strikes-the-rock-twice-meribah-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-21T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b28666b0a2e7b2b42a604ba",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T02:45:00.000Z",
       "permalink": null
     }
   },
@@ -9535,13 +9582,18 @@
       "id": "2026-12-20-repost-longest-night-faith-edition-winter-solstice-tt",
       "at": "2026-12-20T17:01:09.293Z",
       "error": "Buffer : TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
+    },
+    {
+      "id": "2026-12-20-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-tt",
+      "at": "2026-12-20T23:36:12.358Z",
+      "error": "Buffer : TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2000,
-    "resetIn": 611601,
-    "at": "2026-12-20T20:07:41.573Z"
+    "left": 1989,
+    "resetIn": 599090,
+    "at": "2026-12-20T23:36:12.358Z"
   }
 }
