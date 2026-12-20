@@ -9134,10 +9134,13 @@
       "planned": "2026-12-20T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b27b83fcdca2b4c2a7c6486",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-20T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1637203997731442/",
+      "checkedAt": "2026-12-20T17:01:08.455Z",
+      "checks": 1,
+      "at": "2026-12-20T13:15:43.358Z"
     },
     "2026-12-20-story-mary-visits-elisabeth-babe-leaped-tt": {
       "platform": "tt",
@@ -9145,10 +9148,13 @@
       "planned": "2026-12-20T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b27b840cdca2b4c2a7c64a3",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-20T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721378093776096545",
+      "checkedAt": "2026-12-20T17:01:08.707Z",
+      "checks": 1,
+      "at": "2026-12-20T13:32:39.891Z"
     },
     "2026-12-20-repost-longest-night-faith-edition-winter-solstice-tt": {
       "platform": "tt",
@@ -9156,9 +9162,72 @@
       "planned": "2026-12-20T15:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b27b840ba690c34a13db9ac",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-20T15:30:00.000Z",
+      "permalink": null,
+      "checkedAt": "2026-12-20T17:01:09.077Z",
+      "checks": 1,
+      "error": "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
+    },
+    "2026-12-20-story-mary-visits-elisabeth-babe-leaped-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-20T16:13:07.322Z",
+      "planned": "2026-12-20T13:00:00.000Z",
+      "mediaId": "18673085041003820",
+      "permalink": "https://www.instagram.com/reel/DhLTbmcI8Y4/"
+    },
+    "2026-12-20-story-abraham-count-the-stars-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-20T17:00:54.608Z",
+      "planned": "2026-12-20T17:00:00.000Z",
+      "mediaId": "18137960446846974",
+      "permalink": "https://www.instagram.com/reel/DhLY6pfsKvB/"
+    },
+    "2026-12-20-story-abraham-count-the-stars-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-20T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2809c9cdca2b4c2a9b9622",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-20T17:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-story-abraham-count-the-stars-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-20T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2809cb1ade8fa540ac4665",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-20T17:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-20T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2809cc0a2e7b2b42815016",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-20T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-20T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2809d2544619e16022b9a4",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-20T20:30:00.000Z",
       "permalink": null
     }
   },
@@ -9427,13 +9496,18 @@
       "id": "2026-12-19-longest-night-faith-edition-winter-solstice-tt",
       "at": "2026-12-19T21:56:04.738Z",
       "error": "Buffer : TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
+    },
+    {
+      "id": "2026-12-20-repost-longest-night-faith-edition-winter-solstice-tt",
+      "at": "2026-12-20T17:01:09.293Z",
+      "error": "Buffer : TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2017,
-    "resetIn": 643679,
-    "at": "2026-12-20T11:13:04.551Z"
+    "left": 2004,
+    "resetIn": 622794,
+    "at": "2026-12-20T17:01:09.293Z"
   }
 }
