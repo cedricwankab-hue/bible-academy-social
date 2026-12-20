@@ -7556,7 +7556,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7718148505717542177",
       "checkedAt": "2026-12-12T04:23:16.412Z",
       "checks": 1,
-      "at": "2026-12-11T20:39:58.278Z"
+      "at": "2026-12-11T20:39:58.278Z",
+      "metricsAt": "2026-12-20T11:13:09.569Z"
     },
     "2026-12-11-story-nazareth-rejects-jesus-brow-of-the-hill-ig": {
       "platform": "ig",
@@ -7586,7 +7587,8 @@
       "permalink": "https://www.facebook.com/reel/1166604915849776/",
       "checkedAt": "2026-12-12T10:45:08.439Z",
       "checks": 1,
-      "at": "2026-12-12T04:26:28.011Z"
+      "at": "2026-12-12T04:26:28.011Z",
+      "metricsAt": "2026-12-20T11:13:10.244Z"
     },
     "2026-12-11-story-nazareth-rejects-jesus-brow-of-the-hill-tt": {
       "platform": "tt",
@@ -7600,7 +7602,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7718268859391741223",
       "checkedAt": "2026-12-12T10:45:08.641Z",
       "checks": 1,
-      "at": "2026-12-12T04:27:58.789Z"
+      "at": "2026-12-12T04:27:58.789Z",
+      "metricsAt": "2026-12-20T11:13:10.414Z"
     },
     "2026-12-11-story-nazareth-rejects-jesus-brow-of-the-hill-yt": {
       "platform": "yt",
@@ -7614,7 +7617,8 @@
       "permalink": "https://www.youtube.com/shorts/PK9xvhmfZ94",
       "checkedAt": "2026-12-12T10:45:08.838Z",
       "checks": 1,
-      "at": "2026-12-12T04:26:16.448Z"
+      "at": "2026-12-12T04:26:16.448Z",
+      "metricsAt": "2026-12-20T11:13:10.555Z"
     },
     "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-fb": {
       "platform": "fb",
@@ -7628,7 +7632,8 @@
       "permalink": "https://www.facebook.com/reel/2048098669192831/",
       "checkedAt": "2026-12-12T10:45:08.990Z",
       "checks": 1,
-      "at": "2026-12-12T04:26:25.922Z"
+      "at": "2026-12-12T04:26:25.922Z",
+      "metricsAt": "2026-12-20T11:13:10.625Z"
     },
     "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-tt": {
       "platform": "tt",
@@ -7642,7 +7647,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7718268778630466849",
       "checkedAt": "2026-12-12T10:45:09.138Z",
       "checks": 1,
-      "at": "2026-12-12T04:28:13.073Z"
+      "at": "2026-12-12T04:28:13.073Z",
+      "metricsAt": "2026-12-20T11:13:10.677Z"
     },
     "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-yt": {
       "platform": "yt",
@@ -9121,6 +9127,39 @@
       "planned": "2026-12-20T02:00:00.000Z",
       "mediaId": "18155419546478738",
       "permalink": "https://www.instagram.com/reel/DhKEr6OOx9q/"
+    },
+    "2026-12-20-story-mary-visits-elisabeth-babe-leaped-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-20T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b27b83fcdca2b4c2a7c6486",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-20T13:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-story-mary-visits-elisabeth-babe-leaped-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-20T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b27b840cdca2b4c2a7c64a3",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-20T13:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-20-repost-longest-night-faith-edition-winter-solstice-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-20T15:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b27b840ba690c34a13db9ac",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-20T15:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -9393,8 +9432,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2026,
-    "resetIn": 666967,
-    "at": "2026-12-20T04:44:55.397Z"
+    "left": 2017,
+    "resetIn": 643679,
+    "at": "2026-12-20T11:13:04.551Z"
   }
 }

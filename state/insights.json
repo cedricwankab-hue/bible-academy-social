@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T04:44:55.501Z",
+  "at": "2026-12-20T11:13:04.946Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -6068,8 +6068,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-20T00:35:57.150Z",
-      "views": 2,
-      "reach": 1,
+      "views": 3,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6087,6 +6087,78 @@
       "likes": 0,
       "comments": 0,
       "total_interactions": 0
+    },
+    "2026-12-11-repost-hidden-details-9-christmas-wise-men-house-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "at": "2026-12-11T20:39:58.278Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 0.97,
+      "views": 414,
+      "shares": 0,
+      "reach": 409,
+      "totalTimeWatched": 26.55,
+      "averageTimeWatched": 3.52
+    },
+    "2026-12-11-story-nazareth-rejects-jesus-brow-of-the-hill-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-12T04:26:28.011Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 3.57,
+      "impressions": 56,
+      "reach": 52,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-11-story-nazareth-rejects-jesus-brow-of-the-hill-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-12T04:27:58.789Z",
+      "reactions": 12,
+      "comments": 0,
+      "engagementRate": 2.01,
+      "views": 596,
+      "shares": 0,
+      "reach": 596,
+      "totalTimeWatched": 44.05,
+      "averageTimeWatched": 3.96
+    },
+    "2026-12-11-story-nazareth-rejects-jesus-brow-of-the-hill-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-12T04:26:16.448Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 7.27,
+      "views": 55
+    },
+    "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-12T04:26:25.922Z",
+      "reactions": 4,
+      "comments": 0,
+      "engagementRate": 1.83,
+      "impressions": 218,
+      "reach": 208,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-11-story-hezekiah-spreads-letter-before-the-lord-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-12T04:28:13.073Z",
+      "reactions": 15,
+      "comments": 0,
+      "engagementRate": 2.39,
+      "views": 628,
+      "shares": 0,
+      "reach": 621,
+      "totalTimeWatched": 42.37,
+      "averageTimeWatched": 3.65
     }
   }
 }
