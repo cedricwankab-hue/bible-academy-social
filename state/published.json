@@ -9036,10 +9036,13 @@
       "planned": "2026-12-19T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b26d2978853afb10bde482b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-19T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2282980003103801/",
+      "checkedAt": "2026-12-20T00:35:57.151Z",
+      "checks": 1,
+      "at": "2026-12-19T23:45:27.182Z"
     },
     "2026-12-19-story-rich-fool-bigger-barns-this-night-tt": {
       "platform": "tt",
@@ -9047,10 +9050,13 @@
       "planned": "2026-12-20T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b26fd738853afb10bec24ea",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-20T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721169319203310881",
+      "checkedAt": "2026-12-20T00:35:57.335Z",
+      "checks": 1,
+      "at": "2026-12-20T00:03:02.018Z"
     },
     "2026-12-19-story-david-jonathan-covenant-arrows-tt": {
       "platform": "tt",
@@ -9084,6 +9090,14 @@
       "mode": "automatic",
       "dueAt": "2026-12-20T02:45:00.000Z",
       "permalink": null
+    },
+    "2026-12-19-story-rich-fool-bigger-barns-this-night-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-20T00:35:57.150Z",
+      "planned": "2026-12-19T23:30:00.000Z",
+      "mediaId": "18107758376034956",
+      "permalink": "https://www.instagram.com/reel/DhJoMm5iGSs/"
     }
   },
   "errors": [
@@ -9356,8 +9370,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2037,
-    "resetIn": 691498,
-    "at": "2026-12-19T21:56:04.738Z"
+    "left": 2029,
+    "resetIn": 681905,
+    "at": "2026-12-20T00:35:57.477Z"
   }
 }
