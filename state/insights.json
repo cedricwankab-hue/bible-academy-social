@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T02:43:03.107Z",
+  "at": "2026-12-21T09:45:09.269Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -6248,8 +6248,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-20T17:00:54.608Z",
-      "views": 9,
-      "reach": 7,
+      "views": 28,
+      "reach": 26,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6331,8 +6331,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-20T23:36:10.521Z",
-      "views": 2,
-      "reach": 0,
+      "views": 9,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6350,6 +6350,82 @@
       "likes": 0,
       "comments": 0,
       "total_interactions": 0
+    },
+    "2026-12-13-story-joseph-dream-fear-not-call-his-name-jesus-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-13T17:10:22.312Z",
+      "reactions": 13,
+      "comments": 0,
+      "engagementRate": 2.1,
+      "views": 620,
+      "shares": 0,
+      "reach": 615,
+      "totalTimeWatched": 47.25,
+      "averageTimeWatched": 3.98
+    },
+    "2026-12-13-repost-story-jeremiah-cistern-ebedmelech-rags-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-13T17:08:46.056Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 207,
+      "reach": 197,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-13-repost-story-jeremiah-cistern-ebedmelech-rags-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-13T17:10:18.650Z",
+      "reactions": 7,
+      "comments": 0,
+      "engagementRate": 1.76,
+      "views": 397,
+      "shares": 0,
+      "reach": 396,
+      "totalTimeWatched": 19.03,
+      "averageTimeWatched": 2.56
+    },
+    "2026-12-13-story-joseph-pharaoh-dreams-it-is-not-in-me-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-13T17:15:28.718Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-13-story-joseph-pharaoh-dreams-it-is-not-in-me-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-13T17:31:51.226Z",
+      "reactions": 11,
+      "comments": 0,
+      "engagementRate": 2.19,
+      "views": 593,
+      "shares": 2,
+      "reach": 587,
+      "totalTimeWatched": 26.27,
+      "averageTimeWatched": 2.36
+    },
+    "2026-12-13-story-wise-and-foolish-builders-rock-sand-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-14T04:46:13.404Z",
+      "reactions": 26,
+      "comments": 0,
+      "engagementRate": 4.01,
+      "views": 649,
+      "shares": 0,
+      "reach": 619,
+      "totalTimeWatched": 50.28,
+      "averageTimeWatched": 4.24
     }
   }
 }
