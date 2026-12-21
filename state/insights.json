@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-21T09:45:09.269Z",
+  "at": "2026-12-21T19:33:21.837Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -6236,8 +6236,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-20T16:13:07.322Z",
-      "views": 0,
-      "reach": 0,
+      "views": 3,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6248,8 +6248,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-20T17:00:54.608Z",
-      "views": 28,
-      "reach": 26,
+      "views": 31,
+      "reach": 29,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6426,6 +6426,86 @@
       "reach": 619,
       "totalTimeWatched": 50.28,
       "averageTimeWatched": 4.24
+    },
+    "2026-12-13-story-wise-and-foolish-builders-rock-sand-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-14T04:44:32.229Z",
+      "reactions": 9,
+      "comments": 0,
+      "engagementRate": 4.48,
+      "views": 201
+    },
+    "2026-12-13-story-saul-obey-better-than-sacrifice-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-14T04:46:13.268Z",
+      "reactions": 29,
+      "comments": 0,
+      "engagementRate": 5.59,
+      "views": 555,
+      "shares": 2,
+      "reach": 542,
+      "totalTimeWatched": 34.37,
+      "averageTimeWatched": 3.37
+    },
+    "2026-12-13-story-saul-obey-better-than-sacrifice-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-14T04:44:31.838Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 20,
+      "views": 5
+    },
+    "2026-12-14-story-unforgiving-servant-seventy-times-seven-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-15T02:56:28.773Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 66,
+      "reach": 61,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-14-story-unforgiving-servant-seventy-times-seven-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-15T02:57:58.486Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 0.92,
+      "views": 217,
+      "shares": 0,
+      "reach": 217,
+      "totalTimeWatched": 21.22,
+      "averageTimeWatched": 5.16
+    },
+    "2026-12-14-story-nathan-thou-art-the-man-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-15T02:56:29.791Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 16,
+      "reach": 15,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-21-story-four-lepers-day-of-good-tidings-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-21T19:33:15.574Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
     }
   }
 }

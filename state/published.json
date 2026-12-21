@@ -8000,7 +8000,8 @@
       "permalink": "https://www.youtube.com/shorts/vSr2eO3h-NM",
       "checkedAt": "2026-12-14T06:44:09.404Z",
       "checks": 1,
-      "at": "2026-12-14T04:44:32.229Z"
+      "at": "2026-12-14T04:44:32.229Z",
+      "metricsAt": "2026-12-21T19:33:29.219Z"
     },
     "2026-12-13-story-saul-obey-better-than-sacrifice-fb": {
       "platform": "fb",
@@ -8028,7 +8029,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7719015890175397153",
       "checkedAt": "2026-12-14T06:44:09.587Z",
       "checks": 1,
-      "at": "2026-12-14T04:46:13.268Z"
+      "at": "2026-12-14T04:46:13.268Z",
+      "metricsAt": "2026-12-21T19:33:29.403Z"
     },
     "2026-12-13-story-saul-obey-better-than-sacrifice-yt": {
       "platform": "yt",
@@ -8042,7 +8044,8 @@
       "permalink": "https://www.youtube.com/shorts/MZUzqYEsVXY",
       "checkedAt": "2026-12-14T06:44:09.680Z",
       "checks": 1,
-      "at": "2026-12-14T04:44:31.838Z"
+      "at": "2026-12-14T04:44:31.838Z",
+      "metricsAt": "2026-12-21T19:33:29.589Z"
     },
     "2026-12-13-story-saul-obey-better-than-sacrifice-ig": {
       "platform": "ig",
@@ -8080,7 +8083,8 @@
       "permalink": "https://www.facebook.com/reel/3879969998810911/",
       "checkedAt": "2026-12-15T04:39:21.550Z",
       "checks": 1,
-      "at": "2026-12-15T02:56:28.773Z"
+      "at": "2026-12-15T02:56:28.773Z",
+      "metricsAt": "2026-12-21T19:33:30.760Z"
     },
     "2026-12-14-story-unforgiving-servant-seventy-times-seven-tt": {
       "platform": "tt",
@@ -8094,7 +8098,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7719358949622910241",
       "checkedAt": "2026-12-15T04:39:21.888Z",
       "checks": 1,
-      "at": "2026-12-15T02:57:58.486Z"
+      "at": "2026-12-15T02:57:58.486Z",
+      "metricsAt": "2026-12-21T19:33:31.009Z"
     },
     "2026-12-14-story-unforgiving-servant-seventy-times-seven-yt": {
       "platform": "yt",
@@ -8122,7 +8127,8 @@
       "permalink": "https://www.facebook.com/reel/1502948021769880/",
       "checkedAt": "2026-12-15T04:39:22.191Z",
       "checks": 1,
-      "at": "2026-12-15T02:56:29.791Z"
+      "at": "2026-12-15T02:56:29.791Z",
+      "metricsAt": "2026-12-21T19:33:31.211Z"
     },
     "2026-12-14-story-nathan-thou-art-the-man-tt": {
       "platform": "tt",
@@ -9352,10 +9358,13 @@
       "planned": "2026-12-21T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b28f5243d42667f0669a737",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T13:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/3229127380812189/",
+      "checkedAt": "2026-12-21T19:33:21.210Z",
+      "checks": 1,
+      "at": "2026-12-21T13:15:40.067Z"
     },
     "2026-12-21-story-word-made-flesh-before-the-manger-tt": {
       "platform": "tt",
@@ -9363,9 +9372,86 @@
       "planned": "2026-12-21T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b28f5248220ae66faa58e1c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T13:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721749336039771431",
+      "checkedAt": "2026-12-21T19:33:21.443Z",
+      "checks": 1,
+      "at": "2026-12-21T13:32:48.727Z"
+    },
+    "2026-12-21-story-four-lepers-day-of-good-tidings-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-21T19:33:15.574Z",
+      "planned": "2026-12-21T17:00:00.000Z",
+      "mediaId": "17899512732653798",
+      "permalink": "https://www.instagram.com/reel/DhOPJjsBjql/"
+    },
+    "2026-12-21-repost-longest-night-faith-edition-winter-solstice-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-21T15:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b297efce90806719674b643",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T19:36:15.575Z",
+      "permalink": null
+    },
+    "2026-12-21-story-four-lepers-day-of-good-tidings-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-21T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b297efe90c82cff03268ae3",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T19:36:16.867Z",
+      "permalink": null
+    },
+    "2026-12-21-story-four-lepers-day-of-good-tidings-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-21T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b297efe98a1fe2d5a758f0f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T19:36:18.242Z",
+      "permalink": null
+    },
+    "2026-12-21-repost-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-21T19:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b297eff90c82cff03268b20",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T19:36:18.859Z",
+      "permalink": null
+    },
+    "2026-12-21-christmas-week-5-short-readings-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-21T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b297f00e90806719674b725",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-21-christmas-week-5-short-readings-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-21T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b297f0090c82cff03268b7d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-21T20:30:00.000Z",
       "permalink": null
     }
   },
@@ -9654,8 +9740,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1976,
-    "resetIn": 562554,
-    "at": "2026-12-21T09:45:08.976Z"
+    "left": 1962,
+    "resetIn": 527261,
+    "at": "2026-12-21T19:33:21.693Z"
   }
 }
