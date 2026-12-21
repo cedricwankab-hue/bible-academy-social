@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T20:07:41.815Z",
+  "at": "2026-12-21T02:43:03.107Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -6080,13 +6080,13 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-20T04:44:55.006Z",
-      "views": 2,
-      "reach": 2,
-      "saved": 0,
+      "views": 3,
+      "reach": 3,
+      "saved": 1,
       "shares": 0,
       "likes": 0,
       "comments": 0,
-      "total_interactions": 0
+      "total_interactions": 1
     },
     "2026-12-11-repost-hidden-details-9-christmas-wise-men-house-tt": {
       "platform": "tt",
@@ -6248,6 +6248,101 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-20T17:00:54.608Z",
+      "views": 9,
+      "reach": 7,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-12-story-workers-vineyard-eleventh-hour-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-13T02:28:57.255Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 7.14,
+      "impressions": 14,
+      "reach": 14,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-12-story-workers-vineyard-eleventh-hour-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-13T02:30:28.621Z",
+      "reactions": 23,
+      "comments": 0,
+      "engagementRate": 3.67,
+      "views": 627,
+      "shares": 0,
+      "reach": 610,
+      "totalTimeWatched": 50.45,
+      "averageTimeWatched": 4.45
+    },
+    "2026-12-12-story-josiah-finds-the-book-of-the-law-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-13T02:28:57.450Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 23,
+      "reach": 23,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-12-story-josiah-finds-the-book-of-the-law-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-13T02:31:58.906Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 3,
+      "shares": 0,
+      "reach": 3,
+      "totalTimeWatched": 0.05,
+      "averageTimeWatched": 1.04
+    },
+    "2026-12-12-story-josiah-finds-the-book-of-the-law-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-13T04:43:16.732Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.61,
+      "views": 62
+    },
+    "2026-12-13-story-joseph-dream-fear-not-call-his-name-jesus-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-13T17:08:47.816Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 2.44,
+      "impressions": 41,
+      "reach": 40,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-20-story-lost-coin-light-a-candle-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-20T23:36:10.521Z",
+      "views": 2,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-20-story-moses-strikes-the-rock-twice-meribah-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-21T02:43:02.678Z",
       "views": 0,
       "reach": 0,
       "saved": 0,
