@@ -9310,10 +9310,13 @@
       "planned": "2026-12-21T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b28666b544619e1604754dc",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721578794607332641",
+      "checkedAt": "2026-12-21T04:35:05.895Z",
+      "checks": 1,
+      "at": "2026-12-21T02:31:54.443Z"
     },
     "2026-12-20-story-moses-strikes-the-rock-twice-meribah-yt": {
       "platform": "yt",
@@ -9321,10 +9324,13 @@
       "planned": "2026-12-21T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b28666b0a2e7b2b42a604ba",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-21T02:45:00.000Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-21T04:35:06.122Z",
+      "checks": 1,
+      "error": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     },
     "2026-12-20-story-moses-strikes-the-rock-twice-meribah-ig": {
       "platform": "ig",
@@ -9610,13 +9616,18 @@
       "id": "2026-12-20-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-tt",
       "at": "2026-12-20T23:36:12.358Z",
       "error": "Buffer : TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
+    },
+    {
+      "id": "2026-12-20-story-moses-strikes-the-rock-twice-meribah-yt",
+      "at": "2026-12-21T04:35:06.230Z",
+      "error": "Buffer : The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1986,
-    "resetIn": 587880,
-    "at": "2026-12-21T02:43:02.997Z"
+    "left": 1978,
+    "resetIn": 581157,
+    "at": "2026-12-21T04:35:06.230Z"
   }
 }
