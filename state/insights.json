@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T02:01:55.668Z",
+  "at": "2026-12-22T08:34:39.040Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -6499,8 +6499,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-21T19:33:15.574Z",
-      "views": 1,
-      "reach": 1,
+      "views": 3,
+      "reach": 3,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6598,13 +6598,85 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-22T02:01:49.954Z",
-      "views": 0,
-      "reach": 0,
+      "views": 2,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
       "likes": 0,
       "comments": 0,
       "total_interactions": 0
+    },
+    "2026-12-15-christmas-break-quiet-time-home-edition-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "at": "2026-12-15T23:35:43.378Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 245,
+      "shares": 0,
+      "reach": 232,
+      "totalTimeWatched": 10.38,
+      "averageTimeWatched": 2.4
+    },
+    "2026-12-15-story-ten-virgins-door-was-shut-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-16T04:47:26.473Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 2.86,
+      "impressions": 35,
+      "reach": 32,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-15-story-ten-virgins-door-was-shut-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-16T04:48:58.771Z",
+      "reactions": 31,
+      "comments": 0,
+      "engagementRate": 12.92,
+      "views": 240,
+      "shares": 0,
+      "reach": 230,
+      "totalTimeWatched": 29.87,
+      "averageTimeWatched": 6.84
+    },
+    "2026-12-15-story-ten-virgins-door-was-shut-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "at": "2026-12-16T04:47:16.889Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 4,
+      "views": 25
+    },
+    "2026-12-15-story-joash-boy-king-hidden-six-years-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-16T04:47:27.748Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 47,
+      "reach": 43,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-15-story-joash-boy-king-hidden-six-years-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-16T04:48:58.405Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 0.8,
+      "views": 250,
+      "shares": 0,
+      "reach": 235,
+      "totalTimeWatched": 21.33,
+      "averageTimeWatched": 4.74
     }
   }
 }

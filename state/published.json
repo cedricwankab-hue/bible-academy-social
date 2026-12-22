@@ -8262,7 +8262,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7719678098161044775",
       "checkedAt": "2026-12-16T04:44:10.376Z",
       "checks": 1,
-      "at": "2026-12-15T23:35:43.378Z"
+      "at": "2026-12-15T23:35:43.378Z",
+      "metricsAt": "2026-12-22T08:34:44.234Z"
     },
     "2026-12-15-story-joash-boy-king-hidden-six-years-ig": {
       "platform": "ig",
@@ -8284,7 +8285,8 @@
       "permalink": "https://www.facebook.com/reel/4464412997203974/",
       "checkedAt": "2026-12-16T10:07:05.290Z",
       "checks": 1,
-      "at": "2026-12-16T04:47:26.473Z"
+      "at": "2026-12-16T04:47:26.473Z",
+      "metricsAt": "2026-12-22T08:34:44.715Z"
     },
     "2026-12-15-story-ten-virgins-door-was-shut-tt": {
       "platform": "tt",
@@ -8298,7 +8300,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7719758899842256161",
       "checkedAt": "2026-12-16T10:07:05.450Z",
       "checks": 1,
-      "at": "2026-12-16T04:48:58.771Z"
+      "at": "2026-12-16T04:48:58.771Z",
+      "metricsAt": "2026-12-22T08:34:44.862Z"
     },
     "2026-12-15-story-ten-virgins-door-was-shut-yt": {
       "platform": "yt",
@@ -8312,7 +8315,8 @@
       "permalink": "https://www.youtube.com/shorts/_d85FfK2gfE",
       "checkedAt": "2026-12-16T10:07:05.672Z",
       "checks": 1,
-      "at": "2026-12-16T04:47:16.889Z"
+      "at": "2026-12-16T04:47:16.889Z",
+      "metricsAt": "2026-12-22T08:34:44.992Z"
     },
     "2026-12-15-story-joash-boy-king-hidden-six-years-fb": {
       "platform": "fb",
@@ -8326,7 +8330,8 @@
       "permalink": "https://www.facebook.com/reel/1700455828543787/",
       "checkedAt": "2026-12-16T10:07:06.004Z",
       "checks": 1,
-      "at": "2026-12-16T04:47:27.748Z"
+      "at": "2026-12-16T04:47:27.748Z",
+      "metricsAt": "2026-12-22T08:34:45.125Z"
     },
     "2026-12-15-story-joash-boy-king-hidden-six-years-tt": {
       "platform": "tt",
@@ -8340,7 +8345,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7719758932981320999",
       "checkedAt": "2026-12-16T10:07:06.168Z",
       "checks": 1,
-      "at": "2026-12-16T04:48:58.405Z"
+      "at": "2026-12-16T04:48:58.405Z",
+      "metricsAt": "2026-12-22T08:34:45.269Z"
     },
     "2026-12-16-story-father-believe-help-thou-mine-unbelief-fb": {
       "platform": "fb",
@@ -9563,6 +9569,28 @@
       "checkedAt": "2026-12-22T04:48:45.672Z",
       "checks": 1,
       "at": "2026-12-22T02:45:20.296Z"
+    },
+    "2026-12-22-story-render-unto-caesar-whose-image-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-22T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2a361ea8dc0bdb3e6939f5",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-22T13:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-22-story-render-unto-caesar-whose-image-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-22T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2a361ed4200784d2d268a6",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-22T13:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -9850,8 +9878,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1934,
-    "resetIn": 493937,
-    "at": "2026-12-22T04:48:45.886Z"
+    "left": 1932,
+    "resetIn": 480384,
+    "at": "2026-12-22T08:34:38.704Z"
   }
 }
