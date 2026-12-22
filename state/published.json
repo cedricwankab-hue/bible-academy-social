@@ -8142,7 +8142,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7719358817410075943",
       "checkedAt": "2026-12-15T04:39:22.381Z",
       "checks": 1,
-      "at": "2026-12-15T02:57:58.478Z"
+      "at": "2026-12-15T02:57:58.478Z",
+      "metricsAt": "2026-12-22T02:02:01.059Z"
     },
     "2026-12-14-story-nathan-thou-art-the-man-yt": {
       "platform": "yt",
@@ -8186,7 +8187,8 @@
       "permalink": "https://www.facebook.com/reel/1201467369219249/",
       "checkedAt": "2026-12-16T04:44:09.594Z",
       "checks": 1,
-      "at": "2026-12-15T23:33:56.746Z"
+      "at": "2026-12-15T23:33:56.746Z",
+      "metricsAt": "2026-12-22T02:02:01.965Z"
     },
     "2026-12-15-story-shunammite-it-is-well-tt": {
       "platform": "tt",
@@ -8200,7 +8202,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7719678172526071079",
       "checkedAt": "2026-12-16T04:44:09.754Z",
       "checks": 1,
-      "at": "2026-12-15T23:35:43.638Z"
+      "at": "2026-12-15T23:35:43.638Z",
+      "metricsAt": "2026-12-22T02:02:02.183Z"
     },
     "2026-12-15-repost-hidden-details-10-christmas-mary-went-with-haste-fb": {
       "platform": "fb",
@@ -8214,7 +8217,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122118922599534302",
       "checkedAt": "2026-12-16T04:44:09.899Z",
       "checks": 1,
-      "at": "2026-12-15T23:34:12.979Z"
+      "at": "2026-12-15T23:34:12.979Z",
+      "metricsAt": "2026-12-22T02:02:02.351Z"
     },
     "2026-12-15-repost-hidden-details-10-christmas-mary-went-with-haste-tt": {
       "platform": "tt",
@@ -8228,7 +8232,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7719678061251185953",
       "checkedAt": "2026-12-16T04:44:10.038Z",
       "checks": 1,
-      "at": "2026-12-15T23:35:43.503Z"
+      "at": "2026-12-15T23:35:43.503Z",
+      "metricsAt": "2026-12-22T02:02:02.518Z"
     },
     "2026-12-15-christmas-break-quiet-time-home-edition-fb": {
       "platform": "fb",
@@ -8242,7 +8247,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122118922593534302",
       "checkedAt": "2026-12-16T04:44:10.212Z",
       "checks": 1,
-      "at": "2026-12-15T23:34:12.829Z"
+      "at": "2026-12-15T23:34:12.829Z",
+      "metricsAt": "2026-12-22T02:02:02.707Z"
     },
     "2026-12-15-christmas-break-quiet-time-home-edition-tt": {
       "platform": "tt",
@@ -9394,10 +9400,13 @@
       "planned": "2026-12-21T15:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b297efce90806719674b643",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T19:36:15.575Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721843533346311463",
+      "checkedAt": "2026-12-22T02:01:54.454Z",
+      "checks": 1,
+      "at": "2026-12-21T19:38:13.373Z"
     },
     "2026-12-21-story-four-lepers-day-of-good-tidings-fb": {
       "platform": "fb",
@@ -9405,10 +9414,13 @@
       "planned": "2026-12-21T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b297efe90c82cff03268ae3",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T19:36:16.867Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1749204893458275/",
+      "checkedAt": "2026-12-22T02:01:54.626Z",
+      "checks": 1,
+      "at": "2026-12-21T19:36:42.917Z"
     },
     "2026-12-21-story-four-lepers-day-of-good-tidings-tt": {
       "platform": "tt",
@@ -9416,10 +9428,13 @@
       "planned": "2026-12-21T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b297efe98a1fe2d5a758f0f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T19:36:18.242Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721843545040047399",
+      "checkedAt": "2026-12-22T02:01:54.777Z",
+      "checks": 1,
+      "at": "2026-12-21T19:38:12.969Z"
     },
     "2026-12-21-repost-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-tt": {
       "platform": "tt",
@@ -9427,10 +9442,13 @@
       "planned": "2026-12-21T19:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b297eff90c82cff03268b20",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T19:36:18.859Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721843543689448737",
+      "checkedAt": "2026-12-22T02:01:54.906Z",
+      "checks": 1,
+      "at": "2026-12-21T19:38:13.555Z"
     },
     "2026-12-21-christmas-week-5-short-readings-fb": {
       "platform": "fb",
@@ -9438,10 +9456,13 @@
       "planned": "2026-12-21T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b297f00e90806719674b725",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122120125647534302",
+      "checkedAt": "2026-12-22T02:01:55.081Z",
+      "checks": 1,
+      "at": "2026-12-21T20:15:44.102Z"
     },
     "2026-12-21-christmas-week-5-short-readings-tt": {
       "platform": "tt",
@@ -9449,9 +9470,83 @@
       "planned": "2026-12-21T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b297f0090c82cff03268b7d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-21T20:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721857454069320999",
+      "checkedAt": "2026-12-22T02:01:55.235Z",
+      "checks": 1,
+      "at": "2026-12-21T20:32:12.224Z"
+    },
+    "2026-12-21-story-parable-of-the-sower-four-soils-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-22T01:54:25.093Z",
+      "planned": "2026-12-21T23:30:00.000Z",
+      "mediaId": "18022228553952673",
+      "permalink": "https://www.instagram.com/reel/DhO6wlPBq_G/"
+    },
+    "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-22T02:01:49.954Z",
+      "planned": "2026-12-22T02:00:00.000Z",
+      "mediaId": "18401156287161320",
+      "permalink": "https://www.instagram.com/reel/DhO7nBAxxFR/"
+    },
+    "2026-12-21-story-parable-of-the-sower-four-soils-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-21T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b29da0f8ce2727aa112a960",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-22T02:04:49.955Z",
+      "permalink": null
+    },
+    "2026-12-21-story-parable-of-the-sower-four-soils-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-22T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b29da10b3b57be55d0ecb92",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-22T02:04:52.124Z",
+      "permalink": null
+    },
+    "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-22T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b29da11b73269c566136f1a",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-22T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-22T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b29da11b3fbd43a63a69237",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-22T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-22T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b29da1263db521ce11508b1",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-22T02:45:00.000Z",
       "permalink": null
     }
   },
@@ -9740,8 +9835,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1962,
-    "resetIn": 527261,
-    "at": "2026-12-21T19:33:21.693Z"
+    "left": 1945,
+    "resetIn": 503947,
+    "at": "2026-12-22T02:01:55.382Z"
   }
 }
