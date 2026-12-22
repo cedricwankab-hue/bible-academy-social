@@ -9626,10 +9626,13 @@
       "planned": "2026-12-22T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2aacd2ce5e5779504538c9",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1888721218825890/",
+      "checkedAt": "2026-12-22T21:31:52.880Z",
+      "checks": 1,
+      "at": "2026-12-22T17:15:55.012Z"
     },
     "2026-12-22-story-nebuchadnezzar-dream-stone-cut-without-hands-tt": {
       "platform": "tt",
@@ -9637,10 +9640,13 @@
       "planned": "2026-12-22T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2aacd7d98eb5b0fea298d7",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7722182125025348903?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-22T21:31:52.977Z",
+      "checks": 1,
+      "at": "2026-12-22T17:32:24.603Z"
     },
     "2026-12-22-hidden-details-12-christmas-no-innkeeper-fb": {
       "platform": "fb",
@@ -9648,10 +9654,13 @@
       "planned": "2026-12-22T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2aacdba43febbcaf82213b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122120309715534302",
+      "checkedAt": "2026-12-22T21:31:53.114Z",
+      "checks": 1,
+      "at": "2026-12-22T20:15:36.196Z"
     },
     "2026-12-22-hidden-details-12-christmas-no-innkeeper-tt": {
       "platform": "tt",
@@ -9659,9 +9668,64 @@
       "planned": "2026-12-22T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2aace4a43febbcaf8226d4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T20:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7722228592792374561",
+      "checkedAt": "2026-12-22T21:31:53.208Z",
+      "checks": 1,
+      "at": "2026-12-22T20:32:18.794Z"
+    },
+    "2026-12-22-repost-story-word-made-flesh-before-the-manger-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-22T21:31:50.915Z",
+      "planned": "2026-12-22T18:30:00.000Z",
+      "mediaId": "18112580885254615",
+      "permalink": "https://www.instagram.com/reel/DhRBh8-K_cM/"
+    },
+    "2026-12-22-story-peters-mother-in-law-fever-left-her-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-22T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2aec4726d3a0dbe53f36ec",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-22T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-22-story-peters-mother-in-law-fever-left-her-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-23T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2aec47e4cc67a486bf7100",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-23T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-22-story-rebekah-at-the-well-before-he-had-done-speaking-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-23T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2aec48e4cc67a486bf7109",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-23T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-22-story-rebekah-at-the-well-before-he-had-done-speaking-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-23T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2aec480e2d6912ecaa9a8e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-23T02:30:00.000Z",
       "permalink": null
     }
   },
@@ -9950,8 +10014,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1920,
-    "resetIn": 449975,
-    "at": "2026-12-22T17:01:29.471Z"
+    "left": 1906,
+    "resetIn": 433750,
+    "at": "2026-12-22T21:31:53.323Z"
   }
 }
