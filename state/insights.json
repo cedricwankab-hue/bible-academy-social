@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T08:34:39.040Z",
+  "at": "2026-12-22T17:01:29.651Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -6499,8 +6499,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-21T19:33:15.574Z",
-      "views": 3,
-      "reach": 3,
+      "views": 4,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6598,8 +6598,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-22T02:01:49.954Z",
-      "views": 2,
-      "reach": 2,
+      "views": 4,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -6677,6 +6677,105 @@
       "reach": 235,
       "totalTimeWatched": 21.33,
       "averageTimeWatched": 4.74
+    },
+    "2026-12-16-story-father-believe-help-thou-mine-unbelief-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-16T13:15:36.586Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 63,
+      "reach": 56,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-16-story-father-believe-help-thou-mine-unbelief-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-16T13:32:36.267Z",
+      "reactions": 5,
+      "comments": 0,
+      "engagementRate": 2.16,
+      "views": 231,
+      "shares": 0,
+      "reach": 231,
+      "totalTimeWatched": 12.97,
+      "averageTimeWatched": 2.88
+    },
+    "2026-12-16-story-deborah-barak-if-thou-wilt-go-with-me-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-16T20:06:42.377Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 28,
+      "reach": 27,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-16-story-deborah-barak-if-thou-wilt-go-with-me-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-16T20:08:17.046Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 2.78,
+      "views": 72,
+      "shares": 0,
+      "reach": 71,
+      "totalTimeWatched": 3.9,
+      "averageTimeWatched": 2.97
+    },
+    "2026-12-16-repost-story-legion-man-among-the-tombs-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-16T20:06:42.401Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 125,
+      "reach": 114,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-16-repost-story-legion-man-among-the-tombs-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-16T20:08:14.450Z",
+      "reactions": 2,
+      "comments": 0,
+      "engagementRate": 3.17,
+      "views": 63,
+      "shares": 0,
+      "reach": 63,
+      "totalTimeWatched": 2.12,
+      "averageTimeWatched": 1.75
+    },
+    "2026-12-22-story-render-unto-caesar-whose-image-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-22T16:14:03.536Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-22-story-nebuchadnezzar-dream-stone-cut-without-hands-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-22T17:00:53.196Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
     }
   }
 }
