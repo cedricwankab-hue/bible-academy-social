@@ -9500,10 +9500,13 @@
       "planned": "2026-12-21T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b29da0f8ce2727aa112a960",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T02:04:49.955Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1647783463174465/",
+      "checkedAt": "2026-12-22T04:48:45.114Z",
+      "checks": 1,
+      "at": "2026-12-22T02:05:19.168Z"
     },
     "2026-12-21-story-parable-of-the-sower-four-soils-tt": {
       "platform": "tt",
@@ -9511,10 +9514,13 @@
       "planned": "2026-12-22T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b29da10b3b57be55d0ecb92",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T02:04:52.124Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721943369680768289",
+      "checkedAt": "2026-12-22T04:48:45.339Z",
+      "checks": 1,
+      "at": "2026-12-22T02:06:51.713Z"
     },
     "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-fb": {
       "platform": "fb",
@@ -9522,10 +9528,13 @@
       "planned": "2026-12-22T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b29da11b73269c566136f1a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1535113328520702/",
+      "checkedAt": "2026-12-22T04:48:45.445Z",
+      "checks": 1,
+      "at": "2026-12-22T02:15:34.544Z"
     },
     "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-tt": {
       "platform": "tt",
@@ -9533,10 +9542,13 @@
       "planned": "2026-12-22T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b29da11b3fbd43a63a69237",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7721949920340610343",
+      "checkedAt": "2026-12-22T04:48:45.557Z",
+      "checks": 1,
+      "at": "2026-12-22T02:31:13.962Z"
     },
     "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-yt": {
       "platform": "yt",
@@ -9544,10 +9556,13 @@
       "planned": "2026-12-22T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b29da1263db521ce11508b1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/AgwAmo2Oz6Y",
+      "checkedAt": "2026-12-22T04:48:45.672Z",
+      "checks": 1,
+      "at": "2026-12-22T02:45:20.296Z"
     }
   },
   "errors": [
@@ -9835,8 +9850,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1945,
-    "resetIn": 503947,
-    "at": "2026-12-22T02:01:55.382Z"
+    "left": 1934,
+    "resetIn": 493937,
+    "at": "2026-12-22T04:48:45.886Z"
   }
 }
