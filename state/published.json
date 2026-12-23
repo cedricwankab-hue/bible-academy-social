@@ -9824,10 +9824,13 @@
       "planned": "2026-12-23T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2bfe3ef273329265296d60",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T17:03:43.766Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7722548864858770727",
+      "checkedAt": "2026-12-23T21:11:26.131Z",
+      "checks": 1,
+      "at": "2026-12-23T17:15:19.025Z"
     },
     "2026-12-23-story-jonah-gourd-angry-at-mercy-tt": {
       "platform": "tt",
@@ -9835,10 +9838,13 @@
       "planned": "2026-12-23T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2bfe40c2a283d4c6663eeb",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7722553138753867047",
+      "checkedAt": "2026-12-23T21:11:26.352Z",
+      "checks": 1,
+      "at": "2026-12-23T17:32:02.526Z"
     },
     "2026-12-23-story-jonah-gourd-angry-at-mercy-fb": {
       "platform": "fb",
@@ -9846,10 +9852,13 @@
       "planned": "2026-12-23T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2bfe42f32c7232f939fdaf",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2401241990671169/",
+      "checkedAt": "2026-12-23T21:11:26.528Z",
+      "checks": 1,
+      "at": "2026-12-23T17:15:34.284Z"
     },
     "2026-12-23-christmas-travel-faith-edition-5-rules-fb": {
       "platform": "fb",
@@ -9857,10 +9866,13 @@
       "planned": "2026-12-23T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2bfe46fed5c1156862b6db",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122120530107534302",
+      "checkedAt": "2026-12-23T21:11:26.662Z",
+      "checks": 1,
+      "at": "2026-12-23T20:15:40.515Z"
     },
     "2026-12-23-christmas-travel-faith-edition-5-rules-tt": {
       "platform": "tt",
@@ -9868,18 +9880,38 @@
       "planned": "2026-12-23T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2bfe4bc2a283d4c6664e41",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T20:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7722599574027668775",
+      "checkedAt": "2026-12-23T21:11:26.819Z",
+      "checks": 1,
+      "at": "2026-12-23T20:31:58.749Z"
+    },
+    "2026-12-23-story-persistent-widow-unjust-judge-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-24T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2c38fda67e7d5caa4e62c0",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-24T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-23-story-persistent-widow-unjust-judge-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-23T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2c38fea67e7d5caa4e62c2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-23T23:45:00.000Z",
       "permalink": null
     }
   },
   "errors": [
-    {
-      "id": "2026-11-24-story-jacob-ladder-bethel-ig",
-      "at": "2026-11-24T17:09:48.178Z",
-      "error": "reel : traitement Instagram ERROR ERROR"
-    },
     {
       "id": "2026-11-24-story-pentecost-tongues-of-fire-tt",
       "at": "2026-11-24T17:09:48.387Z",
@@ -10124,13 +10156,18 @@
       "id": "2026-12-23-story-jonah-gourd-angry-at-mercy-yt",
       "at": "2026-12-23T17:00:52.450Z",
       "error": "Buffer refuse (LimitReachedError) : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+    },
+    {
+      "id": "2026-12-23-story-jonah-gourd-angry-at-mercy-yt",
+      "at": "2026-12-23T21:11:24.894Z",
+      "error": "Buffer refuse (LimitReachedError) : You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1880,
-    "resetIn": 363601,
-    "at": "2026-12-23T17:01:02.921Z"
+    "left": 1866,
+    "resetIn": 348576,
+    "at": "2026-12-23T21:11:26.980Z"
   }
 }
