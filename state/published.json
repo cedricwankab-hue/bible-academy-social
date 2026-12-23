@@ -8580,7 +8580,8 @@
       "permalink": "https://www.facebook.com/reel/2326749911437778/",
       "checkedAt": "2026-12-17T04:36:12.944Z",
       "checks": 1,
-      "at": "2026-12-17T02:15:37.639Z"
+      "at": "2026-12-17T02:15:37.639Z",
+      "metricsAt": "2026-12-23T08:27:52.827Z"
     },
     "2026-12-16-story-job-lost-everything-and-worshipped-tt": {
       "platform": "tt",
@@ -8594,7 +8595,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720094298997280039",
       "checkedAt": "2026-12-17T04:36:13.004Z",
       "checks": 1,
-      "at": "2026-12-17T02:31:52.198Z"
+      "at": "2026-12-17T02:31:52.198Z",
+      "metricsAt": "2026-12-23T08:27:53.167Z"
     },
     "2026-12-16-story-job-lost-everything-and-worshipped-yt": {
       "platform": "yt",
@@ -8630,7 +8632,8 @@
       "permalink": "https://www.facebook.com/reel/4656858907926118/",
       "checkedAt": "2026-12-17T19:24:50.424Z",
       "checks": 1,
-      "at": "2026-12-17T14:43:19.668Z"
+      "at": "2026-12-17T14:43:19.668Z",
+      "metricsAt": "2026-12-23T08:27:53.798Z"
     },
     "2026-12-17-story-bent-woman-eighteen-years-loosed-tt": {
       "platform": "tt",
@@ -8644,7 +8647,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720283583641816359",
       "checkedAt": "2026-12-17T19:24:50.546Z",
       "checks": 1,
-      "at": "2026-12-17T14:44:49.342Z"
+      "at": "2026-12-17T14:44:49.342Z",
+      "metricsAt": "2026-12-23T08:27:53.948Z"
     },
     "2026-12-17-story-solomon-two-mothers-bring-me-a-sword-fb": {
       "platform": "fb",
@@ -8658,7 +8662,8 @@
       "permalink": "https://www.facebook.com/reel/1732658961815996/",
       "checkedAt": "2026-12-17T19:24:50.636Z",
       "checks": 1,
-      "at": "2026-12-17T17:18:21.240Z"
+      "at": "2026-12-17T17:18:21.240Z",
+      "metricsAt": "2026-12-23T08:27:54.091Z"
     },
     "2026-12-17-story-solomon-two-mothers-bring-me-a-sword-tt": {
       "platform": "tt",
@@ -8672,7 +8677,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720326829441125665",
       "checkedAt": "2026-12-17T19:24:50.729Z",
       "checks": 1,
-      "at": "2026-12-17T17:33:01.137Z"
+      "at": "2026-12-17T17:33:01.137Z",
+      "metricsAt": "2026-12-23T08:27:54.243Z"
     },
     "2026-12-17-story-solomon-two-mothers-bring-me-a-sword-ig": {
       "platform": "ig",
@@ -9775,6 +9781,17 @@
       "checkedAt": "2026-12-23T04:47:00.207Z",
       "checks": 1,
       "at": "2026-12-23T02:45:03.901Z"
+    },
+    "2026-12-23-story-blind-man-bethsaida-men-as-trees-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-23T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2b85ff57461fe614244056",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-23T13:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -10062,8 +10079,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1894,
-    "resetIn": 407643,
-    "at": "2026-12-23T04:47:00.340Z"
+    "left": 1893,
+    "resetIn": 394400,
+    "at": "2026-12-23T08:27:44.045Z"
   }
 }
