@@ -9724,10 +9724,13 @@
       "planned": "2026-12-23T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2aec48e4cc67a486bf7109",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1175904458377349/",
+      "checkedAt": "2026-12-23T04:46:59.775Z",
+      "checks": 1,
+      "at": "2026-12-23T02:15:17.415Z"
     },
     "2026-12-22-story-rebekah-at-the-well-before-he-had-done-speaking-tt": {
       "platform": "tt",
@@ -9735,10 +9738,13 @@
       "planned": "2026-12-23T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2aec480e2d6912ecaa9a8e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7722321213267184929",
+      "checkedAt": "2026-12-23T04:47:00.043Z",
+      "checks": 1,
+      "at": "2026-12-23T02:31:54.760Z"
     },
     "2026-12-22-story-peters-mother-in-law-fever-left-her-ig": {
       "platform": "ig",
@@ -9762,10 +9768,13 @@
       "planned": "2026-12-23T02:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2b2b89e4cc67a486da2743",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T02:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/ZCogNX8ab3g",
+      "checkedAt": "2026-12-23T04:47:00.207Z",
+      "checks": 1,
+      "at": "2026-12-23T02:45:03.901Z"
     }
   },
   "errors": [
@@ -10053,8 +10062,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1903,
-    "resetIn": 417556,
-    "at": "2026-12-23T02:01:46.507Z"
+    "left": 1894,
+    "resetIn": 407643,
+    "at": "2026-12-23T04:47:00.340Z"
   }
 }
