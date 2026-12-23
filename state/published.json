@@ -8466,7 +8466,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122119101393534302",
       "checkedAt": "2026-12-17T02:01:54.742Z",
       "checks": 1,
-      "at": "2026-12-16T20:15:46.155Z"
+      "at": "2026-12-16T20:15:46.155Z",
+      "metricsAt": "2026-12-23T02:01:57.892Z"
     },
     "2026-12-16-bible-quiz-14-christmas-edition-titles-egypt-doves-tt": {
       "platform": "tt",
@@ -8480,7 +8481,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720001925709679911",
       "checkedAt": "2026-12-17T02:01:54.828Z",
       "checks": 1,
-      "at": "2026-12-16T20:32:15.571Z"
+      "at": "2026-12-16T20:32:15.571Z",
+      "metricsAt": "2026-12-23T02:01:58.102Z"
     },
     "2026-12-16-repost-story-belshazzar-handwriting-on-the-wall-ig": {
       "platform": "ig",
@@ -8518,7 +8520,8 @@
       "permalink": "https://www.facebook.com/reel/1693224126153768/",
       "checkedAt": "2026-12-17T04:36:12.666Z",
       "checks": 1,
-      "at": "2026-12-17T02:05:14.913Z"
+      "at": "2026-12-17T02:05:14.913Z",
+      "metricsAt": "2026-12-23T02:01:59.585Z"
     },
     "2026-12-16-repost-story-belshazzar-handwriting-on-the-wall-tt": {
       "platform": "tt",
@@ -8532,7 +8535,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720087979519216935",
       "checkedAt": "2026-12-17T04:36:12.739Z",
       "checks": 1,
-      "at": "2026-12-17T02:06:48.035Z"
+      "at": "2026-12-17T02:06:48.035Z",
+      "metricsAt": "2026-12-23T02:01:59.736Z"
     },
     "2026-12-16-story-talents-buried-in-the-ground-fb": {
       "platform": "fb",
@@ -8546,7 +8550,8 @@
       "permalink": "https://www.facebook.com/reel/1493439988809941/",
       "checkedAt": "2026-12-17T04:36:12.799Z",
       "checks": 1,
-      "at": "2026-12-17T02:05:16.299Z"
+      "at": "2026-12-17T02:05:16.299Z",
+      "metricsAt": "2026-12-23T02:01:59.924Z"
     },
     "2026-12-16-story-talents-buried-in-the-ground-tt": {
       "platform": "tt",
@@ -8560,7 +8565,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720087902721412391",
       "checkedAt": "2026-12-17T04:36:12.878Z",
       "checks": 1,
-      "at": "2026-12-17T02:06:47.979Z"
+      "at": "2026-12-17T02:06:47.979Z",
+      "metricsAt": "2026-12-23T02:02:00.671Z"
     },
     "2026-12-16-story-job-lost-everything-and-worshipped-fb": {
       "platform": "fb",
@@ -9690,10 +9696,13 @@
       "planned": "2026-12-22T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2aec4726d3a0dbe53f36ec",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-22T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1733235344815754/",
+      "checkedAt": "2026-12-23T02:01:46.174Z",
+      "checks": 1,
+      "at": "2026-12-22T23:45:22.277Z"
     },
     "2026-12-22-story-peters-mother-in-law-fever-left-her-tt": {
       "platform": "tt",
@@ -9701,10 +9710,13 @@
       "planned": "2026-12-23T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b2aec47e4cc67a486bf7100",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-23T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7722282665105247521",
+      "checkedAt": "2026-12-23T02:01:46.334Z",
+      "checks": 1,
+      "at": "2026-12-23T00:01:32.664Z"
     },
     "2026-12-22-story-rebekah-at-the-well-before-he-had-done-speaking-fb": {
       "platform": "fb",
@@ -9726,6 +9738,33 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-23T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-22-story-peters-mother-in-law-fever-left-her-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-23T01:47:15.793Z",
+      "planned": "2026-12-22T23:30:00.000Z",
+      "mediaId": "17959847838036767",
+      "permalink": "https://www.instagram.com/reel/DhRexa5Bcag/"
+    },
+    "2026-12-22-story-rebekah-at-the-well-before-he-had-done-speaking-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-23T02:01:45.272Z",
+      "planned": "2026-12-23T02:00:00.000Z",
+      "mediaId": "18133262086852503",
+      "permalink": "https://www.instagram.com/reel/DhRgZFvPXAm/"
+    },
+    "2026-12-22-story-rebekah-at-the-well-before-he-had-done-speaking-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-23T02:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2b2b89e4cc67a486da2743",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-23T02:45:00.000Z",
       "permalink": null
     }
   },
@@ -10014,8 +10053,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1906,
-    "resetIn": 433750,
-    "at": "2026-12-22T21:31:53.323Z"
+    "left": 1903,
+    "resetIn": 417556,
+    "at": "2026-12-23T02:01:46.507Z"
   }
 }
