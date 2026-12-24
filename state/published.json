@@ -8920,7 +8920,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720744149632240929",
       "checkedAt": "2026-12-18T23:30:42.699Z",
       "checks": 1,
-      "at": "2026-12-18T20:32:19.962Z"
+      "at": "2026-12-18T20:32:19.962Z",
+      "metricsAt": "2026-12-24T15:31:14.809Z"
     },
     "2026-12-18-story-malchus-ear-healed-in-the-garden-tt": {
       "platform": "tt",
@@ -8934,7 +8935,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720798381148212513",
       "checkedAt": "2026-12-19T02:30:21.862Z",
       "checks": 1,
-      "at": "2026-12-19T00:02:51.885Z"
+      "at": "2026-12-19T00:02:51.885Z",
+      "metricsAt": "2026-12-24T15:31:14.952Z"
     },
     "2026-12-18-story-malchus-ear-healed-in-the-garden-fb": {
       "platform": "fb",
@@ -8948,7 +8950,8 @@
       "permalink": "https://www.facebook.com/reel/1344024154519598/",
       "checkedAt": "2026-12-19T02:30:22.016Z",
       "checks": 1,
-      "at": "2026-12-18T23:45:28.188Z"
+      "at": "2026-12-18T23:45:28.188Z",
+      "metricsAt": "2026-12-24T15:31:15.040Z"
     },
     "2026-12-18-story-malchus-ear-healed-in-the-garden-ig": {
       "platform": "ig",
@@ -8970,7 +8973,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7720836651626351905",
       "checkedAt": "2026-12-19T04:42:43.610Z",
       "checks": 1,
-      "at": "2026-12-19T02:31:52.924Z"
+      "at": "2026-12-19T02:31:52.924Z",
+      "metricsAt": "2026-12-24T15:31:15.402Z"
     },
     "2026-12-18-story-solomon-temple-fire-from-heaven-fb": {
       "platform": "fb",
@@ -8984,7 +8988,8 @@
       "permalink": "https://www.facebook.com/reel/1175237288723528/",
       "checkedAt": "2026-12-19T02:30:22.107Z",
       "checks": 1,
-      "at": "2026-12-19T02:15:27.905Z"
+      "at": "2026-12-19T02:15:27.905Z",
+      "metricsAt": "2026-12-24T15:31:15.513Z"
     },
     "2026-12-18-story-solomon-temple-fire-from-heaven-yt": {
       "platform": "yt",
@@ -9020,7 +9025,8 @@
       "permalink": "https://www.facebook.com/reel/1833329095066189/",
       "checkedAt": "2026-12-19T14:33:20.940Z",
       "checks": 1,
-      "at": "2026-12-19T13:15:24.220Z"
+      "at": "2026-12-19T13:15:24.220Z",
+      "metricsAt": "2026-12-24T15:31:16.339Z"
     },
     "2026-12-19-story-anna-prophetess-night-and-day-ig": {
       "platform": "ig",
@@ -9965,6 +9971,80 @@
       "checkedAt": "2026-12-24T04:36:26.510Z",
       "checks": 1,
       "at": "2026-12-24T02:15:20.899Z"
+    },
+    "2026-12-24-story-great-supper-yet-there-is-room-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-24T15:31:01.415Z",
+      "planned": "2026-12-24T13:00:00.000Z",
+      "mediaId": "18124413290062444",
+      "permalink": "https://www.instagram.com/reel/DhVhzmRyeOe/"
+    },
+    "2026-12-24-story-great-supper-yet-there-is-room-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-24T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2d3ab67d6a8c0c22778cbb",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-24T15:34:01.416Z",
+      "permalink": null
+    },
+    "2026-12-24-story-great-supper-yet-there-is-room-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-24T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2d3ab761e424a9f89ed4db",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-24T15:34:02.769Z",
+      "permalink": null
+    },
+    "2026-12-24-story-great-supper-yet-there-is-room-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-24T13:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2d3ab7780f48bf2a67d9ef",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-24T15:34:03.494Z",
+      "permalink": null
+    },
+    "2026-12-24-story-elisha-twenty-loaves-hundred-men-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-24T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2d3ab89b795f9a8daa4263",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-24T17:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-24-story-elisha-twenty-loaves-hundred-men-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-24T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2d3ab9bc1a406ff0a70103",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-24T17:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-24-bible-quiz-16-christmas-eve-jesus-emmanuel-manger-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-24T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2d3ab9d256f8ae3222ff6d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-24T20:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -10222,8 +10302,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1854,
-    "resetIn": 321876,
-    "at": "2026-12-24T04:36:26.628Z"
+    "left": 1848,
+    "resetIn": 282597,
+    "at": "2026-12-24T15:31:05.998Z"
   }
 }
