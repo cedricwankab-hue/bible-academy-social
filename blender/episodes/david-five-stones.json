@@ -1,0 +1,16 @@
+{
+  "slug": "david-five-stones",
+  "scene": "ba3d_v2.py",
+  "story": "david-goliath",
+  "screens": {
+    "question": "episodes/david-five-stones/s1_question.png",
+    "correct": "episodes/david-five-stones/s3_correct.png",
+    "verse": "episodes/david-five-stones/s5_verse.png"
+  },
+  "answer": { "letter": "B", "text": "Five", "row_y": 247 },
+  "props": "stones",
+  "frames": [1, 300],
+  "chunks": 15,
+  "samples": 24,
+  "res": [720, 1280]
+}

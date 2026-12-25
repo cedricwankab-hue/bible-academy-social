@@ -7,6 +7,8 @@ ASSETS = "https://raw.githubusercontent.com/cedricwankab-hue/bible-academy-socia
 OUT = os.path.expanduser("~/BibleAcademy3D")
 R = math.radians
 FPS, END = 30, 300
+# épisode (modifiable avant build) : lettre + texte de la bonne réponse, ligne y (px sur 639) de la carte dans la capture
+EP = {"letter": "B", "text": "Five", "row_y": 247, "props": "stones"}
 
 # Téléphone (échelle x10 : 1 unité = 10 cm)
 PW, PH, PD, PR = 0.715, 1.466, 0.0825, 0.112
@@ -124,7 +126,7 @@ def mats():
     M["black"] = pbsdf("BA_Black", (0.003, 0.003, 0.004), rough=0.15, coat=1.0)
     M["lens"] = pbsdf("BA_Lens", (0.01, 0.012, 0.03), rough=0.02, coat=1.0)
     M["green"] = pbsdf("BA_Green", (0.05, 0.50, 0.29), rough=0.2, emis=(0.05, 0.55, 0.32), es=0.5)
-    M["mint"] = pbsdf("BA_Mint", (0.80, 0.95, 0.87), rough=0.3, emis=(0.80, 0.95, 0.87), es=0.12)
+    M["mint"] = pbsdf("BA_Mint", (0.82, 0.96, 0.88), rough=0.3, emis=(0.82, 0.96, 0.88), es=0.35)
     M["white"] = pbsdf("BA_White", (1, 1, 1), rough=0.3, emis=(1, 1, 1), es=0.9)
     M["navy"] = pbsdf("BA_Navy", (0.02, 0.022, 0.06), rough=0.35)
     return M
@@ -263,7 +265,7 @@ def s4_world():
 
 def s5_card():
     loc = bpy.data.objects["PhoneLocal"]
-    y = SH/2 - SB - (247/639) * IMG_H
+    y = SH/2 - SB - (EP["row_y"]/639) * IMG_H
     card = link(bpy.data.objects.new("PopCard", None), loc); card.location = (0, y, FRONT + 0.002)
     card.empty_display_size = 0.1
     slab("Card_Border", 0.602, 0.112, 0.03, 0.010, [M["green"]], card, loc=(0, 0, 0.005), bevel=0.003)
@@ -272,12 +274,12 @@ def s5_card():
     def txt(nm, body, font, size, mat, x):
         cu = bpy.data.curves.new(nm, "FONT"); cu.body = body
         cu.font = bpy.data.fonts.load(OUT + "/assets/" + font, check_existing=True)
-        cu.size = size; cu.extrude = 0.0035; cu.bevel_depth = 0.0006; cu.align_x = "LEFT"; cu.align_y = "CENTER"
+        cu.size = size; cu.extrude = 0.002; cu.bevel_depth = 0.0; cu.align_x = "LEFT"; cu.align_y = "CENTER"
         cu.materials.append(mat)
         ob = link(bpy.data.objects.new(nm, cu), card); ob.location = (x, 0, 0.017)
         return ob
-    b = txt("Card_B", "B", "Inter-Bold.otf", 0.04, M["white"], -0.2555)
-    txt("Card_Five", "Five", "InterDisplay-Black.otf", 0.05, M["navy"], -0.195)
+    b = txt("Card_B", EP["letter"], "Inter-Bold.otf", 0.04, M["white"], -0.2555)
+    txt("Card_Five", EP["text"], "InterDisplay-Black.otf", 0.05, M["navy"], -0.195)
     for ob in [card] + list(card.children_recursive):
         ob.hide_render = ob.hide_viewport = True
     log("carte 3D 'Five'")
@@ -588,8 +590,15 @@ def u3_stones():
     random.seed(11)
     starts = [(-0.95, -1.55), (-0.4, -2.05), (0.18, -1.45), (0.72, -1.95), (1.25, -1.35)]
     for i, (x, y) in enumerate(starts):
-        me = pebble_mesh("HeroStone%d" % i, 40 + i, 1.15, 0.92, 0.62, sub=4)
-        me.materials.append(mat_stone("BA_Hero%d" % i, (0.30, 0.27, 0.235), (0.11, 0.10, 0.09), rough=0.3, coat=0.7, glow=True))
+        if EP.get("props") == "orbs":
+            me = pebble_mesh("HeroStone%d" % i, 40 + i, 0.8, 0.8, 0.8, sub=4)
+            om = pbsdf("BA_Hero%d" % i, (1.0, 0.82, 0.5), rough=0.05, coat=1.0, emis=(1.0, 0.75, 0.4), es=0.0)
+            [n for n in om.node_tree.nodes if n.type == "BSDF_PRINCIPLED"][0].name = "P"
+            setin(om.node_tree.nodes["P"], "Transmission Weight", 0.6)
+            me.materials.append(om)
+        else:
+            me = pebble_mesh("HeroStone%d" % i, 40 + i, 1.15, 0.92, 0.62, sub=4)
+            me.materials.append(mat_stone("BA_Hero%d" % i, (0.30, 0.27, 0.235), (0.11, 0.10, 0.09), rough=0.3, coat=0.7, glow=True))
         ob = link(bpy.data.objects.new("HeroStone%d" % i, me))
         r = 0.2 + 0.015 * (i % 3)
         ob.scale = (r, r, r); ob.location = (x, y, H(x, y) + r * 0.5)
@@ -684,10 +693,11 @@ def u4_anim():
             th = th0 + w * (f - 100)
             z = 1.2 + 0.16 * math.sin(th * 2 + i) + 0.06 * i
             key(ob, "location", f, (1.08 * math.cos(th), 1.08 * math.sin(th), z))
-        key(ob, "location", 192, (-0.56 + 0.28 * i, -0.45, 0.8))
-        key(ob, "location", 204, (-0.56 + 0.28 * i, -0.47, 0.82))
+        key(ob, "location", 192, (-0.44 + 0.22 * i, -0.15, 0.72))
+        key(ob, "location", 204, (-0.44 + 0.22 * i, -0.17, 0.74))
         key(ob, "location", 216, (0.0, -0.06, PHONE_Z - 0.1))
-        keys(ob, "scale", [(1, (r, r, r)), (204, (r, r, r)), (216, (0.0, 0.0, 0.0))])
+        q = r * 0.62
+        keys(ob, "scale", [(1, (r, r, r)), (176, (r, r, r)), (192, (q, q, q)), (204, (q, q, q)), (216, (0.0, 0.0, 0.0))])
         ob.rotation_euler = ob.rotation_euler; ob.keyframe_insert("rotation_euler", frame=1)
         e = ob.rotation_euler
         ob.rotation_euler = (e.x + random.uniform(2, 5), e.y + random.uniform(-3, 3), e.z + random.uniform(3, 7))
