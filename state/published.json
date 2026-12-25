@@ -9048,7 +9048,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7721024023894838567",
       "checkedAt": "2026-12-19T18:53:11.110Z",
       "checks": 1,
-      "at": "2026-12-19T14:38:13.604Z"
+      "at": "2026-12-19T14:38:13.604Z",
+      "metricsAt": "2026-12-25T02:00:56.429Z"
     },
     "2026-12-19-story-creation-let-there-be-light-tt": {
       "platform": "tt",
@@ -9062,7 +9063,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7721068841907801377",
       "checkedAt": "2026-12-19T18:53:11.291Z",
       "checks": 1,
-      "at": "2026-12-19T17:32:18.565Z"
+      "at": "2026-12-19T17:32:18.565Z",
+      "metricsAt": "2026-12-25T02:00:56.614Z"
     },
     "2026-12-19-story-creation-let-there-be-light-fb": {
       "platform": "fb",
@@ -9076,7 +9078,8 @@
       "permalink": "https://www.facebook.com/reel/1800944497652469/",
       "checkedAt": "2026-12-19T18:53:11.441Z",
       "checks": 1,
-      "at": "2026-12-19T17:15:39.860Z"
+      "at": "2026-12-19T17:15:39.860Z",
+      "metricsAt": "2026-12-25T02:00:56.761Z"
     },
     "2026-12-19-story-creation-let-there-be-light-ig": {
       "platform": "ig",
@@ -9098,7 +9101,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122119691835534302",
       "checkedAt": "2026-12-19T21:56:04.598Z",
       "checks": 1,
-      "at": "2026-12-19T20:15:36.605Z"
+      "at": "2026-12-19T20:15:36.605Z",
+      "metricsAt": "2026-12-25T02:00:57.281Z"
     },
     "2026-12-19-longest-night-faith-edition-winter-solstice-tt": {
       "platform": "tt",
@@ -9126,7 +9130,8 @@
       "permalink": "https://www.facebook.com/reel/2282980003103801/",
       "checkedAt": "2026-12-20T00:35:57.151Z",
       "checks": 1,
-      "at": "2026-12-19T23:45:27.182Z"
+      "at": "2026-12-19T23:45:27.182Z",
+      "metricsAt": "2026-12-25T02:00:57.454Z"
     },
     "2026-12-19-story-rich-fool-bigger-barns-this-night-tt": {
       "platform": "tt",
@@ -9140,7 +9145,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7721169319203310881",
       "checkedAt": "2026-12-20T00:35:57.335Z",
       "checks": 1,
-      "at": "2026-12-20T00:03:02.018Z"
+      "at": "2026-12-20T00:03:02.018Z",
+      "metricsAt": "2026-12-25T02:00:57.619Z"
     },
     "2026-12-19-story-david-jonathan-covenant-arrows-tt": {
       "platform": "tt",
@@ -10078,10 +10084,13 @@
       "planned": "2026-12-24T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2d857417c09749fe1d5603",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-24T20:52:55.588Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7722976515658485031",
+      "checkedAt": "2026-12-25T02:00:38.466Z",
+      "checks": 1,
+      "at": "2026-12-24T20:54:45.008Z"
     },
     "2026-12-24-story-peter-cornelius-sheet-no-respecter-of-persons-tt": {
       "platform": "tt",
@@ -10089,10 +10098,13 @@
       "planned": "2026-12-25T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b2d8575a2e9933895086073",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7723024772568829217",
+      "checkedAt": "2026-12-25T02:00:39.182Z",
+      "checks": 1,
+      "at": "2026-12-25T00:01:28.372Z"
     },
     "2026-12-24-story-peter-cornelius-sheet-no-respecter-of-persons-fb": {
       "platform": "fb",
@@ -10100,9 +10112,50 @@
       "planned": "2026-12-24T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2d8575a2e9933895086074",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-24T23:45:00.000Z",
+      "permalink": "https://www.facebook.com/reel/2233328270907003/",
+      "checkedAt": "2026-12-25T02:00:39.423Z",
+      "checks": 1,
+      "at": "2026-12-24T23:45:26.793Z"
+    },
+    "2026-12-24-story-peter-cornelius-sheet-no-respecter-of-persons-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-25T01:08:50.526Z",
+      "planned": "2026-12-24T23:30:00.000Z",
+      "mediaId": "17906364807386694",
+      "permalink": "https://www.instagram.com/reel/DhWj7iVy708/"
+    },
+    "2026-12-24-story-david-water-from-the-well-of-bethlehem-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-25T02:00:36.774Z",
+      "planned": "2026-12-25T02:00:00.000Z",
+      "mediaId": "18215619262374512",
+      "permalink": "https://www.instagram.com/reel/DhWp5HRhUCL/"
+    },
+    "2026-12-24-story-david-water-from-the-well-of-bethlehem-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-25T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2dce451190b2fe84685816",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-24-story-david-water-from-the-well-of-bethlehem-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-25T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2dce461190b2fe84685820",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T02:15:00.000Z",
       "permalink": null
     }
   },
@@ -10361,8 +10414,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1833,
-    "resetIn": 263464,
-    "at": "2026-12-24T20:49:58.620Z"
+    "left": 1828,
+    "resetIn": 244823,
+    "at": "2026-12-25T02:00:39.651Z"
   }
 }
