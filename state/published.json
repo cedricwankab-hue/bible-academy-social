@@ -10184,10 +10184,13 @@
       "planned": "2026-12-25T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2e88486a8dfd2bf7d1be83",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T15:17:16.520Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7723261134689586471",
+      "checkedAt": "2026-12-25T20:38:08.284Z",
+      "checks": 1,
+      "at": "2026-12-25T15:19:13.217Z"
     },
     "2026-12-25-story-hidden-treasure-pearl-of-great-price-fb": {
       "platform": "fb",
@@ -10195,10 +10198,13 @@
       "planned": "2026-12-25T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2e88499150bd720a4a0543",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T15:17:17.153Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1232499076397512/",
+      "checkedAt": "2026-12-25T20:38:08.428Z",
+      "checks": 1,
+      "at": "2026-12-25T15:17:43.293Z"
     },
     "2026-12-25-story-hidden-treasure-pearl-of-great-price-yt": {
       "platform": "yt",
@@ -10206,10 +10212,13 @@
       "planned": "2026-12-25T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2e884a73b72b98a4b7afad",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T15:17:17.522Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/FvLPA660YVQ",
+      "checkedAt": "2026-12-25T20:38:08.575Z",
+      "checks": 1,
+      "at": "2026-12-25T15:17:31.651Z"
     },
     "2026-12-25-story-ahaz-sign-virgin-shall-conceive-immanuel-tt": {
       "platform": "tt",
@@ -10217,10 +10226,13 @@
       "planned": "2026-12-25T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2e884a73b72b98a4b7afcd",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7723295342183189799",
+      "checkedAt": "2026-12-25T20:38:08.702Z",
+      "checks": 1,
+      "at": "2026-12-25T17:31:17.821Z"
     },
     "2026-12-25-story-ahaz-sign-virgin-shall-conceive-immanuel-fb": {
       "platform": "fb",
@@ -10228,9 +10240,64 @@
       "planned": "2026-12-25T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2e884a20526577bb62f664",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T17:15:00.000Z",
+      "permalink": "https://www.facebook.com/reel/2205834736693872/",
+      "checkedAt": "2026-12-25T20:38:08.847Z",
+      "checks": 1,
+      "at": "2026-12-25T17:15:20.749Z"
+    },
+    "2026-12-25-story-ahaz-sign-virgin-shall-conceive-immanuel-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-25T20:38:05.055Z",
+      "planned": "2026-12-25T17:00:00.000Z",
+      "mediaId": "18117581297623449",
+      "permalink": "https://www.instagram.com/reel/DhYpvu0JGzZ/"
+    },
+    "2026-12-25-christmas-break-winter-arc-faith-collage-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-25T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2ed42d73b72b98a4d2e7af",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T20:41:05.056Z",
+      "permalink": null
+    },
+    "2026-12-25-christmas-break-winter-arc-faith-collage-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-25T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2ed42eb240e18b87a6fba1",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T20:41:05.828Z",
+      "permalink": null
+    },
+    "2026-12-25-story-two-blind-men-according-to-your-faith-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-26T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2ed42f20526577bb7dd8d3",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-26T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-25-story-two-blind-men-according-to-your-faith-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-25T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2ed4303b7750b7eab2b126",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T23:45:00.000Z",
       "permalink": null
     }
   },
@@ -10489,8 +10556,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1815,
-    "resetIn": 197204,
-    "at": "2026-12-25T15:14:19.021Z"
+    "left": 1800,
+    "resetIn": 177774,
+    "at": "2026-12-25T20:38:08.979Z"
   }
 }
