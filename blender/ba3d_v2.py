@@ -364,17 +364,17 @@ def s7_render_settings():
 #  UNIVERS : le torrent de la vallée d'Éla, heure dorée
 # ======================================================================
 PHONE_Z = 1.6
-SUN_DIR = Vector((0.22, -0.95, -0.24)).normalized()   # direction de la lumière (du soleil vers la scène)
+SUN_DIR = Vector((0.25, -0.9, -0.36)).normalized()   # direction de la lumière (du soleil vers la scène)
 
 def smooth(a, b, x):
     t = max(0.0, min(1.0, (x - a) / (b - a))); return t * t * (3 - 2 * t)
 
 def H(x, y):
     d = abs(x)
-    z = -0.35 + smooth(4.5, 9.0, d) * 2.4 + max(0.0, d - 9.0) * 0.18
-    z += noise.noise(Vector((x * 0.09, y * 0.09, 0.3))) * 0.55 * smooth(4.0, 10.0, d)
-    z += noise.noise(Vector((x * 0.6, y * 0.6, 1.7))) * 0.05
-    z += 55.0 * smooth(60.0, 260.0, d + max(0.0, y - 120.0) * 0.5) * (0.7 + 0.5 * noise.noise(Vector((x * 0.004, y * 0.004, 2.0))))
+    z = -0.35 + smooth(4.5, 8.0, d) * 0.75 + max(0.0, d - 8.0) * 0.02
+    z += noise.noise(Vector((x * 0.12, y * 0.12, 0.3))) * 0.18 * smooth(4.0, 9.0, d)
+    z += noise.noise(Vector((x * 0.6, y * 0.6, 1.7))) * 0.04
+    z += 50.0 * smooth(140.0, 520.0, d + max(0.0, y - 260.0) * 0.55) * (0.75 + 0.45 * noise.noise(Vector((x * 0.003, y * 0.003, 2.0))))
     return z
 
 def grid(name, x0, x1, y0, y1, nx, ny, fz, mat):
@@ -466,7 +466,7 @@ def u1_valley():
     g_near = mat_ground("BA_Riverbed", (0.42, 0.33, 0.22), (0.16, 0.12, 0.08), (0.24, 0.18, 0.12), scale=1.6)
     g_far = mat_ground("BA_Hills", (0.55, 0.42, 0.27), (0.55, 0.42, 0.27), (0.33, 0.27, 0.16), scale=0.05, bump=0.2, wet_line=-50)
     grid("Ground_Near", -26, 26, -14, 62, 208, 304, H, g_near)
-    grid("Ground_Far", -700, 700, -80, 1200, 140, 128,
+    grid("Ground_Far", -1600, 1600, -80, 2400, 200, 180,
          lambda x, y: H(x, y) - (3.0 if (abs(x) < 25 and y < 60) else 0.0), g_far)
     # eau
     m = bpy.data.materials.new("BA_Water"); nt = nt_of(m); nt.nodes.clear()
@@ -546,7 +546,7 @@ def u2_sky():
     L(tot.outputs[0], sunc.inputs[0]); L(cr.outputs[0], sunc.inputs[6]); L(sunc.outputs[2], bg.inputs["Color"])
     L(bg.outputs[0], o.inputs["Surface"])
     vol = node(nt, "ShaderNodeVolumePrincipled", (850, -250))
-    setin(vol, "Density", 0.0035); setin(vol, "Color", (1.0, 0.86, 0.7, 1)); setin(vol, "Anisotropy", 0.65)
+    setin(vol, "Density", 0.0011); setin(vol, "Color", (1.0, 0.82, 0.62, 1)); setin(vol, "Anisotropy", 0.55)
     L(vol.outputs[0], o.inputs["Volume"])
     # soleil rasant (contre-jour)
     sd = bpy.data.lights.new("Sun", "SUN"); sd.energy = 4.2; sd.color = (1.0, 0.74, 0.46); sd.angle = R(1.2)
@@ -576,7 +576,7 @@ def u3_stones():
     starts = [(-0.95, -1.55), (-0.4, -2.05), (0.18, -1.45), (0.72, -1.95), (1.25, -1.35)]
     for i, (x, y) in enumerate(starts):
         me = pebble_mesh("HeroStone%d" % i, 40 + i, 1.15, 0.92, 0.62, sub=4)
-        me.materials.append(mat_stone("BA_Hero%d" % i, (0.60, 0.56, 0.50), (0.34, 0.31, 0.27), rough=0.2, coat=0.9, glow=True))
+        me.materials.append(mat_stone("BA_Hero%d" % i, (0.40, 0.37, 0.33), (0.20, 0.18, 0.16), rough=0.22, coat=0.8, glow=True))
         ob = link(bpy.data.objects.new("HeroStone%d" % i, me))
         r = 0.2 + 0.015 * (i % 3)
         ob.scale = (r, r, r); ob.location = (x, y, H(x, y) + r * 0.5)
@@ -629,7 +629,7 @@ def u4_anim():
     cam = link(bpy.data.objects.new("Cam", cd)); sc.camera = cam
     c = cam.constraints.new("TRACK_TO"); c.target = tgt; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
     keys(cam, "location", [(1, (0.45, -4.9, 0.16)), (60, (0.3, -4.8, 0.55)), (108, (0.65, -4.5, 1.6)),
-                           (170, (-0.45, -3.9, 1.55)), (200, (0.0, -3.55, 1.3)), (240, (0.1, -3.9, 1.6)),
+                           (170, (-0.45, -3.9, 1.55)), (200, (0.0, -3.95, 1.35)), (240, (0.1, -3.9, 1.6)),
                            (300, (0.0, -2.35, 1.42))])
     keys(tgt, "location", [(1, (0.15, -1.7, 0.05)), (60, (0.1, -1.4, 0.75)), (108, (0, 0, PHONE_Z)),
                            (170, (0, 0, PHONE_Z)), (200, (0, -0.35, 1.25)), (240, (0, 0, PHONE_Z)), (300, (0, 0, PHONE_Z - 0.24))])
@@ -671,8 +671,8 @@ def u4_anim():
             th = th0 + w * (f - 100)
             z = 1.2 + 0.16 * math.sin(th * 2 + i) + 0.06 * i
             key(ob, "location", f, (1.08 * math.cos(th), 1.08 * math.sin(th), z))
-        key(ob, "location", 192, (-0.56 + 0.28 * i, -0.78, 0.66))
-        key(ob, "location", 204, (-0.56 + 0.28 * i, -0.8, 0.68))
+        key(ob, "location", 192, (-0.56 + 0.28 * i, -0.55, 0.74))
+        key(ob, "location", 204, (-0.56 + 0.28 * i, -0.57, 0.76))
         key(ob, "location", 216, (0.0, -0.06, PHONE_Z - 0.1))
         keys(ob, "scale", [(1, (r, r, r)), (204, (r, r, r)), (216, (0.0, 0.0, 0.0))])
         ob.rotation_euler = ob.rotation_euler; ob.keyframe_insert("rotation_euler", frame=1)
@@ -685,7 +685,7 @@ def u4_anim():
                 for k in fc.keyframe_points: k.interpolation = "LINEAR"
         em = ob.data.materials[0].node_tree.nodes["P"].inputs["Emission Strength"]
         g = 184 + 4 * i
-        for f, v in [(1, 0.0), (g - 1, 0.0), (g + 2, 4.0), (g + 9, 0.8), (210, 0.8), (216, 3.0)]:
+        for f, v in [(1, 0.0), (g - 1, 0.0), (g + 2, 1.6), (g + 9, 0.35), (210, 0.35), (216, 1.5)]:
             em.default_value = v; em.keyframe_insert("default_value", frame=f)
     # reflets qui balaient le verre
     sw = bpy.data.objects["Sweep"]
@@ -705,7 +705,7 @@ def u5_render():
         except Exception: pass
     ee = sc.eevee
     for k, v in [("taa_render_samples", 40), ("taa_samples", 12), ("use_raytracing", True), ("use_shadows", True),
-                 ("volumetric_end", 600.0), ("volumetric_tile_size", "8"), ("use_volumetric_shadows", True),
+                 ("volumetric_end", 1400.0), ("volumetric_tile_size", "8"), ("use_volumetric_shadows", True),
                  ("volumetric_samples", 48), ("fast_gi_method", "GLOBAL_ILLUMINATION")]:
         try: setattr(ee, k, v)
         except Exception as e: log("eevee", k, e)
@@ -720,7 +720,7 @@ def u5_render():
     for lk in ("AgX - Punchy", "Punchy", "None"):
         try: sc.view_settings.look = lk; break
         except Exception: pass
-    sc.view_settings.exposure = 0.3
+    sc.view_settings.exposure = 0.0
     # glow (compositeur)
     try:
         ng = bpy.data.node_groups.new("BA_Comp", "CompositorNodeTree")
