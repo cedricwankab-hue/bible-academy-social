@@ -438,12 +438,12 @@ def mat_stone(name, base, vein, rough=0.32, coat=0.5, glow=False):
     o = node(nt, "ShaderNodeOutputMaterial", (900, 0))
     p = node(nt, "ShaderNodeBsdfPrincipled", (600, 0)); p.name = "P"
     tc = node(nt, "ShaderNodeTexCoord", (-900, 0))
-    n1 = node(nt, "ShaderNodeTexNoise", (-600, 200)); n1.inputs["Scale"].default_value = 3.5
-    setin(n1, "Detail", 10.0); setin(n1, "Roughness", 0.6)
-    n2 = node(nt, "ShaderNodeTexNoise", (-600, -150)); n2.inputs["Scale"].default_value = 28.0; setin(n2, "Detail", 6.0)
+    n1 = node(nt, "ShaderNodeTexNoise", (-600, 200)); n1.inputs["Scale"].default_value = 1.6
+    setin(n1, "Detail", 4.0); setin(n1, "Roughness", 0.45)
+    n2 = node(nt, "ShaderNodeTexNoise", (-600, -150)); n2.inputs["Scale"].default_value = 9.0; setin(n2, "Detail", 3.0)
     cr = node(nt, "ShaderNodeValToRGB", (-300, 200))
     ramp(cr, [(0.35, vein), (0.5, base), (0.7, tuple(min(1, c * 1.18) for c in base))])
-    bp = node(nt, "ShaderNodeBump", (300, -200)); bp.inputs["Strength"].default_value = 0.18
+    bp = node(nt, "ShaderNodeBump", (300, -200)); bp.inputs["Strength"].default_value = 0.06
     L = nt.links.new
     L(tc.outputs["Object"], n1.inputs["Vector"]); L(tc.outputs["Object"], n2.inputs["Vector"])
     L(n1.outputs["Fac"], cr.inputs[0]); L(cr.outputs[0], p.inputs["Base Color"]); L(n2.outputs["Fac"], bp.inputs["Height"])
@@ -475,7 +475,7 @@ def u1_valley():
     # eau
     m = bpy.data.materials.new("BA_Water"); nt = nt_of(m); nt.nodes.clear()
     o = node(nt, "ShaderNodeOutputMaterial", (900, 0)); p = node(nt, "ShaderNodeBsdfPrincipled", (600, 0))
-    setin(p, "Base Color", (0.55, 0.72, 0.62, 1)); setin(p, "Roughness", 0.015); setin(p, "IOR", 1.333)
+    setin(p, "Base Color", (0.30, 0.52, 0.50, 1)); setin(p, "Roughness", 0.02); setin(p, "IOR", 1.333)
     setin(p, "Transmission Weight", 1.0)
     tc = node(nt, "ShaderNodeTexCoord", (-700, 0))
     mp = node(nt, "ShaderNodeMapping", (-500, 0)); mp.inputs["Scale"].default_value = (1.0, 0.55, 1.0)
@@ -555,14 +555,14 @@ def u2_sky():
     # brume locale (un volume de monde bloquerait le ciel dans EEVEE)
     hm = bpy.data.materials.new("BA_Haze"); hn = nt_of(hm); hn.nodes.clear()
     ho = node(hn, "ShaderNodeOutputMaterial", (300, 0)); hv = node(hn, "ShaderNodeVolumePrincipled", (0, 0))
-    setin(hv, "Density", 0.006); setin(hv, "Color", (1.0, 0.8, 0.58, 1)); setin(hv, "Anisotropy", 0.6)
+    setin(hv, "Density", 0.0022); setin(hv, "Color", (1.0, 0.9, 0.78, 1)); setin(hv, "Anisotropy", 0.7)
     hn.links.new(hv.outputs[0], ho.inputs["Volume"])
     bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0)
     me = bpy.data.meshes.new("Haze"); bm.to_mesh(me); bm.free(); me.materials.append(hm)
     hz = link(bpy.data.objects.new("Haze", me)); hz.scale = (90, 260, 40); hz.location = (0, 120, 18)
     hz.display_type = "BOUNDS"
     # soleil rasant (contre-jour)
-    sd = bpy.data.lights.new("Sun", "SUN"); sd.energy = 4.2; sd.color = (1.0, 0.74, 0.46); sd.angle = R(1.2)
+    sd = bpy.data.lights.new("Sun", "SUN"); sd.energy = 5.0; sd.color = (1.0, 0.74, 0.46); sd.angle = R(1.2)
     sun = link(bpy.data.objects.new("Sun", sd))
     sun.rotation_euler = SUN_DIR.to_track_quat("-Z", "Y").to_euler()
     # lumières d'appoint pour le téléphone
@@ -638,7 +638,7 @@ def u4_anim():
     sc = bpy.context.scene
     tgt = link(bpy.data.objects.new("CamTarget", None))
     cd = bpy.data.cameras.new("Cam"); cd.lens = 32; cd.sensor_fit = "AUTO"; cd.clip_end = 3000; cd.clip_start = 0.05
-    cd.dof.use_dof = True; cd.dof.focus_object = tgt; cd.dof.aperture_fstop = 2.0
+    cd.dof.use_dof = True; cd.dof.focus_object = tgt; cd.dof.aperture_fstop = 2.8
     cam = link(bpy.data.objects.new("Cam", cd)); sc.camera = cam
     c = cam.constraints.new("TRACK_TO"); c.target = tgt; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
     keys(cam, "location", [(1, (0.45, -4.6, 0.42)), (60, (0.3, -4.8, 0.55)), (108, (0.65, -4.5, 1.6)),
@@ -684,8 +684,8 @@ def u4_anim():
             th = th0 + w * (f - 100)
             z = 1.2 + 0.16 * math.sin(th * 2 + i) + 0.06 * i
             key(ob, "location", f, (1.08 * math.cos(th), 1.08 * math.sin(th), z))
-        key(ob, "location", 192, (-0.56 + 0.28 * i, -0.55, 0.74))
-        key(ob, "location", 204, (-0.56 + 0.28 * i, -0.57, 0.76))
+        key(ob, "location", 192, (-0.56 + 0.28 * i, -0.45, 0.8))
+        key(ob, "location", 204, (-0.56 + 0.28 * i, -0.47, 0.82))
         key(ob, "location", 216, (0.0, -0.06, PHONE_Z - 0.1))
         keys(ob, "scale", [(1, (r, r, r)), (204, (r, r, r)), (216, (0.0, 0.0, 0.0))])
         ob.rotation_euler = ob.rotation_euler; ob.keyframe_insert("rotation_euler", frame=1)
@@ -698,7 +698,7 @@ def u4_anim():
                 for k in fc.keyframe_points: k.interpolation = "LINEAR"
         em = ob.data.materials[0].node_tree.nodes["P"].inputs["Emission Strength"]
         g = 184 + 4 * i
-        for f, v in [(1, 0.0), (g - 1, 0.0), (g + 2, 1.6), (g + 9, 0.35), (210, 0.35), (216, 1.5)]:
+        for f, v in [(1, 0.0), (g - 1, 0.0), (g + 2, 0.9), (g + 9, 0.18), (210, 0.18), (216, 1.2)]:
             em.default_value = v; em.keyframe_insert("default_value", frame=f)
     # reflets qui balaient le verre
     sw = bpy.data.objects["Sweep"]
@@ -717,7 +717,7 @@ def u5_render():
         try: r.engine = eng; break
         except Exception: pass
     ee = sc.eevee
-    for k, v in [("taa_render_samples", 40), ("taa_samples", 12), ("use_raytracing", True), ("use_shadows", True),
+    for k, v in [("taa_render_samples", 24), ("taa_samples", 12), ("use_raytracing", True), ("use_shadows", True),
                  ("volumetric_end", 500.0), ("volumetric_tile_size", "8"), ("use_volumetric_shadows", True),
                  ("volumetric_samples", 48), ("fast_gi_method", "GLOBAL_ILLUMINATION")]:
         try: setattr(ee, k, v)
@@ -730,7 +730,7 @@ def u5_render():
     for vt in ("AgX", "Khronos PBR Neutral"):
         try: sc.view_settings.view_transform = vt; break
         except Exception: pass
-    for lk in ("AgX - Punchy", "Punchy", "None"):
+    for lk in ("AgX - Medium High Contrast", "AgX - Punchy", "Punchy", "None"):
         try: sc.view_settings.look = lk; break
         except Exception: pass
     sc.view_settings.exposure = -0.25
