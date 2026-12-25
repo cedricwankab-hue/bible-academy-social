@@ -9160,7 +9160,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7721207795982372129",
       "checkedAt": "2026-12-20T04:44:55.007Z",
       "checks": 1,
-      "at": "2026-12-20T02:32:07.692Z"
+      "at": "2026-12-20T02:32:07.692Z",
+      "metricsAt": "2026-12-25T15:14:30.612Z"
     },
     "2026-12-19-story-david-jonathan-covenant-arrows-fb": {
       "platform": "fb",
@@ -9174,7 +9175,8 @@
       "permalink": "https://www.facebook.com/reel/1198350806225565/",
       "checkedAt": "2026-12-20T04:44:55.148Z",
       "checks": 1,
-      "at": "2026-12-20T02:15:24.113Z"
+      "at": "2026-12-20T02:15:24.113Z",
+      "metricsAt": "2026-12-25T15:14:30.706Z"
     },
     "2026-12-19-story-david-jonathan-covenant-arrows-yt": {
       "platform": "yt",
@@ -9188,7 +9190,8 @@
       "permalink": "https://www.youtube.com/shorts/XZlv0tNrPN0",
       "checkedAt": "2026-12-20T04:44:55.252Z",
       "checks": 1,
-      "at": "2026-12-20T02:45:17.391Z"
+      "at": "2026-12-20T02:45:17.391Z",
+      "metricsAt": "2026-12-25T15:14:30.794Z"
     },
     "2026-12-19-story-rich-fool-bigger-barns-this-night-ig": {
       "platform": "ig",
@@ -9218,7 +9221,8 @@
       "permalink": "https://www.facebook.com/reel/1637203997731442/",
       "checkedAt": "2026-12-20T17:01:08.455Z",
       "checks": 1,
-      "at": "2026-12-20T13:15:43.358Z"
+      "at": "2026-12-20T13:15:43.358Z",
+      "metricsAt": "2026-12-25T15:14:31.350Z"
     },
     "2026-12-20-story-mary-visits-elisabeth-babe-leaped-tt": {
       "platform": "tt",
@@ -9232,7 +9236,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7721378093776096545",
       "checkedAt": "2026-12-20T17:01:08.707Z",
       "checks": 1,
-      "at": "2026-12-20T13:32:39.891Z"
+      "at": "2026-12-20T13:32:39.891Z",
+      "metricsAt": "2026-12-25T15:14:31.473Z"
     },
     "2026-12-20-repost-longest-night-faith-edition-winter-solstice-tt": {
       "platform": "tt",
@@ -9276,7 +9281,8 @@
       "permalink": "https://www.facebook.com/reel/931039596702015/",
       "checkedAt": "2026-12-20T20:07:41.441Z",
       "checks": 1,
-      "at": "2026-12-20T17:15:38.173Z"
+      "at": "2026-12-20T17:15:38.173Z",
+      "metricsAt": "2026-12-25T15:14:32.149Z"
     },
     "2026-12-20-story-abraham-count-the-stars-tt": {
       "platform": "tt",
@@ -10163,6 +10169,69 @@
       "checkedAt": "2026-12-25T04:41:05.597Z",
       "checks": 1,
       "at": "2026-12-25T02:15:30.050Z"
+    },
+    "2026-12-25-story-hidden-treasure-pearl-of-great-price-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-25T15:14:16.520Z",
+      "planned": "2026-12-25T13:00:00.000Z",
+      "mediaId": "18103364636118601",
+      "permalink": "https://www.instagram.com/reel/DhYErq8h-Su/"
+    },
+    "2026-12-25-story-hidden-treasure-pearl-of-great-price-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-25T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2e88486a8dfd2bf7d1be83",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T15:17:16.520Z",
+      "permalink": null
+    },
+    "2026-12-25-story-hidden-treasure-pearl-of-great-price-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-25T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2e88499150bd720a4a0543",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T15:17:17.153Z",
+      "permalink": null
+    },
+    "2026-12-25-story-hidden-treasure-pearl-of-great-price-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-25T13:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2e884a73b72b98a4b7afad",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T15:17:17.522Z",
+      "permalink": null
+    },
+    "2026-12-25-story-ahaz-sign-virgin-shall-conceive-immanuel-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-25T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2e884a73b72b98a4b7afcd",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T17:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-25-story-ahaz-sign-virgin-shall-conceive-immanuel-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-25T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2e884a20526577bb62f664",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-25T17:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -10420,8 +10489,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1820,
-    "resetIn": 235197,
-    "at": "2026-12-25T04:41:05.818Z"
+    "left": 1815,
+    "resetIn": 197204,
+    "at": "2026-12-25T15:14:19.021Z"
   }
 }
