@@ -10142,10 +10142,13 @@
       "planned": "2026-12-25T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2dce451190b2fe84685816",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7723063313558506791",
+      "checkedAt": "2026-12-25T04:41:05.156Z",
+      "checks": 1,
+      "at": "2026-12-25T02:31:01.193Z"
     },
     "2026-12-24-story-david-water-from-the-well-of-bethlehem-fb": {
       "platform": "fb",
@@ -10153,10 +10156,13 @@
       "planned": "2026-12-25T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2dce461190b2fe84685820",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1507534998210233/",
+      "checkedAt": "2026-12-25T04:41:05.597Z",
+      "checks": 1,
+      "at": "2026-12-25T02:15:30.050Z"
     }
   },
   "errors": [
@@ -10414,8 +10420,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1828,
-    "resetIn": 244823,
-    "at": "2026-12-25T02:00:39.651Z"
+    "left": 1820,
+    "resetIn": 235197,
+    "at": "2026-12-25T04:41:05.818Z"
   }
 }
