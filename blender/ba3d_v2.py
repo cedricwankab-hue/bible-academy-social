@@ -155,6 +155,10 @@ def s1_clean():
         for d in list(coll):
             try: coll.remove(d)
             except Exception: pass
+    for c in list(bpy.data.collections):
+        if c.name.startswith("Riverbed"): bpy.data.collections.remove(c)
+    for g in list(bpy.data.node_groups):
+        if g.name.startswith("BA_"): bpy.data.node_groups.remove(g)
     sc = bpy.context.scene
     sc.render.fps = FPS; sc.frame_start = 1; sc.frame_end = END
     sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
@@ -522,12 +526,12 @@ def u2_sky():
     sc = bpy.context.scene
     w = bpy.data.worlds.new("BA_Sky"); sc.world = w; nt = nt_of(w); nt.nodes.clear()
     o = node(nt, "ShaderNodeOutputWorld", (1100, 0))
-    bg = node(nt, "ShaderNodeBackground", (850, 100)); bg.inputs["Strength"].default_value = 1.0
+    bg = node(nt, "ShaderNodeBackground", (850, 100)); bg.inputs["Strength"].default_value = 0.75
     tc = node(nt, "ShaderNodeTexCoord", (-900, 0))
     sep = node(nt, "ShaderNodeSeparateXYZ", (-650, 150))
     mr = node(nt, "ShaderNodeMapRange", (-450, 150)); mr.inputs[1].default_value = -0.05; mr.inputs[2].default_value = 0.55
     cr = node(nt, "ShaderNodeValToRGB", (-250, 150))
-    ramp(cr, [(0.0, (1.0, 0.55, 0.28)), (0.12, (1.0, 0.70, 0.45)), (0.4, (0.62, 0.62, 0.72)), (1.0, (0.20, 0.34, 0.66))])
+    ramp(cr, [(0.0, (1.0, 0.48, 0.18)), (0.1, (0.95, 0.58, 0.32)), (0.35, (0.48, 0.42, 0.52)), (1.0, (0.08, 0.15, 0.36))])
     dot = node(nt, "ShaderNodeVectorMath", (-650, -200), operation="DOT_PRODUCT")
     dot.inputs[1].default_value = tuple(-SUN_DIR)
     pw = node(nt, "ShaderNodeMath", (-450, -200), operation="POWER"); pw.inputs[1].default_value = 90.0
@@ -547,7 +551,16 @@ def u2_sky():
     L(bg.outputs[0], o.inputs["Surface"])
     vol = node(nt, "ShaderNodeVolumePrincipled", (850, -250))
     setin(vol, "Density", 0.0011); setin(vol, "Color", (1.0, 0.82, 0.62, 1)); setin(vol, "Anisotropy", 0.55)
-    L(vol.outputs[0], o.inputs["Volume"])
+    nt.nodes.remove(vol)
+    # brume locale (un volume de monde bloquerait le ciel dans EEVEE)
+    hm = bpy.data.materials.new("BA_Haze"); hn = nt_of(hm); hn.nodes.clear()
+    ho = node(hn, "ShaderNodeOutputMaterial", (300, 0)); hv = node(hn, "ShaderNodeVolumePrincipled", (0, 0))
+    setin(hv, "Density", 0.006); setin(hv, "Color", (1.0, 0.8, 0.58, 1)); setin(hv, "Anisotropy", 0.6)
+    hn.links.new(hv.outputs[0], ho.inputs["Volume"])
+    bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0)
+    me = bpy.data.meshes.new("Haze"); bm.to_mesh(me); bm.free(); me.materials.append(hm)
+    hz = link(bpy.data.objects.new("Haze", me)); hz.scale = (90, 260, 40); hz.location = (0, 120, 18)
+    hz.display_type = "BOUNDS"
     # soleil rasant (contre-jour)
     sd = bpy.data.lights.new("Sun", "SUN"); sd.energy = 4.2; sd.color = (1.0, 0.74, 0.46); sd.angle = R(1.2)
     sun = link(bpy.data.objects.new("Sun", sd))
@@ -576,7 +589,7 @@ def u3_stones():
     starts = [(-0.95, -1.55), (-0.4, -2.05), (0.18, -1.45), (0.72, -1.95), (1.25, -1.35)]
     for i, (x, y) in enumerate(starts):
         me = pebble_mesh("HeroStone%d" % i, 40 + i, 1.15, 0.92, 0.62, sub=4)
-        me.materials.append(mat_stone("BA_Hero%d" % i, (0.40, 0.37, 0.33), (0.20, 0.18, 0.16), rough=0.22, coat=0.8, glow=True))
+        me.materials.append(mat_stone("BA_Hero%d" % i, (0.30, 0.27, 0.235), (0.11, 0.10, 0.09), rough=0.3, coat=0.7, glow=True))
         ob = link(bpy.data.objects.new("HeroStone%d" % i, me))
         r = 0.2 + 0.015 * (i % 3)
         ob.scale = (r, r, r); ob.location = (x, y, H(x, y) + r * 0.5)
@@ -628,10 +641,10 @@ def u4_anim():
     cd.dof.use_dof = True; cd.dof.focus_object = tgt; cd.dof.aperture_fstop = 2.0
     cam = link(bpy.data.objects.new("Cam", cd)); sc.camera = cam
     c = cam.constraints.new("TRACK_TO"); c.target = tgt; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
-    keys(cam, "location", [(1, (0.45, -4.9, 0.16)), (60, (0.3, -4.8, 0.55)), (108, (0.65, -4.5, 1.6)),
+    keys(cam, "location", [(1, (0.45, -4.6, 0.42)), (60, (0.3, -4.8, 0.55)), (108, (0.65, -4.5, 1.6)),
                            (170, (-0.45, -3.9, 1.55)), (200, (0.0, -3.95, 1.35)), (240, (0.1, -3.9, 1.6)),
                            (300, (0.0, -2.35, 1.42))])
-    keys(tgt, "location", [(1, (0.15, -1.7, 0.05)), (60, (0.1, -1.4, 0.75)), (108, (0, 0, PHONE_Z)),
+    keys(tgt, "location", [(1, (0.15, -1.75, -0.08)), (60, (0.1, -1.4, 0.75)), (108, (0, 0, PHONE_Z)),
                            (170, (0, 0, PHONE_Z)), (200, (0, -0.35, 1.25)), (240, (0, 0, PHONE_Z)), (300, (0, 0, PHONE_Z - 0.24))])
     for f, l in [(1, 30), (60, 32), (108, 45), (240, 48), (300, 50)]:
         cd.lens = l; cd.keyframe_insert("lens", frame=f)
@@ -705,7 +718,7 @@ def u5_render():
         except Exception: pass
     ee = sc.eevee
     for k, v in [("taa_render_samples", 40), ("taa_samples", 12), ("use_raytracing", True), ("use_shadows", True),
-                 ("volumetric_end", 1400.0), ("volumetric_tile_size", "8"), ("use_volumetric_shadows", True),
+                 ("volumetric_end", 500.0), ("volumetric_tile_size", "8"), ("use_volumetric_shadows", True),
                  ("volumetric_samples", 48), ("fast_gi_method", "GLOBAL_ILLUMINATION")]:
         try: setattr(ee, k, v)
         except Exception as e: log("eevee", k, e)
@@ -720,7 +733,7 @@ def u5_render():
     for lk in ("AgX - Punchy", "Punchy", "None"):
         try: sc.view_settings.look = lk; break
         except Exception: pass
-    sc.view_settings.exposure = 0.0
+    sc.view_settings.exposure = -0.25
     # glow (compositeur)
     try:
         ng = bpy.data.node_groups.new("BA_Comp", "CompositorNodeTree")
@@ -772,6 +785,10 @@ def _tick():
 def build(delay=0.3):
     _i[0] = 0; LOG.clear()
     bpy.app.timers.register(_tick, first_interval=delay)
+
+def T(f, n='q'):
+    bpy.context.scene.frame_set(f); bpy.ops.render.render()
+    bpy.data.images['Render Result'].save_render(OUT + '/render/%s_%03d.jpg' % (n, f))
 
 def go(frame):
     bpy.context.scene.frame_set(frame)
