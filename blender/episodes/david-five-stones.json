@@ -7,10 +7,21 @@
     "correct": "episodes/david-five-stones/s3_correct.png",
     "verse": "episodes/david-five-stones/s5_verse.png"
   },
-  "answer": { "letter": "B", "text": "Five", "row_y": 247 },
+  "answer": {
+    "letter": "B",
+    "text": "Five",
+    "row_y": 247
+  },
   "props": "stones",
-  "frames": [1, 300],
-  "chunks": 15,
+  "frames": [
+    1,
+    300
+  ],
+  "chunks": 20,
   "samples": 24,
-  "res": [720, 1280]
+  "res": [
+    1080,
+    1920
+  ],
+  "version": 2
 }

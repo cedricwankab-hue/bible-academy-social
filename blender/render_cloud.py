@@ -43,7 +43,7 @@ r.image_settings.media_type = "IMAGE"; r.image_settings.file_format = "JPEG"; r.
 
 f0, f1 = EP.get("frames", [1, 300])
 n = int(EP.get("chunks", 12))
-frames = list(range(f0, f1 + 1))
+frames = EP["frames_list"] if EP.get("frames_list") else list(range(f0, f1 + 1))
 size = -(-len(frames) // n)
 mine = frames[chunk * size:(chunk + 1) * size]
 print("tranche", chunk, "images", mine[:1], "…", mine[-1:], flush=True)

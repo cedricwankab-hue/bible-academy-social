@@ -158,7 +158,7 @@ def s1_clean():
             try: coll.remove(d)
             except Exception: pass
     for c in list(bpy.data.collections):
-        if c.name.startswith("Riverbed"): bpy.data.collections.remove(c)
+        if c.name.startswith(("Riverbed", "ReedShapes")): bpy.data.collections.remove(c)
     for g in list(bpy.data.node_groups):
         if g.name.startswith("BA_"): bpy.data.node_groups.remove(g)
     sc = bpy.context.scene
@@ -524,6 +524,46 @@ def u1_valley():
         ob.rotation_euler = (random.uniform(-0.3, 0.3), random.uniform(-0.3, 0.3), random.uniform(0, 6.28))
     log("vallée + torrent :", n, "galets")
 
+def u1b_reeds():
+    g = bpy.data.objects["Ground_Near"]; me = g.data
+    vg = g.vertex_groups.new(name="berges")
+    for v in me.vertices:
+        x, y = v.co.x, v.co.y; d = abs(x)
+        w = smooth(2.7, 3.7, d) * (1.0 - smooth(13.0, 19.0, d))
+        w *= max(0.0, min(1.0, 0.55 + 1.6 * noise.noise(Vector((x * 0.35, y * 0.35, 4.2)))))
+        if y < -6: w = 0.0
+        if w > 0.01: vg.add([v.index], w, "REPLACE")
+    def blade(name, h, wd, bend, seg=6):
+        bm = bmesh.new(); prev = None
+        for k in range(seg + 1):
+            t = k / seg; z = h * t; off = bend * t * t; ww = wd * (1 - t * 0.92)
+            a = bm.verts.new((z, -ww / 2, off)); b = bm.verts.new((z, ww / 2, off))
+            if prev: bm.faces.new((prev[0], prev[1], b, a))
+            prev = (a, b)
+        for f in bm.faces: f.smooth = True
+        m = bpy.data.meshes.new(name); bm.to_mesh(m); bm.free(); return m
+    rm = bpy.data.materials.new("BA_Reed"); nt = nt_of(rm); nt.nodes.clear()
+    o = node(nt, "ShaderNodeOutputMaterial", (600, 0)); p = node(nt, "ShaderNodeBsdfPrincipled", (300, 0))
+    oi = node(nt, "ShaderNodeObjectInfo", (-300, 0))
+    cr = node(nt, "ShaderNodeValToRGB", (0, 0)); ramp(cr, [(0.0, (0.30, 0.27, 0.10)), (0.5, (0.52, 0.44, 0.22)), (1.0, (0.24, 0.30, 0.10))])
+    nt.links.new(oi.outputs["Random"], cr.inputs[0]); nt.links.new(cr.outputs[0], p.inputs["Base Color"])
+    setin(p, "Roughness", 0.55); setin(p, "Subsurface Weight", 0.25); setin(p, "Transmission Weight", 0.15)
+    nt.links.new(p.outputs[0], o.inputs[0])
+    coll = bpy.data.collections.new("RiverbedReeds"); bpy.context.scene.collection.children.link(coll)
+    rcoll = bpy.data.collections.new("ReedShapes"); bpy.context.scene.collection.children.link(rcoll)
+    for i, (h, wd, bd) in enumerate([(1.0, 0.035, 0.18), (0.8, 0.05, 0.3), (1.25, 0.03, 0.1), (0.6, 0.06, 0.25)]):
+        m = blade("ReedShape%d" % i, h, wd, bd); m.materials.append(rm)
+        ob = bpy.data.objects.new("ReedShape%d" % i, m); rcoll.objects.link(ob)
+    try: bpy.context.view_layer.layer_collection.children[rcoll.name].exclude = True
+    except Exception as e: log("exclude", e)
+    ps = g.modifiers.new("Reeds", "PARTICLE_SYSTEM").particle_system
+    st = ps.settings; st.name = "Reeds"; st.type = "HAIR"; st.count = 14000; st.hair_length = 1.0
+    st.use_advanced_hair = True; st.render_type = "COLLECTION"; st.instance_collection = rcoll
+    st.use_collection_pick_random = True; st.particle_size = 3.6; st.size_random = 0.65
+    st.use_rotations = True; st.rotation_mode = "NOR"; st.phase_factor_random = 2.0; st.rotation_factor_random = 0.08
+    ps.vertex_group_density = "berges"; ps.seed = 3
+    log("roseaux sur les berges")
+
 def u2_sky():
     sc = bpy.context.scene
     w = bpy.data.worlds.new("BA_Sky"); sc.world = w; nt = nt_of(w); nt.nodes.clear()
@@ -533,7 +573,7 @@ def u2_sky():
     sep = node(nt, "ShaderNodeSeparateXYZ", (-650, 150))
     mr = node(nt, "ShaderNodeMapRange", (-450, 150)); mr.inputs[1].default_value = -0.05; mr.inputs[2].default_value = 0.55
     cr = node(nt, "ShaderNodeValToRGB", (-250, 150))
-    ramp(cr, [(0.0, (1.0, 0.48, 0.18)), (0.1, (0.95, 0.58, 0.32)), (0.35, (0.48, 0.42, 0.52)), (1.0, (0.08, 0.15, 0.36))])
+    ramp(cr, [(0.0, (1.0, 0.42, 0.12)), (0.08, (1.0, 0.56, 0.26)), (0.28, (0.55, 0.50, 0.58)), (0.6, (0.16, 0.30, 0.62)), (1.0, (0.05, 0.12, 0.38))])
     dot = node(nt, "ShaderNodeVectorMath", (-650, -200), operation="DOT_PRODUCT")
     dot.inputs[1].default_value = tuple(-SUN_DIR)
     pw = node(nt, "ShaderNodeMath", (-450, -200), operation="POWER"); pw.inputs[1].default_value = 90.0
@@ -557,7 +597,7 @@ def u2_sky():
     # brume locale (un volume de monde bloquerait le ciel dans EEVEE)
     hm = bpy.data.materials.new("BA_Haze"); hn = nt_of(hm); hn.nodes.clear()
     ho = node(hn, "ShaderNodeOutputMaterial", (300, 0)); hv = node(hn, "ShaderNodeVolumePrincipled", (0, 0))
-    setin(hv, "Density", 0.0022); setin(hv, "Color", (1.0, 0.9, 0.78, 1)); setin(hv, "Anisotropy", 0.7)
+    setin(hv, "Density", 0.0014); setin(hv, "Color", (1.0, 0.86, 0.7, 1)); setin(hv, "Anisotropy", 0.75)
     hn.links.new(hv.outputs[0], ho.inputs["Volume"])
     bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0)
     me = bpy.data.meshes.new("Haze"); bm.to_mesh(me); bm.free(); me.materials.append(hm)
@@ -575,8 +615,12 @@ def u2_sky():
         ob = link(bpy.data.objects.new(nm, Ld)); ob.location = loc
         c = ob.constraints.new("TRACK_TO"); c.target = bpy.data.objects["PhoneRig"]
         c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
+        if nm != "Sweep":
+            for a in ("visible_glossy", "visible_transmission", "visible_camera"):
+                try: setattr(ob, a, False)
+                except Exception: pass
         return ob
-    area("Key", (-2.4, -3.2, 3.2), 2.2, 160, (1.0, 0.9, 0.8))
+    area("Key", (-2.4, -3.2, 3.2), 2.2, 100, (1.0, 0.9, 0.8))
     area("Fill", (2.8, -2.6, 1.2), 3.0, 40, (0.75, 0.8, 1.0))
     area("RimGold", (2.0, 1.8, 2.6), 0.3, 220, (1.0, 0.75, 0.4), sy=3.5)
     sw = area("Sweep", (-3.0, -2.6, PHONE_Z), 0.25, 0, (1, 1, 1), sy=5.0)
@@ -598,7 +642,7 @@ def u3_stones():
             me.materials.append(om)
         else:
             me = pebble_mesh("HeroStone%d" % i, 40 + i, 1.15, 0.92, 0.62, sub=4)
-            me.materials.append(mat_stone("BA_Hero%d" % i, (0.30, 0.27, 0.235), (0.11, 0.10, 0.09), rough=0.3, coat=0.7, glow=True))
+            me.materials.append(mat_stone("BA_Hero%d" % i, (0.13, 0.118, 0.10), (0.045, 0.04, 0.035), rough=0.38, coat=0.4, glow=True))
         ob = link(bpy.data.objects.new("HeroStone%d" % i, me))
         r = 0.2 + 0.015 * (i % 3)
         ob.scale = (r, r, r); ob.location = (x, y, H(x, y) + r * 0.5)
