@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-26T06:43:18.958Z",
+  "at": "2026-12-26T13:47:55.169Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -7430,13 +7430,13 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-25T15:14:16.520Z",
-      "views": 4,
-      "reach": 3,
+      "views": 8,
+      "reach": 7,
       "saved": 0,
       "shares": 0,
-      "likes": 0,
+      "likes": 1,
       "comments": 0,
-      "total_interactions": 0
+      "total_interactions": 1
     },
     "2026-12-20-story-abraham-count-the-stars-tt": {
       "platform": "tt",
@@ -7619,6 +7619,93 @@
       "at": "2026-12-26T04:55:20.490Z",
       "views": 8,
       "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-21-christmas-week-5-short-readings-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "at": "2026-12-21T20:15:44.102Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 1,
+      "reach": 1,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-21-christmas-week-5-short-readings-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-21T20:32:12.224Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.81,
+      "views": 124,
+      "shares": 0,
+      "reach": 119,
+      "totalTimeWatched": 2.67,
+      "averageTimeWatched": 1.19
+    },
+    "2026-12-21-story-parable-of-the-sower-four-soils-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-22T02:05:19.168Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 122,
+      "reach": 121,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-21-story-parable-of-the-sower-four-soils-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-22T02:06:51.713Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 1,
+      "shares": 0,
+      "reach": 1,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0.41
+    },
+    "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-22T02:15:34.544Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 79,
+      "reach": 70,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-21-story-david-ziklag-encouraged-himself-in-the-lord-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-22T02:31:13.962Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 7,
+      "shares": 0,
+      "reach": 7,
+      "totalTimeWatched": 0.38,
+      "averageTimeWatched": 2.35
+    },
+    "2026-12-26-story-stephen-i-see-the-heavens-opened-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-26T13:47:52.719Z",
+      "views": 0,
+      "reach": 0,
       "saved": 0,
       "shares": 0,
       "likes": 0,
