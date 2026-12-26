@@ -9296,7 +9296,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7721439869649603879",
       "checkedAt": "2026-12-20T20:07:41.500Z",
       "checks": 1,
-      "at": "2026-12-20T17:31:12.714Z"
+      "at": "2026-12-20T17:31:12.714Z",
+      "metricsAt": "2026-12-26T00:38:11.389Z"
     },
     "2026-12-20-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-fb": {
       "platform": "fb",
@@ -9310,7 +9311,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122119923363534302",
       "checkedAt": "2026-12-20T23:36:12.065Z",
       "checks": 1,
-      "at": "2026-12-20T20:15:25.902Z"
+      "at": "2026-12-20T20:15:25.902Z",
+      "metricsAt": "2026-12-26T00:38:11.488Z"
     },
     "2026-12-20-bible-quiz-15-christmas-prophecies-bethlehem-ahaz-prince-of-peace-tt": {
       "platform": "tt",
@@ -9338,7 +9340,8 @@
       "permalink": "https://www.facebook.com/reel/1843857650224799/",
       "checkedAt": "2026-12-21T02:43:02.679Z",
       "checks": 1,
-      "at": "2026-12-20T23:45:15.730Z"
+      "at": "2026-12-20T23:45:15.730Z",
+      "metricsAt": "2026-12-26T00:38:11.573Z"
     },
     "2026-12-20-story-lost-coin-light-a-candle-tt": {
       "platform": "tt",
@@ -9352,7 +9355,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7721540489580711207",
       "checkedAt": "2026-12-21T02:43:02.858Z",
       "checks": 1,
-      "at": "2026-12-21T00:02:10.787Z"
+      "at": "2026-12-21T00:02:10.787Z",
+      "metricsAt": "2026-12-26T00:38:11.655Z"
     },
     "2026-12-20-story-lost-coin-light-a-candle-ig": {
       "platform": "ig",
@@ -9374,7 +9378,8 @@
       "permalink": "https://www.facebook.com/reel/1454344470103129/",
       "checkedAt": "2026-12-21T02:43:02.929Z",
       "checks": 1,
-      "at": "2026-12-21T02:15:39.427Z"
+      "at": "2026-12-21T02:15:39.427Z",
+      "metricsAt": "2026-12-26T00:38:12.497Z"
     },
     "2026-12-20-story-moses-strikes-the-rock-twice-meribah-tt": {
       "platform": "tt",
@@ -9388,7 +9393,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7721578794607332641",
       "checkedAt": "2026-12-21T04:35:05.895Z",
       "checks": 1,
-      "at": "2026-12-21T02:31:54.443Z"
+      "at": "2026-12-21T02:31:54.443Z",
+      "metricsAt": "2026-12-26T00:38:12.610Z"
     },
     "2026-12-20-story-moses-strikes-the-rock-twice-meribah-yt": {
       "platform": "yt",
@@ -10262,10 +10268,13 @@
       "planned": "2026-12-25T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b2ed42d73b72b98a4d2e7af",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T20:41:05.056Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122120924745534302",
+      "checkedAt": "2026-12-26T00:37:55.045Z",
+      "checks": 1,
+      "at": "2026-12-25T20:41:28.403Z"
     },
     "2026-12-25-christmas-break-winter-arc-faith-collage-tt": {
       "platform": "tt",
@@ -10273,10 +10282,13 @@
       "planned": "2026-12-25T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b2ed42eb240e18b87a6fba1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T20:41:05.828Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7723344556980276519",
+      "checkedAt": "2026-12-26T00:37:55.136Z",
+      "checks": 1,
+      "at": "2026-12-25T20:42:58.039Z"
     },
     "2026-12-25-story-two-blind-men-according-to-your-faith-tt": {
       "platform": "tt",
@@ -10284,10 +10296,13 @@
       "planned": "2026-12-26T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b2ed42f20526577bb7dd8d3",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-26T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7723395896557227303",
+      "checkedAt": "2026-12-26T00:37:55.228Z",
+      "checks": 1,
+      "at": "2026-12-26T00:01:34.391Z"
     },
     "2026-12-25-story-two-blind-men-according-to-your-faith-fb": {
       "platform": "fb",
@@ -10295,9 +10310,42 @@
       "planned": "2026-12-25T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b2ed4303b7750b7eab2b126",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-25T23:45:00.000Z",
+      "permalink": "https://www.facebook.com/reel/1860056345212425/",
+      "checkedAt": "2026-12-26T00:37:55.313Z",
+      "checks": 1,
+      "at": "2026-12-25T23:45:26.753Z"
+    },
+    "2026-12-25-story-two-blind-men-according-to-your-faith-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-26T00:37:53.898Z",
+      "planned": "2026-12-25T23:30:00.000Z",
+      "mediaId": "18124256380993699",
+      "permalink": "https://www.instagram.com/reel/DhZFOJkIyQI/"
+    },
+    "2026-12-25-story-jacob-esau-reunion-ran-to-meet-him-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-26T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2f0c623b7750b7eac59595",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-26T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-25-story-jacob-esau-reunion-ran-to-meet-him-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-26T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b2f0c629150bd720a7773fa",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-26T02:15:00.000Z",
       "permalink": null
     }
   },
@@ -10556,8 +10604,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1800,
-    "resetIn": 177774,
-    "at": "2026-12-25T20:38:08.979Z"
+    "left": 1794,
+    "resetIn": 163387,
+    "at": "2026-12-26T00:37:55.404Z"
   }
 }
