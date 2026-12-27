@@ -9854,7 +9854,8 @@
       "permalink": "https://www.facebook.com/reel/1862793344868425/",
       "checkedAt": "2026-12-23T17:01:00.170Z",
       "checks": 1,
-      "at": "2026-12-23T13:15:42.255Z"
+      "at": "2026-12-23T13:15:42.255Z",
+      "metricsAt": "2026-12-27T15:34:26.162Z"
     },
     "2026-12-23-story-blind-man-bethsaida-men-as-trees-ig": {
       "platform": "ig",
@@ -9884,7 +9885,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722548864858770727",
       "checkedAt": "2026-12-23T21:11:26.131Z",
       "checks": 1,
-      "at": "2026-12-23T17:15:19.025Z"
+      "at": "2026-12-23T17:15:19.025Z",
+      "metricsAt": "2026-12-27T15:34:26.772Z"
     },
     "2026-12-23-story-jonah-gourd-angry-at-mercy-tt": {
       "platform": "tt",
@@ -9898,7 +9900,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722553138753867047",
       "checkedAt": "2026-12-23T21:11:26.352Z",
       "checks": 1,
-      "at": "2026-12-23T17:32:02.526Z"
+      "at": "2026-12-23T17:32:02.526Z",
+      "metricsAt": "2026-12-27T15:34:26.853Z"
     },
     "2026-12-23-story-jonah-gourd-angry-at-mercy-fb": {
       "platform": "fb",
@@ -9912,7 +9915,8 @@
       "permalink": "https://www.facebook.com/reel/2401241990671169/",
       "checkedAt": "2026-12-23T21:11:26.528Z",
       "checks": 1,
-      "at": "2026-12-23T17:15:34.284Z"
+      "at": "2026-12-23T17:15:34.284Z",
+      "metricsAt": "2026-12-27T15:34:27.019Z"
     },
     "2026-12-23-christmas-travel-faith-edition-5-rules-fb": {
       "platform": "fb",
@@ -9926,7 +9930,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122120530107534302",
       "checkedAt": "2026-12-23T21:11:26.662Z",
       "checks": 1,
-      "at": "2026-12-23T20:15:40.515Z"
+      "at": "2026-12-23T20:15:40.515Z",
+      "metricsAt": "2026-12-27T15:34:27.121Z"
     },
     "2026-12-23-christmas-travel-faith-edition-5-rules-tt": {
       "platform": "tt",
@@ -9940,7 +9945,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722599574027668775",
       "checkedAt": "2026-12-23T21:11:26.819Z",
       "checks": 1,
-      "at": "2026-12-23T20:31:58.749Z"
+      "at": "2026-12-23T20:31:58.749Z",
+      "metricsAt": "2026-12-27T15:34:27.193Z"
     },
     "2026-12-23-story-persistent-widow-unjust-judge-tt": {
       "platform": "tt",
@@ -10578,9 +10584,86 @@
       "planned": "2026-12-27T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b30cb2aeecc05c0d3e05723",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T13:15:00.000Z",
+      "permalink": "https://www.facebook.com/reel/2673305626516431/",
+      "checkedAt": "2026-12-27T15:34:14.919Z",
+      "checks": 1,
+      "at": "2026-12-27T13:15:42.928Z"
+    },
+    "2026-12-27-story-barren-fig-tree-let-it-alone-this-year-also-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-27T15:34:10.377Z",
+      "planned": "2026-12-27T13:00:00.000Z",
+      "mediaId": "18113418088955043",
+      "permalink": "https://www.instagram.com/reel/DhdQkp4SkJ5/"
+    },
+    "2026-12-27-story-barren-fig-tree-let-it-alone-this-year-also-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-27T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b312ff37b4f623d927c1f08",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-27T15:37:10.378Z",
+      "permalink": null
+    },
+    "2026-12-27-story-barren-fig-tree-let-it-alone-this-year-also-yt": {
+      "platform": "yt",
+      "kind": "video",
+      "planned": "2026-12-27T13:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b312ff4cd21efd2629d7320",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-27T15:37:11.473Z",
+      "permalink": null
+    },
+    "2026-12-27-story-abram-lot-let-there-be-no-strife-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-27T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b312ff44276e63d639416b7",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-27T17:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-27-story-abram-lot-let-there-be-no-strife-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-27T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b312ff5463a1e36786e9fac",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-27T17:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-27-year-end-reset-5-days-left-2026-faith-edition-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-27T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b312ff54276e63d639417f8",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-27T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-27-year-end-reset-5-days-left-2026-faith-edition-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-27T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b312ff6463a1e36786e9fca",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-27T20:30:00.000Z",
       "permalink": null
     }
   },
@@ -10844,8 +10927,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1745,
-    "resetIn": 49013,
-    "at": "2026-12-27T08:24:10.394Z"
+    "left": 1732,
+    "resetIn": 23208,
+    "at": "2026-12-27T15:34:15.092Z"
   }
 }
