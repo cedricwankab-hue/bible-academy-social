@@ -9960,7 +9960,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722653706021293351",
       "checkedAt": "2026-12-24T02:00:45.075Z",
       "checks": 1,
-      "at": "2026-12-24T00:01:52.665Z"
+      "at": "2026-12-24T00:01:52.665Z",
+      "metricsAt": "2026-12-27T23:57:11.300Z"
     },
     "2026-12-23-story-persistent-widow-unjust-judge-fb": {
       "platform": "fb",
@@ -9974,7 +9975,8 @@
       "permalink": "https://www.facebook.com/reel/2319397355651725/",
       "checkedAt": "2026-12-24T02:00:45.313Z",
       "checks": 1,
-      "at": "2026-12-23T23:45:19.030Z"
+      "at": "2026-12-23T23:45:19.030Z",
+      "metricsAt": "2026-12-27T23:57:11.505Z"
     },
     "2026-12-23-story-persistent-widow-unjust-judge-ig": {
       "platform": "ig",
@@ -10004,7 +10006,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722692258109066529",
       "checkedAt": "2026-12-24T04:36:26.176Z",
       "checks": 1,
-      "at": "2026-12-24T02:32:03.166Z"
+      "at": "2026-12-24T02:32:03.166Z",
+      "metricsAt": "2026-12-27T23:57:12.498Z"
     },
     "2026-12-23-story-saul-hid-himself-among-the-stuff-fb": {
       "platform": "fb",
@@ -10018,7 +10021,8 @@
       "permalink": "https://www.facebook.com/reel/1256582000545772/",
       "checkedAt": "2026-12-24T04:36:26.510Z",
       "checks": 1,
-      "at": "2026-12-24T02:15:20.899Z"
+      "at": "2026-12-24T02:15:20.899Z",
+      "metricsAt": "2026-12-27T23:57:12.646Z"
     },
     "2026-12-24-story-great-supper-yet-there-is-room-ig": {
       "platform": "ig",
@@ -10040,7 +10044,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722894370889862433",
       "checkedAt": "2026-12-24T20:49:57.953Z",
       "checks": 1,
-      "at": "2026-12-24T15:35:58.382Z"
+      "at": "2026-12-24T15:35:58.382Z",
+      "metricsAt": "2026-12-27T23:57:13.147Z"
     },
     "2026-12-24-story-great-supper-yet-there-is-room-fb": {
       "platform": "fb",
@@ -10054,7 +10059,8 @@
       "permalink": "https://www.facebook.com/reel/2218912335386854/",
       "checkedAt": "2026-12-24T20:49:58.045Z",
       "checks": 1,
-      "at": "2026-12-24T15:34:26.770Z"
+      "at": "2026-12-24T15:34:26.770Z",
+      "metricsAt": "2026-12-27T23:57:13.288Z"
     },
     "2026-12-24-story-great-supper-yet-there-is-room-yt": {
       "platform": "yt",
@@ -10662,10 +10668,13 @@
       "planned": "2026-12-27T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b312ff54276e63d639417f8",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122121377025534302",
+      "checkedAt": "2026-12-27T23:56:55.567Z",
+      "checks": 1,
+      "at": "2026-12-27T20:15:31.325Z"
     },
     "2026-12-27-year-end-reset-5-days-left-2026-faith-edition-tt": {
       "platform": "tt",
@@ -10673,10 +10682,13 @@
       "planned": "2026-12-27T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b312ff6463a1e36786e9fca",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724083951706328353",
+      "checkedAt": "2026-12-27T23:56:55.701Z",
+      "checks": 1,
+      "at": "2026-12-27T20:32:10.703Z"
     },
     "2026-12-27-abigail-nabal-tt": {
       "platform": "tt",
@@ -10698,6 +10710,36 @@
       "status": "scheduled",
       "mode": "automatic",
       "dueAt": "2026-12-27T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-27-abigail-nabal-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-27T23:56:54.305Z",
+      "planned": "2026-12-27T23:30:00.000Z",
+      "mediaId": "18119112920464115",
+      "permalink": "https://www.instagram.com/reel/DheKHoAPyOg/"
+    },
+    "2026-12-27-story-lydia-whose-heart-the-lord-opened-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-28T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b31a5c7ff2c8162da9c193d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-28T02:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-27-story-lydia-whose-heart-the-lord-opened-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-28T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b31a5c7463a1e36789e6a11",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-28T02:15:00.000Z",
       "permalink": null
     }
   },
@@ -10956,8 +10998,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1720,
-    "resetIn": 6916,
-    "at": "2026-12-27T20:05:46.636Z"
+    "left": 2996,
+    "resetIn": 2591999,
+    "at": "2026-12-27T23:56:55.830Z"
   }
 }
