@@ -10606,10 +10606,13 @@
       "planned": "2026-12-27T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b312ff37b4f623d927c1f08",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T15:37:10.378Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724008388274785569",
+      "checkedAt": "2026-12-27T20:05:46.122Z",
+      "checks": 1,
+      "at": "2026-12-27T15:38:58.173Z"
     },
     "2026-12-27-story-barren-fig-tree-let-it-alone-this-year-also-yt": {
       "platform": "yt",
@@ -10617,10 +10620,13 @@
       "planned": "2026-12-27T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b312ff4cd21efd2629d7320",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T15:37:11.473Z",
-      "permalink": null
+      "permalink": "https://www.youtube.com/shorts/Tn0yh3VDPbs",
+      "checkedAt": "2026-12-27T20:05:46.326Z",
+      "checks": 1,
+      "at": "2026-12-27T15:37:16.747Z"
     },
     "2026-12-27-story-abram-lot-let-there-be-no-strife-tt": {
       "platform": "tt",
@@ -10628,10 +10634,13 @@
       "planned": "2026-12-27T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b312ff44276e63d639416b7",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T17:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724037522187275559",
+      "checkedAt": "2026-12-27T20:05:46.418Z",
+      "checks": 1,
+      "at": "2026-12-27T17:32:09.301Z"
     },
     "2026-12-27-story-abram-lot-let-there-be-no-strife-fb": {
       "platform": "fb",
@@ -10639,10 +10648,13 @@
       "planned": "2026-12-27T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b312ff5463a1e36786e9fac",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1194654606476767/",
+      "checkedAt": "2026-12-27T20:05:46.518Z",
+      "checks": 1,
+      "at": "2026-12-27T17:15:26.839Z"
     },
     "2026-12-27-year-end-reset-5-days-left-2026-faith-edition-fb": {
       "platform": "fb",
@@ -10665,19 +10677,31 @@
       "mode": "automatic",
       "dueAt": "2026-12-27T20:30:00.000Z",
       "permalink": null
+    },
+    "2026-12-27-abigail-nabal-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-28T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b316f99becfa982019c40b1",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-28T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-27-abigail-nabal-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-27T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b316f994276e63d63ae7823",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-27T23:45:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
-    {
-      "id": "2026-11-24-story-pentecost-tongues-of-fire-tt",
-      "at": "2026-11-24T17:09:48.387Z",
-      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
-    },
-    {
-      "id": "2026-11-24-story-pentecost-tongues-of-fire-fb",
-      "at": "2026-11-24T17:09:48.496Z",
-      "error": "Buffer refuse (InvalidInputError) : Invalid post: Video could not be read from its URL."
-    },
     {
       "id": "2026-11-24-story-jacob-ladder-bethel-tt",
       "at": "2026-11-24T17:09:48.616Z",
@@ -10922,13 +10946,18 @@
       "id": "2026-12-26-story-stephen-i-see-the-heavens-opened-yt",
       "at": "2026-12-26T18:41:20.741Z",
       "error": "Buffer : This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
+    },
+    {
+      "id": "2026-12-27-story-abram-lot-let-there-be-no-strife-ig",
+      "at": "2026-12-27T20:05:44.438Z",
+      "error": "reel : traitement Instagram ERROR ERROR"
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1732,
-    "resetIn": 23208,
-    "at": "2026-12-27T15:34:15.092Z"
+    "left": 1720,
+    "resetIn": 6916,
+    "at": "2026-12-27T20:05:46.636Z"
   }
 }
