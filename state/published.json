@@ -9740,7 +9740,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722228592792374561",
       "checkedAt": "2026-12-22T21:31:53.208Z",
       "checks": 1,
-      "at": "2026-12-22T20:32:18.794Z"
+      "at": "2026-12-22T20:32:18.794Z",
+      "metricsAt": "2026-12-27T08:24:18.629Z"
     },
     "2026-12-22-repost-story-word-made-flesh-before-the-manger-ig": {
       "platform": "ig",
@@ -9762,7 +9763,8 @@
       "permalink": "https://www.facebook.com/reel/1733235344815754/",
       "checkedAt": "2026-12-23T02:01:46.174Z",
       "checks": 1,
-      "at": "2026-12-22T23:45:22.277Z"
+      "at": "2026-12-22T23:45:22.277Z",
+      "metricsAt": "2026-12-27T08:24:18.905Z"
     },
     "2026-12-22-story-peters-mother-in-law-fever-left-her-tt": {
       "platform": "tt",
@@ -9776,7 +9778,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722282665105247521",
       "checkedAt": "2026-12-23T02:01:46.334Z",
       "checks": 1,
-      "at": "2026-12-23T00:01:32.664Z"
+      "at": "2026-12-23T00:01:32.664Z",
+      "metricsAt": "2026-12-27T08:24:18.984Z"
     },
     "2026-12-22-story-rebekah-at-the-well-before-he-had-done-speaking-fb": {
       "platform": "fb",
@@ -9790,7 +9793,8 @@
       "permalink": "https://www.facebook.com/reel/1175904458377349/",
       "checkedAt": "2026-12-23T04:46:59.775Z",
       "checks": 1,
-      "at": "2026-12-23T02:15:17.415Z"
+      "at": "2026-12-23T02:15:17.415Z",
+      "metricsAt": "2026-12-27T08:24:19.044Z"
     },
     "2026-12-22-story-rebekah-at-the-well-before-he-had-done-speaking-tt": {
       "platform": "tt",
@@ -9804,7 +9808,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7722321213267184929",
       "checkedAt": "2026-12-23T04:47:00.043Z",
       "checks": 1,
-      "at": "2026-12-23T02:31:54.760Z"
+      "at": "2026-12-23T02:31:54.760Z",
+      "metricsAt": "2026-12-27T08:24:19.212Z"
     },
     "2026-12-22-story-peters-mother-in-law-fever-left-her-ig": {
       "platform": "ig",
@@ -9834,7 +9839,8 @@
       "permalink": "https://www.youtube.com/shorts/ZCogNX8ab3g",
       "checkedAt": "2026-12-23T04:47:00.207Z",
       "checks": 1,
-      "at": "2026-12-23T02:45:03.901Z"
+      "at": "2026-12-23T02:45:03.901Z",
+      "metricsAt": "2026-12-27T08:24:19.656Z"
     },
     "2026-12-23-story-blind-man-bethsaida-men-as-trees-fb": {
       "platform": "fb",
@@ -10565,6 +10571,17 @@
       "planned": "2026-12-27T02:00:00.000Z",
       "mediaId": "18138032191688822",
       "permalink": "https://www.instagram.com/reel/DhbzfDwo7Aw/"
+    },
+    "2026-12-27-story-barren-fig-tree-let-it-alone-this-year-also-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-27T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b30cb2aeecc05c0d3e05723",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-27T13:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -10827,8 +10844,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1746,
-    "resetIn": 61896,
-    "at": "2026-12-27T04:49:26.562Z"
+    "left": 1745,
+    "resetIn": 49013,
+    "at": "2026-12-27T08:24:10.394Z"
   }
 }
