@@ -10508,10 +10508,13 @@
       "planned": "2026-12-27T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b304e31eecc05c0d3b84eef",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://www.tiktok.com/@bibleacademy4/video/7723766940807810337?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "checkedAt": "2026-12-27T02:01:04.135Z",
+      "checks": 1,
+      "at": "2026-12-27T00:01:20.436Z"
     },
     "2026-12-26-david-five-stones-fb": {
       "platform": "fb",
@@ -10519,10 +10522,13 @@
       "planned": "2026-12-26T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b304e31b240e18b8729477c",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-26T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/4288699731263738/",
+      "checkedAt": "2026-12-27T02:01:04.328Z",
+      "checks": 1,
+      "at": "2026-12-26T23:45:18.278Z"
     },
     "2026-12-26-story-ananias-brother-saul-scales-fell-tt": {
       "platform": "tt",
@@ -10545,6 +10551,14 @@
       "mode": "automatic",
       "dueAt": "2026-12-27T02:15:00.000Z",
       "permalink": null
+    },
+    "2026-12-26-story-ananias-brother-saul-scales-fell-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-27T02:01:04.133Z",
+      "planned": "2026-12-27T02:00:00.000Z",
+      "mediaId": "18138032191688822",
+      "permalink": "https://www.instagram.com/reel/DhbzfDwo7Aw/"
     }
   },
   "errors": [
@@ -10807,8 +10821,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1756,
-    "resetIn": 81004,
-    "at": "2026-12-26T23:30:59.058Z"
+    "left": 1748,
+    "resetIn": 71998,
+    "at": "2026-12-27T02:01:04.457Z"
   }
 }
