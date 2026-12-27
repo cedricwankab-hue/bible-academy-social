@@ -10536,10 +10536,13 @@
       "planned": "2026-12-27T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b304e323b7750b7ea362f9d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7723805533496511777",
+      "checkedAt": "2026-12-27T04:49:26.142Z",
+      "checks": 1,
+      "at": "2026-12-27T02:32:05.853Z"
     },
     "2026-12-26-story-ananias-brother-saul-scales-fell-fb": {
       "platform": "fb",
@@ -10547,10 +10550,13 @@
       "planned": "2026-12-27T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b304e323b7750b7ea362f9e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1528211142517069/",
+      "checkedAt": "2026-12-27T04:49:26.413Z",
+      "checks": 1,
+      "at": "2026-12-27T02:15:30.971Z"
     },
     "2026-12-26-story-ananias-brother-saul-scales-fell-ig": {
       "platform": "ig",
@@ -10821,8 +10827,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 1748,
-    "resetIn": 71998,
-    "at": "2026-12-27T02:01:04.457Z"
+    "left": 1746,
+    "resetIn": 61896,
+    "at": "2026-12-27T04:49:26.562Z"
   }
 }
