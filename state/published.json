@@ -10696,10 +10696,13 @@
       "planned": "2026-12-28T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b316f99becfa982019c40b1",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-28T00:00:00.000Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-28T04:58:12.403Z",
+      "checks": 1,
+      "error": "There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again."
     },
     "2026-12-27-abigail-nabal-fb": {
       "platform": "fb",
@@ -10707,10 +10710,13 @@
       "planned": "2026-12-27T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b316f994276e63d63ae7823",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-27T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1544036834265351/",
+      "checkedAt": "2026-12-28T04:58:12.546Z",
+      "checks": 1,
+      "at": "2026-12-27T23:45:23.794Z"
     },
     "2026-12-27-abigail-nabal-ig": {
       "platform": "ig",
@@ -10726,10 +10732,13 @@
       "planned": "2026-12-28T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b31a5c7ff2c8162da9c193d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-28T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724176600517889319",
+      "checkedAt": "2026-12-28T04:58:12.660Z",
+      "checks": 1,
+      "at": "2026-12-28T02:32:06.077Z"
     },
     "2026-12-27-story-lydia-whose-heart-the-lord-opened-fb": {
       "platform": "fb",
@@ -10737,10 +10746,21 @@
       "planned": "2026-12-28T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b31a5c7463a1e36789e6a11",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-28T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/2186120852276582/",
+      "checkedAt": "2026-12-28T04:58:12.779Z",
+      "checks": 1,
+      "at": "2026-12-28T02:15:29.478Z"
+    },
+    "2026-12-27-story-lydia-whose-heart-the-lord-opened-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-28T04:58:12.402Z",
+      "planned": "2026-12-28T02:00:00.000Z",
+      "mediaId": "18122323916021575",
+      "permalink": "https://www.instagram.com/reel/Dhesk-jvuU7/"
     }
   },
   "errors": [
@@ -10993,13 +11013,18 @@
       "id": "2026-12-27-story-abram-lot-let-there-be-no-strife-ig",
       "at": "2026-12-27T20:05:44.438Z",
       "error": "reel : traitement Instagram ERROR ERROR"
+    },
+    {
+      "id": "2026-12-27-abigail-nabal-tt",
+      "at": "2026-12-28T04:58:12.546Z",
+      "error": "Buffer : There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2996,
-    "resetIn": 2591999,
-    "at": "2026-12-27T23:56:55.830Z"
+    "left": 2986,
+    "resetIn": 2573922,
+    "at": "2026-12-28T04:58:12.867Z"
   }
 }
