@@ -10520,7 +10520,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122121163755534302",
       "checkedAt": "2026-12-26T23:30:58.817Z",
       "checks": 1,
-      "at": "2026-12-26T20:15:34.883Z"
+      "at": "2026-12-26T20:15:34.883Z",
+      "metricsAt": "2026-12-29T22:04:30.525Z"
     },
     "2026-12-26-hidden-details-13-noah-not-just-two-tt": {
       "platform": "tt",
@@ -10534,7 +10535,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7723712865768688929",
       "checkedAt": "2026-12-26T23:30:58.919Z",
       "checks": 1,
-      "at": "2026-12-26T20:31:26.637Z"
+      "at": "2026-12-26T20:31:26.637Z",
+      "metricsAt": "2026-12-29T22:04:30.672Z"
     },
     "2026-12-26-david-five-stones-ig": {
       "platform": "ig",
@@ -10556,7 +10558,8 @@
       "permalink": "https://www.tiktok.com/@bibleacademy4/video/7723766940807810337?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
       "checkedAt": "2026-12-27T02:01:04.135Z",
       "checks": 1,
-      "at": "2026-12-27T00:01:20.436Z"
+      "at": "2026-12-27T00:01:20.436Z",
+      "metricsAt": "2026-12-29T22:04:31.054Z"
     },
     "2026-12-26-david-five-stones-fb": {
       "platform": "fb",
@@ -10570,7 +10573,8 @@
       "permalink": "https://www.facebook.com/reel/4288699731263738/",
       "checkedAt": "2026-12-27T02:01:04.328Z",
       "checks": 1,
-      "at": "2026-12-26T23:45:18.278Z"
+      "at": "2026-12-26T23:45:18.278Z",
+      "metricsAt": "2026-12-29T22:04:31.217Z"
     },
     "2026-12-26-story-ananias-brother-saul-scales-fell-tt": {
       "platform": "tt",
@@ -10584,7 +10588,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7723805533496511777",
       "checkedAt": "2026-12-27T04:49:26.142Z",
       "checks": 1,
-      "at": "2026-12-27T02:32:05.853Z"
+      "at": "2026-12-27T02:32:05.853Z",
+      "metricsAt": "2026-12-29T22:04:31.362Z"
     },
     "2026-12-26-story-ananias-brother-saul-scales-fell-fb": {
       "platform": "fb",
@@ -10598,7 +10603,8 @@
       "permalink": "https://www.facebook.com/reel/1528211142517069/",
       "checkedAt": "2026-12-27T04:49:26.413Z",
       "checks": 1,
-      "at": "2026-12-27T02:15:30.971Z"
+      "at": "2026-12-27T02:15:30.971Z",
+      "metricsAt": "2026-12-29T22:04:31.472Z"
     },
     "2026-12-26-story-ananias-brother-saul-scales-fell-ig": {
       "platform": "ig",
@@ -10986,10 +10992,13 @@
       "planned": "2026-12-29T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b33d66b83506ddaddcbc7ef",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T15:51:58.854Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/42337922349140411/",
+      "checkedAt": "2026-12-29T22:04:13.316Z",
+      "checks": 1,
+      "at": "2026-12-29T15:52:14.830Z"
     },
     "2026-12-29-story-golden-calf-moses-breaks-the-tables-tt": {
       "platform": "tt",
@@ -10997,10 +11006,13 @@
       "planned": "2026-12-29T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b33d66d2a68e87cc66431f0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T15:51:59.940Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724754375192743207",
+      "checkedAt": "2026-12-29T22:04:13.411Z",
+      "checks": 1,
+      "at": "2026-12-29T15:53:44.775Z"
     },
     "2026-12-29-repost-abigail-nabal-tt": {
       "platform": "tt",
@@ -11008,10 +11020,13 @@
       "planned": "2026-12-29T15:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b33d67083506ddaddcbc98b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T15:52:02.003Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724754437301947687",
+      "checkedAt": "2026-12-29T22:04:13.538Z",
+      "checks": 1,
+      "at": "2026-12-29T15:53:58.573Z"
     },
     "2026-12-29-bible-quiz-17-new-beginnings-fourth-day-abram-pearl-gates-fb": {
       "platform": "fb",
@@ -11019,10 +11034,13 @@
       "planned": "2026-12-29T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b33d67083506ddaddcbc98d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122121742731534302",
+      "checkedAt": "2026-12-29T22:04:13.639Z",
+      "checks": 1,
+      "at": "2026-12-29T17:17:27.143Z"
     },
     "2026-12-29-bible-quiz-17-new-beginnings-fourth-day-abram-pearl-gates-tt": {
       "platform": "tt",
@@ -11030,9 +11048,94 @@
       "planned": "2026-12-29T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b33d67283506ddaddcbca44",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T17:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724779776921111847",
+      "checkedAt": "2026-12-29T22:04:13.772Z",
+      "checks": 1,
+      "at": "2026-12-29T17:32:15.275Z"
+    },
+    "2026-12-29-bible-quiz-17-new-beginnings-fourth-day-abram-pearl-gates-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-29T22:03:26.746Z",
+      "planned": "2026-12-29T17:00:00.000Z",
+      "mediaId": "18236022148330575",
+      "permalink": "https://www.instagram.com/reel/DhjGuMdBPzs/"
+    },
+    "2026-12-29-leave-it-in-2026-faith-edition-collage-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-29T22:04:07.787Z",
+      "planned": "2026-12-29T20:00:00.000Z",
+      "mediaId": "18124200775965321",
+      "permalink": "https://www.instagram.com/reel/DhjGyvvMpjo/"
+    },
+    "2026-12-29-leave-it-in-2026-faith-edition-collage-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-29T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b342e582a68e87cc68bde90",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T22:07:07.788Z",
+      "permalink": null
+    },
+    "2026-12-29-leave-it-in-2026-faith-edition-collage-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-29T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b342e5983506ddaddf33abe",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T22:07:08.807Z",
+      "permalink": null
+    },
+    "2026-12-29-fiery-furnace-fourth-man-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-29T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b342e5a2a68e87cc68be0b5",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-29-fiery-furnace-fourth-man-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-30T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b342e5b131484acae311c54",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-30T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-29-story-come-and-see-nathanael-fig-tree-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-30T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b342e5c816c717eb754bbe0",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-30T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-29-story-come-and-see-nathanael-fig-tree-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-30T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b342e5df825697b22757387",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-30T02:30:00.000Z",
       "permalink": null
     }
   },
@@ -11291,8 +11394,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2940,
-    "resetIn": 2448470,
-    "at": "2026-12-29T15:49:06.290Z"
+    "left": 2923,
+    "resetIn": 2425961,
+    "at": "2026-12-29T22:04:13.888Z"
   }
 }
