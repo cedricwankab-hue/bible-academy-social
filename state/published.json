@@ -10172,7 +10172,8 @@
       "permalink": "https://www.facebook.com/reel/2233328270907003/",
       "checkedAt": "2026-12-25T02:00:39.423Z",
       "checks": 1,
-      "at": "2026-12-24T23:45:26.793Z"
+      "at": "2026-12-24T23:45:26.793Z",
+      "metricsAt": "2026-12-29T00:08:09.664Z"
     },
     "2026-12-24-story-peter-cornelius-sheet-no-respecter-of-persons-ig": {
       "platform": "ig",
@@ -10202,7 +10203,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7723063313558506791",
       "checkedAt": "2026-12-25T04:41:05.156Z",
       "checks": 1,
-      "at": "2026-12-25T02:31:01.193Z"
+      "at": "2026-12-25T02:31:01.193Z",
+      "metricsAt": "2026-12-29T00:08:10.299Z"
     },
     "2026-12-24-story-david-water-from-the-well-of-bethlehem-fb": {
       "platform": "fb",
@@ -10216,7 +10218,8 @@
       "permalink": "https://www.facebook.com/reel/1507534998210233/",
       "checkedAt": "2026-12-25T04:41:05.597Z",
       "checks": 1,
-      "at": "2026-12-25T02:15:30.050Z"
+      "at": "2026-12-25T02:15:30.050Z",
+      "metricsAt": "2026-12-29T00:08:10.495Z"
     },
     "2026-12-25-story-hidden-treasure-pearl-of-great-price-ig": {
       "platform": "ig",
@@ -10238,7 +10241,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7723261134689586471",
       "checkedAt": "2026-12-25T20:38:08.284Z",
       "checks": 1,
-      "at": "2026-12-25T15:19:13.217Z"
+      "at": "2026-12-25T15:19:13.217Z",
+      "metricsAt": "2026-12-29T00:08:10.925Z"
     },
     "2026-12-25-story-hidden-treasure-pearl-of-great-price-fb": {
       "platform": "fb",
@@ -10252,7 +10256,8 @@
       "permalink": "https://www.facebook.com/reel/1232499076397512/",
       "checkedAt": "2026-12-25T20:38:08.428Z",
       "checks": 1,
-      "at": "2026-12-25T15:17:43.293Z"
+      "at": "2026-12-25T15:17:43.293Z",
+      "metricsAt": "2026-12-29T00:08:11.180Z"
     },
     "2026-12-25-story-hidden-treasure-pearl-of-great-price-yt": {
       "platform": "yt",
@@ -10266,7 +10271,8 @@
       "permalink": "https://www.youtube.com/shorts/FvLPA660YVQ",
       "checkedAt": "2026-12-25T20:38:08.575Z",
       "checks": 1,
-      "at": "2026-12-25T15:17:31.651Z"
+      "at": "2026-12-25T15:17:31.651Z",
+      "metricsAt": "2026-12-29T00:08:11.403Z"
     },
     "2026-12-25-story-ahaz-sign-virgin-shall-conceive-immanuel-tt": {
       "platform": "tt",
@@ -10790,10 +10796,13 @@
       "planned": "2026-12-28T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b327997fcf6738affb57da1",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-28T15:03:38.308Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1857784552171602/",
+      "checkedAt": "2026-12-29T00:07:58.187Z",
+      "checks": 1,
+      "at": "2026-12-28T15:09:44.567Z"
     },
     "2026-12-28-story-joshua-be-strong-and-of-a-good-courage-tt": {
       "platform": "tt",
@@ -10801,10 +10810,13 @@
       "planned": "2026-12-28T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b32799c326e2938d62b239b",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-28T15:03:40.309Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724372344277421345",
+      "checkedAt": "2026-12-29T00:07:58.344Z",
+      "checks": 1,
+      "at": "2026-12-28T15:11:31.235Z"
     },
     "2026-12-28-story-joshua-be-strong-and-of-a-good-courage-yt": {
       "platform": "yt",
@@ -10812,10 +10824,13 @@
       "planned": "2026-12-28T13:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b32799ed63213d734345515",
-      "status": "scheduled",
+      "status": "error",
       "mode": "automatic",
       "dueAt": "2026-12-28T15:03:44.867Z",
-      "permalink": null
+      "permalink": null,
+      "checkedAt": "2026-12-29T00:07:58.491Z",
+      "checks": 1,
+      "error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
     },
     "2026-12-28-story-paul-athens-unknown-god-mars-hill-fb": {
       "platform": "fb",
@@ -10823,10 +10838,13 @@
       "planned": "2026-12-28T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b3279a3fcf6738affb58b61",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-28T17:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1364534999134774/",
+      "checkedAt": "2026-12-29T00:07:58.626Z",
+      "checks": 1,
+      "at": "2026-12-28T17:17:28.230Z"
     },
     "2026-12-28-story-paul-athens-unknown-god-mars-hill-tt": {
       "platform": "tt",
@@ -10834,9 +10852,86 @@
       "planned": "2026-12-28T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b3279a7648b3eea779e335a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-28T17:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724408787213372711",
+      "checkedAt": "2026-12-29T00:07:58.808Z",
+      "checks": 1,
+      "at": "2026-12-28T17:32:32.973Z"
+    },
+    "2026-12-28-balaam-donkey-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-29T00:07:53.408Z",
+      "planned": "2026-12-28T23:30:00.000Z",
+      "mediaId": "18120946706616846",
+      "permalink": "https://www.instagram.com/reel/DhgwJJFigIU/"
+    },
+    "2026-12-28-hidden-details-14-jonah-paid-the-fare-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-28T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b32f9d95a6ad1030a09668d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T00:10:53.408Z",
+      "permalink": null
+    },
+    "2026-12-28-hidden-details-14-jonah-paid-the-fare-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-28T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b32f9da7cf40506c85fe62d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T00:10:54.149Z",
+      "permalink": null
+    },
+    "2026-12-28-balaam-donkey-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-28T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b32f9dc5a6ad1030a096697",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T00:10:55.134Z",
+      "permalink": null
+    },
+    "2026-12-28-balaam-donkey-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-29T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b32f9dc13c76ae06205a2ba",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T00:10:56.420Z",
+      "permalink": null
+    },
+    "2026-12-28-story-jesus-prays-all-night-chooses-twelve-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-29T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b32f9dd6e77178542fdb590",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-28-story-jesus-prays-all-night-chooses-twelve-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-29T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b32f9deb998d6803b0c5aa5",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-29T02:30:00.000Z",
       "permalink": null
     }
   },
@@ -11095,13 +11190,18 @@
       "id": "2026-12-27-abigail-nabal-tt",
       "at": "2026-12-28T04:58:12.546Z",
       "error": "Buffer : There appears to be an issue with the attached media or link attachment. This could be due to the file being too large or connection timing out. Please try removing the media or link attachment and try the post again."
+    },
+    {
+      "id": "2026-12-28-story-joshua-be-strong-and-of-a-good-courage-yt",
+      "at": "2026-12-29T00:07:58.626Z",
+      "error": "Buffer : This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
     }
   ],
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2981,
-    "resetIn": 2537762,
-    "at": "2026-12-28T15:00:56.117Z"
+    "left": 2964,
+    "resetIn": 2504936,
+    "at": "2026-12-29T00:07:59.060Z"
   }
 }
