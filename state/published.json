@@ -10874,10 +10874,13 @@
       "planned": "2026-12-28T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b32f9d95a6ad1030a09668d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T00:10:53.408Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122121594159534302",
+      "checkedAt": "2026-12-29T04:40:46.217Z",
+      "checks": 1,
+      "at": "2026-12-29T00:11:14.638Z"
     },
     "2026-12-28-hidden-details-14-jonah-paid-the-fare-tt": {
       "platform": "tt",
@@ -10885,10 +10888,13 @@
       "planned": "2026-12-28T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b32f9da7cf40506c85fe62d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T00:10:54.149Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724511852566301991",
+      "checkedAt": "2026-12-29T04:40:46.432Z",
+      "checks": 1,
+      "at": "2026-12-29T00:12:43.957Z"
     },
     "2026-12-28-balaam-donkey-fb": {
       "platform": "fb",
@@ -10896,10 +10902,13 @@
       "planned": "2026-12-28T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b32f9dc5a6ad1030a096697",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T00:10:55.134Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1833709357838779/",
+      "checkedAt": "2026-12-29T04:40:46.617Z",
+      "checks": 1,
+      "at": "2026-12-29T00:11:12.364Z"
     },
     "2026-12-28-balaam-donkey-tt": {
       "platform": "tt",
@@ -10907,10 +10916,13 @@
       "planned": "2026-12-29T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b32f9dc13c76ae06205a2ba",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T00:10:56.420Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724511844768943399",
+      "checkedAt": "2026-12-29T04:40:46.788Z",
+      "checks": 1,
+      "at": "2026-12-29T00:12:44.425Z"
     },
     "2026-12-28-story-jesus-prays-all-night-chooses-twelve-fb": {
       "platform": "fb",
@@ -10918,10 +10930,13 @@
       "planned": "2026-12-29T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b32f9dd6e77178542fdb590",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1209197754779782/",
+      "checkedAt": "2026-12-29T04:40:46.940Z",
+      "checks": 1,
+      "at": "2026-12-29T02:15:35.609Z"
     },
     "2026-12-28-story-jesus-prays-all-night-chooses-twelve-tt": {
       "platform": "tt",
@@ -10929,10 +10944,21 @@
       "planned": "2026-12-29T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b32f9deb998d6803b0c5aa5",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-29T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724547715287223591",
+      "checkedAt": "2026-12-29T04:40:47.085Z",
+      "checks": 1,
+      "at": "2026-12-29T02:32:05.703Z"
+    },
+    "2026-12-28-story-jesus-prays-all-night-chooses-twelve-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-29T04:40:46.215Z",
+      "planned": "2026-12-29T02:00:00.000Z",
+      "mediaId": "18349849390257236",
+      "permalink": "https://www.instagram.com/reel/DhhPYjwJ4zJ/"
     }
   },
   "errors": [
@@ -11200,8 +11226,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2964,
-    "resetIn": 2504936,
-    "at": "2026-12-29T00:07:59.060Z"
+    "left": 2952,
+    "resetIn": 2488568,
+    "at": "2026-12-29T04:40:47.230Z"
   }
 }
