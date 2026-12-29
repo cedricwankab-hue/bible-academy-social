@@ -1,0 +1,102 @@
+{
+  "slug": "peter-walks-on-water",
+  "day": "2026-12-30",
+  "scene": "ba3d_v2.py",
+  "story": "marche-eau",
+  "screens": {
+    "question": "episodes/peter-walks-on-water/s1_question.png",
+    "correct": "episodes/peter-walks-on-water/s3_correct.png",
+    "verse": "episodes/peter-walks-on-water/s5_verse.png"
+  },
+  "answer": {
+    "letter": "C",
+    "text": "Peter",
+    "row_y": 306
+  },
+  "props": "orbs",
+  "frames": [
+    1,
+    300
+  ],
+  "chunks": 20,
+  "samples": 24,
+  "res": [
+    1080,
+    1920
+  ],
+  "pill": "BIBLE QUIZ · MATTHEW 14",
+  "keys": [
+    "BOAT",
+    "fast.",
+    "PETER!",
+    "WATER",
+    "14:29"
+  ],
+  "voice": [
+    {
+      "id": "hook",
+      "at": 0.15,
+      "say": "One disciple got out of the boat in the storm. Who was it?",
+      "show": [
+        "One disciple",
+        "got out",
+        "of the BOAT.",
+        "Who was it?"
+      ]
+    },
+    {
+      "id": "q",
+      "at": 2.95,
+      "say": "Think fast.",
+      "show": [
+        "Think fast."
+      ]
+    },
+    {
+      "id": "lock",
+      "at": 3.8,
+      "say": "Lock in your answer.",
+      "show": [
+        "Lock in",
+        "your answer"
+      ],
+      "speed": 0.9
+    },
+    {
+      "id": "answer",
+      "at": 5.07,
+      "say": "Peter!",
+      "show": [
+        "PETER!"
+      ]
+    },
+    {
+      "id": "punch",
+      "at": 5.8,
+      "say": "He walked on the water, to go to Jesus.",
+      "show": [
+        "He walked",
+        "on the WATER,",
+        "to go to Jesus."
+      ],
+      "speed": 0.92
+    },
+    {
+      "id": "ref",
+      "at": 8.4,
+      "say": "Matthew, fourteen, twenty nine.",
+      "show": [
+        "Matthew 14:29"
+      ]
+    },
+    {
+      "id": "cta",
+      "at": 10.9,
+      "say": "Bible Academy. Try it free."
+    }
+  ],
+  "caption": {
+    "ig": "Only one disciple stepped out of the boat. Do you know who? 🌊 Answer before the reveal 👀\n\n“And he said, Come. And when Peter was come down out of the ship, he walked on the water, to go to Jesus” (Matthew 14:29).\n\nTest your Bible knowledge every day: link in bio.\n\n#bible #biblequiz #walkonwater #christian #faith",
+    "tt": "Only ONE disciple got out of the boat. Who? 🌊👀 bibleacademyapp.com #bible #biblequiz #walkonwater #christiantiktok #faith"
+  }
+}
