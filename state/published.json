@@ -10724,7 +10724,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724083951706328353",
       "checkedAt": "2026-12-27T23:56:55.701Z",
       "checks": 1,
-      "at": "2026-12-27T20:32:10.703Z"
+      "at": "2026-12-27T20:32:10.703Z",
+      "metricsAt": "2026-12-30T17:32:53.735Z"
     },
     "2026-12-27-abigail-nabal-tt": {
       "platform": "tt",
@@ -10752,7 +10753,8 @@
       "permalink": "https://www.facebook.com/reel/1544036834265351/",
       "checkedAt": "2026-12-28T04:58:12.546Z",
       "checks": 1,
-      "at": "2026-12-27T23:45:23.794Z"
+      "at": "2026-12-27T23:45:23.794Z",
+      "metricsAt": "2026-12-30T17:32:54.033Z"
     },
     "2026-12-27-abigail-nabal-ig": {
       "platform": "ig",
@@ -10774,7 +10776,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724176600517889319",
       "checkedAt": "2026-12-28T04:58:12.660Z",
       "checks": 1,
-      "at": "2026-12-28T02:32:06.077Z"
+      "at": "2026-12-28T02:32:06.077Z",
+      "metricsAt": "2026-12-30T17:32:54.442Z"
     },
     "2026-12-27-story-lydia-whose-heart-the-lord-opened-fb": {
       "platform": "fb",
@@ -10788,7 +10791,8 @@
       "permalink": "https://www.facebook.com/reel/2186120852276582/",
       "checkedAt": "2026-12-28T04:58:12.779Z",
       "checks": 1,
-      "at": "2026-12-28T02:15:29.478Z"
+      "at": "2026-12-28T02:15:29.478Z",
+      "metricsAt": "2026-12-30T17:32:54.646Z"
     },
     "2026-12-27-story-lydia-whose-heart-the-lord-opened-ig": {
       "platform": "ig",
@@ -10826,7 +10830,8 @@
       "permalink": "https://www.facebook.com/reel/1857784552171602/",
       "checkedAt": "2026-12-29T00:07:58.187Z",
       "checks": 1,
-      "at": "2026-12-28T15:09:44.567Z"
+      "at": "2026-12-28T15:09:44.567Z",
+      "metricsAt": "2026-12-30T17:32:55.539Z"
     },
     "2026-12-28-story-joshua-be-strong-and-of-a-good-courage-tt": {
       "platform": "tt",
@@ -10840,7 +10845,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724372344277421345",
       "checkedAt": "2026-12-29T00:07:58.344Z",
       "checks": 1,
-      "at": "2026-12-28T15:11:31.235Z"
+      "at": "2026-12-28T15:11:31.235Z",
+      "metricsAt": "2026-12-30T17:32:55.678Z"
     },
     "2026-12-28-story-joshua-be-strong-and-of-a-good-courage-yt": {
       "platform": "yt",
@@ -11184,10 +11190,13 @@
       "planned": "2026-12-30T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b34d52a816c717eb793fec6",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-30T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725089094736284961",
+      "checkedAt": "2026-12-30T17:32:41.230Z",
+      "checks": 1,
+      "at": "2026-12-30T13:31:43.681Z"
     },
     "2026-12-30-story-marah-bitter-waters-made-sweet-fb": {
       "platform": "fb",
@@ -11195,9 +11204,72 @@
       "planned": "2026-12-30T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b34d52a816c717eb793fedd",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-30T13:15:00.000Z",
+      "permalink": "https://www.facebook.com/reel/29570705012599138/",
+      "checkedAt": "2026-12-30T17:32:41.401Z",
+      "checks": 1,
+      "at": "2026-12-30T13:15:50.006Z"
+    },
+    "2026-12-30-story-marah-bitter-waters-made-sweet-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-30T17:31:42.709Z",
+      "planned": "2026-12-30T13:00:00.000Z",
+      "mediaId": "18105139109668829",
+      "permalink": "https://www.instagram.com/reel/DhlMYVwhQxS/"
+    },
+    "2026-12-30-bible-quiz-18-new-name-seven-years-double-portion-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-30T17:32:38.187Z",
+      "planned": "2026-12-30T17:00:00.000Z",
+      "mediaId": "18020387681756503",
+      "permalink": "https://www.instagram.com/reel/DhlMiQxpB2u/"
+    },
+    "2026-12-30-bible-quiz-18-new-name-seven-years-double-portion-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-30T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b3540360ddb17bb3efb2883",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-30T17:35:38.187Z",
+      "permalink": null
+    },
+    "2026-12-30-bible-quiz-18-new-name-seven-years-double-portion-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-30T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b3540372d966fc1e3bbbb3f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-30T17:35:39.059Z",
+      "permalink": null
+    },
+    "2026-12-30-dont-quit-your-bible-plan-by-february-2027-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-30T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b3540386fcef7f14c15d251",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-30T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-30-dont-quit-your-bible-plan-by-february-2027-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-30T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b354039bb0f54f22d6a7149",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-30T20:30:00.000Z",
       "permalink": null
     }
   },
@@ -11456,8 +11528,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2903,
-    "resetIn": 2383260,
-    "at": "2026-12-30T09:55:55.034Z"
+    "left": 2897,
+    "resetIn": 2355853,
+    "at": "2026-12-30T17:32:41.552Z"
   }
 }
