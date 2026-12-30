@@ -11234,10 +11234,13 @@
       "planned": "2026-12-30T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b3540360ddb17bb3efb2883",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-30T17:35:38.187Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122121924177534302",
+      "checkedAt": "2026-12-30T23:30:39.452Z",
+      "checks": 1,
+      "at": "2026-12-30T17:36:15.283Z"
     },
     "2026-12-30-bible-quiz-18-new-name-seven-years-double-portion-tt": {
       "platform": "tt",
@@ -11245,10 +11248,13 @@
       "planned": "2026-12-30T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b3540372d966fc1e3bbbb3f",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-30T17:35:39.059Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725152282202950951",
+      "checkedAt": "2026-12-30T23:30:39.587Z",
+      "checks": 1,
+      "at": "2026-12-30T17:37:01.099Z"
     },
     "2026-12-30-dont-quit-your-bible-plan-by-february-2027-fb": {
       "platform": "fb",
@@ -11256,10 +11262,13 @@
       "planned": "2026-12-30T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b3540386fcef7f14c15d251",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-30T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122121944859534302",
+      "checkedAt": "2026-12-30T23:30:39.715Z",
+      "checks": 1,
+      "at": "2026-12-30T20:15:45.304Z"
     },
     "2026-12-30-dont-quit-your-bible-plan-by-february-2027-tt": {
       "platform": "tt",
@@ -11267,9 +11276,72 @@
       "planned": "2026-12-30T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b354039bb0f54f22d6a7149",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-30T20:30:00.000Z",
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725197204746489127",
+      "checkedAt": "2026-12-30T23:30:39.893Z",
+      "checks": 1,
+      "at": "2026-12-30T20:32:09.307Z"
+    },
+    "2026-12-30-dont-quit-your-bible-plan-by-february-2027-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-30T22:59:11.864Z",
+      "planned": "2026-12-30T20:00:00.000Z",
+      "mediaId": "18015581000778912",
+      "permalink": "https://www.instagram.com/reel/Dhlx5-Ou34z/"
+    },
+    "2026-12-30-peter-walks-on-water-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-30T23:30:35.607Z",
+      "planned": "2026-12-30T23:30:00.000Z",
+      "mediaId": "18037353347879704",
+      "permalink": "https://www.instagram.com/reel/Dhl1fsPtsyM/"
+    },
+    "2026-12-30-peter-walks-on-water-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-31T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b35941d2d966fc1e3e330a2",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-31T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-30-peter-walks-on-water-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-30T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b35941d2d966fc1e3e334b7",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-30T23:45:00.000Z",
+      "permalink": null
+    },
+    "2026-12-30-hidden-details-15-daniel-shadrach-not-his-real-name-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-31T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b35941e897ea29066c5b02d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-31T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-30-hidden-details-15-daniel-shadrach-not-his-real-name-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2026-12-31T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b35941f6fcef7f14c3ca0cf",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-31T02:30:00.000Z",
       "permalink": null
     }
   },
@@ -11528,8 +11600,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2897,
-    "resetIn": 2355853,
-    "at": "2026-12-30T17:32:41.552Z"
+    "left": 2883,
+    "resetIn": 2334375,
+    "at": "2026-12-30T23:30:40.063Z"
   }
 }
