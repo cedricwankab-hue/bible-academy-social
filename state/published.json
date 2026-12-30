@@ -10626,7 +10626,8 @@
       "permalink": "https://www.facebook.com/reel/2673305626516431/",
       "checkedAt": "2026-12-27T15:34:14.919Z",
       "checks": 1,
-      "at": "2026-12-27T13:15:42.928Z"
+      "at": "2026-12-27T13:15:42.928Z",
+      "metricsAt": "2026-12-30T04:31:01.574Z"
     },
     "2026-12-27-story-barren-fig-tree-let-it-alone-this-year-also-ig": {
       "platform": "ig",
@@ -10648,7 +10649,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724008388274785569",
       "checkedAt": "2026-12-27T20:05:46.122Z",
       "checks": 1,
-      "at": "2026-12-27T15:38:58.173Z"
+      "at": "2026-12-27T15:38:58.173Z",
+      "metricsAt": "2026-12-30T04:31:01.945Z"
     },
     "2026-12-27-story-barren-fig-tree-let-it-alone-this-year-also-yt": {
       "platform": "yt",
@@ -10662,7 +10664,8 @@
       "permalink": "https://www.youtube.com/shorts/Tn0yh3VDPbs",
       "checkedAt": "2026-12-27T20:05:46.326Z",
       "checks": 1,
-      "at": "2026-12-27T15:37:16.747Z"
+      "at": "2026-12-27T15:37:16.747Z",
+      "metricsAt": "2026-12-30T04:31:02.115Z"
     },
     "2026-12-27-story-abram-lot-let-there-be-no-strife-tt": {
       "platform": "tt",
@@ -10676,7 +10679,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724037522187275559",
       "checkedAt": "2026-12-27T20:05:46.418Z",
       "checks": 1,
-      "at": "2026-12-27T17:32:09.301Z"
+      "at": "2026-12-27T17:32:09.301Z",
+      "metricsAt": "2026-12-30T04:31:02.237Z"
     },
     "2026-12-27-story-abram-lot-let-there-be-no-strife-fb": {
       "platform": "fb",
@@ -10690,7 +10694,8 @@
       "permalink": "https://www.facebook.com/reel/1194654606476767/",
       "checkedAt": "2026-12-27T20:05:46.518Z",
       "checks": 1,
-      "at": "2026-12-27T17:15:26.839Z"
+      "at": "2026-12-27T17:15:26.839Z",
+      "metricsAt": "2026-12-30T04:31:02.422Z"
     },
     "2026-12-27-year-end-reset-5-days-left-2026-faith-edition-fb": {
       "platform": "fb",
@@ -10704,7 +10709,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122121377025534302",
       "checkedAt": "2026-12-27T23:56:55.567Z",
       "checks": 1,
-      "at": "2026-12-27T20:15:31.325Z"
+      "at": "2026-12-27T20:15:31.325Z",
+      "metricsAt": "2026-12-30T04:31:02.573Z"
     },
     "2026-12-27-year-end-reset-5-days-left-2026-faith-edition-tt": {
       "platform": "tt",
@@ -11148,10 +11154,13 @@
       "planned": "2026-12-30T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b342e5df825697b22757387",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-30T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7724918866786192673",
+      "checkedAt": "2026-12-30T04:30:48.383Z",
+      "checks": 1,
+      "at": "2026-12-30T02:32:06.447Z"
     },
     "2026-12-29-fiery-furnace-fourth-man-ig": {
       "platform": "ig",
@@ -11425,8 +11434,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2912,
-    "resetIn": 2409209,
-    "at": "2026-12-30T02:43:26.370Z"
+    "left": 2911,
+    "resetIn": 2402766,
+    "at": "2026-12-30T04:30:48.641Z"
   }
 }
