@@ -1,0 +1,101 @@
+{
+  "slug": "elijah-ravens-cherith",
+  "day": "2026-12-31",
+  "scene": "ba3d_v2.py",
+  "story": "elie-corbeaux",
+  "screens": {
+    "question": "episodes/elijah-ravens-cherith/s1_question.png",
+    "correct": "episodes/elijah-ravens-cherith/s3_correct.png",
+    "verse": "episodes/elijah-ravens-cherith/s5_verse.png"
+  },
+  "answer": {
+    "letter": "A",
+    "text": "Ravens",
+    "row_y": 189
+  },
+  "props": "orbs",
+  "frames": [
+    1,
+    300
+  ],
+  "chunks": 20,
+  "samples": 24,
+  "res": [
+    1080,
+    1920
+  ],
+  "pill": "BIBLE QUIZ · 1 KINGS 17",
+  "keys": [
+    "ELIJAH",
+    "fast.",
+    "RAVENS!",
+    "MORNING",
+    "17:6"
+  ],
+  "voice": [
+    {
+      "id": "hook",
+      "at": 0.15,
+      "say": "God told Elijah to hide by a brook. Who fed him there?",
+      "show": [
+        "God told ELIJAH",
+        "to hide by a brook.",
+        "Who fed him there?"
+      ]
+    },
+    {
+      "id": "q",
+      "at": 2.95,
+      "say": "Think fast.",
+      "show": [
+        "Think fast."
+      ]
+    },
+    {
+      "id": "lock",
+      "at": 3.8,
+      "say": "Lock in your answer.",
+      "show": [
+        "Lock in",
+        "your answer"
+      ],
+      "speed": 0.9
+    },
+    {
+      "id": "answer",
+      "at": 5.07,
+      "say": "Ravens!",
+      "show": [
+        "RAVENS!"
+      ]
+    },
+    {
+      "id": "punch",
+      "at": 5.8,
+      "say": "Bread and meat, every morning and every evening.",
+      "show": [
+        "Bread and meat,",
+        "every MORNING",
+        "and every evening."
+      ],
+      "speed": 0.92
+    },
+    {
+      "id": "ref",
+      "at": 8.4,
+      "say": "First Kings, seventeen, six.",
+      "show": [
+        "1 Kings 17:6"
+      ]
+    },
+    {
+      "id": "cta",
+      "at": 10.9,
+      "say": "Bible Academy. Try it free."
+    }
+  ],
+  "caption": {
+    "ig": "God sent Elijah's food by air mail. Do you know who brought it? 🐦‍⬛ Answer before the reveal 👀\n\n“And the ravens brought him bread and flesh in the morning, and bread and flesh in the evening; and he drank of the brook” (1 Kings 17:6).\n\nTest your Bible knowledge every day: link in bio.\n\n#bible #biblequiz #bibletrivia #christiantiktok #faith",
+    "tt": "Who fed Elijah by the brook? 🐦‍⬛👀 bibleacademyapp.com #bible #biblequiz #bibletrivia #christiantiktok #faith"
+  }
+}
