@@ -10874,7 +10874,8 @@
       "permalink": "https://www.facebook.com/reel/1364534999134774/",
       "checkedAt": "2026-12-29T00:07:58.626Z",
       "checks": 1,
-      "at": "2026-12-28T17:17:28.230Z"
+      "at": "2026-12-28T17:17:28.230Z",
+      "metricsAt": "2026-12-31T03:35:33.190Z"
     },
     "2026-12-28-story-paul-athens-unknown-god-mars-hill-tt": {
       "platform": "tt",
@@ -10888,7 +10889,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724408787213372711",
       "checkedAt": "2026-12-29T00:07:58.808Z",
       "checks": 1,
-      "at": "2026-12-28T17:32:32.973Z"
+      "at": "2026-12-28T17:32:32.973Z",
+      "metricsAt": "2026-12-31T03:35:33.285Z"
     },
     "2026-12-28-balaam-donkey-ig": {
       "platform": "ig",
@@ -10910,7 +10912,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122121594159534302",
       "checkedAt": "2026-12-29T04:40:46.217Z",
       "checks": 1,
-      "at": "2026-12-29T00:11:14.638Z"
+      "at": "2026-12-29T00:11:14.638Z",
+      "metricsAt": "2026-12-31T03:35:33.505Z"
     },
     "2026-12-28-hidden-details-14-jonah-paid-the-fare-tt": {
       "platform": "tt",
@@ -10924,7 +10927,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724511852566301991",
       "checkedAt": "2026-12-29T04:40:46.432Z",
       "checks": 1,
-      "at": "2026-12-29T00:12:43.957Z"
+      "at": "2026-12-29T00:12:43.957Z",
+      "metricsAt": "2026-12-31T03:35:33.574Z"
     },
     "2026-12-28-balaam-donkey-fb": {
       "platform": "fb",
@@ -10938,7 +10942,8 @@
       "permalink": "https://www.facebook.com/reel/1833709357838779/",
       "checkedAt": "2026-12-29T04:40:46.617Z",
       "checks": 1,
-      "at": "2026-12-29T00:11:12.364Z"
+      "at": "2026-12-29T00:11:12.364Z",
+      "metricsAt": "2026-12-31T03:35:33.631Z"
     },
     "2026-12-28-balaam-donkey-tt": {
       "platform": "tt",
@@ -10952,7 +10957,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724511844768943399",
       "checkedAt": "2026-12-29T04:40:46.788Z",
       "checks": 1,
-      "at": "2026-12-29T00:12:44.425Z"
+      "at": "2026-12-29T00:12:44.425Z",
+      "metricsAt": "2026-12-31T03:35:33.692Z"
     },
     "2026-12-28-story-jesus-prays-all-night-chooses-twelve-fb": {
       "platform": "fb",
@@ -11306,10 +11312,13 @@
       "planned": "2026-12-31T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b35941d2d966fc1e3e330a2",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725251294448864545",
+      "checkedAt": "2026-12-31T03:35:19.751Z",
+      "checks": 1,
+      "at": "2026-12-31T00:01:04.719Z"
     },
     "2026-12-30-peter-walks-on-water-fb": {
       "platform": "fb",
@@ -11317,10 +11326,13 @@
       "planned": "2026-12-30T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b35941d2d966fc1e3e334b7",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-30T23:45:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/reel/1684123273396622/",
+      "checkedAt": "2026-12-31T03:35:19.901Z",
+      "checks": 1,
+      "at": "2026-12-30T23:45:22.259Z"
     },
     "2026-12-30-hidden-details-15-daniel-shadrach-not-his-real-name-fb": {
       "platform": "fb",
@@ -11328,10 +11340,13 @@
       "planned": "2026-12-31T02:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b35941e897ea29066c5b02d",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T02:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122121995367534302",
+      "checkedAt": "2026-12-31T03:35:19.966Z",
+      "checks": 1,
+      "at": "2026-12-31T02:15:25.177Z"
     },
     "2026-12-30-hidden-details-15-daniel-shadrach-not-his-real-name-tt": {
       "platform": "tt",
@@ -11339,10 +11354,21 @@
       "planned": "2026-12-31T02:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b35941f6fcef7f14c3ca0cf",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T02:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725289773782388007",
+      "checkedAt": "2026-12-31T03:35:20.037Z",
+      "checks": 1,
+      "at": "2026-12-31T02:31:48.893Z"
+    },
+    "2026-12-30-hidden-details-15-daniel-shadrach-not-his-real-name-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2026-12-31T03:35:19.750Z",
+      "planned": "2026-12-31T02:00:00.000Z",
+      "mediaId": "18141559000740876",
+      "permalink": "https://www.instagram.com/reel/DhmRgEaxZ_m/"
     }
   },
   "errors": [
@@ -11600,8 +11626,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2883,
-    "resetIn": 2334375,
-    "at": "2026-12-30T23:30:40.063Z"
+    "left": 2879,
+    "resetIn": 2319695,
+    "at": "2026-12-31T03:35:20.101Z"
   }
 }
