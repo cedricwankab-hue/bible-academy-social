@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T11:37:33.949Z",
+  "at": "2026-12-31T20:01:00.011Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -8715,8 +8715,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2026-12-30T17:32:38.187Z",
-      "views": 1,
-      "reach": 0,
+      "views": 2,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -8908,6 +8908,105 @@
       "reach": 0,
       "shares": 0,
       "clicks": 0
+    },
+    "2026-12-29-bible-quiz-17-new-beginnings-fourth-day-abram-pearl-gates-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-29T17:32:15.275Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 2,
+      "shares": 0,
+      "reach": 2,
+      "totalTimeWatched": 0.02,
+      "averageTimeWatched": 0.83
+    },
+    "2026-12-29-leave-it-in-2026-faith-edition-collage-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "at": "2026-12-29T22:07:26.509Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-29-leave-it-in-2026-faith-edition-collage-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-29T22:08:58.579Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 5,
+      "shares": 0,
+      "reach": 2,
+      "totalTimeWatched": 0.08,
+      "averageTimeWatched": 0.87
+    },
+    "2026-12-29-fiery-furnace-fourth-man-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-29T23:45:21.671Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.52,
+      "impressions": 193,
+      "reach": 175,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-29-fiery-furnace-fourth-man-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "at": "2026-12-30T00:01:24.785Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 3.7,
+      "views": 27,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 1.55,
+      "averageTimeWatched": 2.83
+    },
+    "2026-12-29-story-come-and-see-nathanael-fig-tree-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "at": "2026-12-30T02:15:24.594Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 1.8,
+      "impressions": 111,
+      "reach": 104,
+      "shares": 0,
+      "clicks": 1
+    },
+    "2026-12-31-bible-quiz-19-baskets-sycamore-emmaus-ig": {
+      "platform": "ig",
+      "kind": "carousel",
+      "at": "2026-12-31T19:03:37.602Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
+    },
+    "2026-12-31-your-2027-starts-tonight-faith-edition-ig": {
+      "platform": "ig",
+      "kind": "carousel",
+      "at": "2026-12-31T20:00:43.439Z",
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0
     }
   }
 }

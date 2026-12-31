@@ -11078,7 +11078,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724779776921111847",
       "checkedAt": "2026-12-29T22:04:13.772Z",
       "checks": 1,
-      "at": "2026-12-29T17:32:15.275Z"
+      "at": "2026-12-29T17:32:15.275Z",
+      "metricsAt": "2026-12-31T20:01:10.259Z"
     },
     "2026-12-29-bible-quiz-17-new-beginnings-fourth-day-abram-pearl-gates-ig": {
       "platform": "ig",
@@ -11108,7 +11109,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122121783525534302",
       "checkedAt": "2026-12-30T02:43:25.868Z",
       "checks": 1,
-      "at": "2026-12-29T22:07:26.509Z"
+      "at": "2026-12-29T22:07:26.509Z",
+      "metricsAt": "2026-12-31T20:01:10.953Z"
     },
     "2026-12-29-leave-it-in-2026-faith-edition-collage-tt": {
       "platform": "tt",
@@ -11122,7 +11124,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724851080948911399",
       "checkedAt": "2026-12-30T02:43:26.083Z",
       "checks": 1,
-      "at": "2026-12-29T22:08:58.579Z"
+      "at": "2026-12-29T22:08:58.579Z",
+      "metricsAt": "2026-12-31T20:01:11.167Z"
     },
     "2026-12-29-fiery-furnace-fourth-man-fb": {
       "platform": "fb",
@@ -11136,7 +11139,8 @@
       "permalink": "https://www.facebook.com/reel/1566511248650653/",
       "checkedAt": "2026-12-30T02:43:26.157Z",
       "checks": 1,
-      "at": "2026-12-29T23:45:21.671Z"
+      "at": "2026-12-29T23:45:21.671Z",
+      "metricsAt": "2026-12-31T20:01:11.404Z"
     },
     "2026-12-29-fiery-furnace-fourth-man-tt": {
       "platform": "tt",
@@ -11150,7 +11154,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7724880274730847521",
       "checkedAt": "2026-12-30T02:43:26.225Z",
       "checks": 1,
-      "at": "2026-12-30T00:01:24.785Z"
+      "at": "2026-12-30T00:01:24.785Z",
+      "metricsAt": "2026-12-31T20:01:11.794Z"
     },
     "2026-12-29-story-come-and-see-nathanael-fig-tree-fb": {
       "platform": "fb",
@@ -11164,7 +11169,8 @@
       "permalink": "https://www.facebook.com/reel/1678138636688705/",
       "checkedAt": "2026-12-30T02:43:26.294Z",
       "checks": 1,
-      "at": "2026-12-30T02:15:24.594Z"
+      "at": "2026-12-30T02:15:24.594Z",
+      "metricsAt": "2026-12-31T20:01:11.952Z"
     },
     "2026-12-29-story-come-and-see-nathanael-fig-tree-tt": {
       "platform": "tt",
@@ -11382,10 +11388,13 @@
       "planned": "2026-12-31T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b363e7c897ea29066086876",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725460006014848289",
+      "checkedAt": "2026-12-31T20:00:56.208Z",
+      "checks": 1,
+      "at": "2026-12-31T13:32:00.478Z"
     },
     "2026-12-31-story-lots-wife-looked-back-pillar-of-salt-fb": {
       "platform": "fb",
@@ -11393,9 +11402,94 @@
       "planned": "2026-12-31T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b363e7d897ea29066086879",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T13:15:00.000Z",
+      "permalink": "https://www.facebook.com/reel/1209040928346274/",
+      "checkedAt": "2026-12-31T20:00:57.949Z",
+      "checks": 1,
+      "at": "2026-12-31T13:15:44.074Z"
+    },
+    "2026-12-31-bible-quiz-19-baskets-sycamore-emmaus-ig": {
+      "platform": "ig",
+      "kind": "carousel",
+      "at": "2026-12-31T19:03:37.602Z",
+      "planned": "2026-12-31T17:00:00.000Z",
+      "mediaId": "18201736846402584",
+      "permalink": "https://www.instagram.com/p/Dhn7xJjmkca/"
+    },
+    "2026-12-31-your-2027-starts-tonight-faith-edition-ig": {
+      "platform": "ig",
+      "kind": "carousel",
+      "at": "2026-12-31T20:00:43.439Z",
+      "planned": "2026-12-31T20:00:00.000Z",
+      "mediaId": "18201304702392689",
+      "permalink": "https://www.instagram.com/p/DhoCTehmhRx/"
+    },
+    "2026-12-31-bible-quiz-19-baskets-sycamore-emmaus-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-31T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b36b46b2d966fc1e35f6b5e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-31T20:03:43.439Z",
+      "permalink": null
+    },
+    "2026-12-31-bible-quiz-19-baskets-sycamore-emmaus-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-31T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b36b46d2d966fc1e35f7192",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-31T20:03:44.250Z",
+      "permalink": null
+    },
+    "2026-12-31-your-2027-starts-tonight-faith-edition-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2026-12-31T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b36b47357624d7ef75f57b5",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-31T20:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-31-your-2027-starts-tonight-faith-edition-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2026-12-31T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b36b4762d966fc1e35f7dd4",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-31T20:30:00.000Z",
+      "permalink": null
+    },
+    "2026-12-31-elijah-ravens-cherith-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2027-01-01T00:00:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b36b477e2ea5b48367a1d8a",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T00:00:00.000Z",
+      "permalink": null
+    },
+    "2026-12-31-elijah-ravens-cherith-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2026-12-31T23:45:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b36b478583649d13541a721",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2026-12-31T23:45:00.000Z",
       "permalink": null
     }
   },
@@ -11654,8 +11748,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2871,
-    "resetIn": 2290762,
-    "at": "2026-12-31T11:37:33.472Z"
+    "left": 2857,
+    "resetIn": 2260557,
+    "at": "2026-12-31T20:00:59.885Z"
   }
 }
