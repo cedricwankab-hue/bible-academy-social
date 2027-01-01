@@ -11432,10 +11432,13 @@
       "planned": "2026-12-31T17:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b36b46b2d966fc1e35f6b5e",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T20:03:43.439Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122122156647534302",
+      "checkedAt": "2027-01-01T00:38:19.436Z",
+      "checks": 1,
+      "at": "2026-12-31T20:07:40.559Z"
     },
     "2026-12-31-bible-quiz-19-baskets-sycamore-emmaus-tt": {
       "platform": "tt",
@@ -11443,10 +11446,13 @@
       "planned": "2026-12-31T17:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b36b46d2d966fc1e35f7192",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T20:03:44.250Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725562273275645223",
+      "checkedAt": "2027-01-01T00:38:19.511Z",
+      "checks": 1,
+      "at": "2026-12-31T20:09:03.961Z"
     },
     "2026-12-31-your-2027-starts-tonight-faith-edition-fb": {
       "platform": "fb",
@@ -11454,10 +11460,13 @@
       "planned": "2026-12-31T20:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b36b47357624d7ef75f57b5",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T20:15:00.000Z",
-      "permalink": null
+      "permalink": "https://www.facebook.com/122096063433534302/posts/122122158567534302",
+      "checkedAt": "2027-01-01T00:38:19.585Z",
+      "checks": 1,
+      "at": "2026-12-31T20:15:35.118Z"
     },
     "2026-12-31-your-2027-starts-tonight-faith-edition-tt": {
       "platform": "tt",
@@ -11465,10 +11474,13 @@
       "planned": "2026-12-31T20:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b36b4762d966fc1e35f7dd4",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T20:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725568147243257121",
+      "checkedAt": "2027-01-01T00:38:19.671Z",
+      "checks": 1,
+      "at": "2026-12-31T20:31:54.525Z"
     },
     "2026-12-31-elijah-ravens-cherith-tt": {
       "platform": "tt",
@@ -11476,10 +11488,13 @@
       "planned": "2027-01-01T00:00:00.000Z",
       "via": "buffer",
       "bufferId": "6b36b477e2ea5b48367a1d8a",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2027-01-01T00:00:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7725622575220460833",
+      "checkedAt": "2027-01-01T00:38:19.742Z",
+      "checks": 1,
+      "at": "2027-01-01T00:02:45.549Z"
     },
     "2026-12-31-elijah-ravens-cherith-fb": {
       "platform": "fb",
@@ -11487,9 +11502,42 @@
       "planned": "2026-12-31T23:45:00.000Z",
       "via": "buffer",
       "bufferId": "6b36b478583649d13541a721",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2026-12-31T23:45:00.000Z",
+      "permalink": "https://www.facebook.com/reel/2257183651538126/",
+      "checkedAt": "2027-01-01T00:38:19.847Z",
+      "checks": 1,
+      "at": "2026-12-31T23:45:27.279Z"
+    },
+    "2026-12-31-elijah-ravens-cherith-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2027-01-01T00:38:17.924Z",
+      "planned": "2026-12-31T23:30:00.000Z",
+      "mediaId": "18131042348288666",
+      "permalink": "https://www.instagram.com/reel/DhoiC-ooRk3/"
+    },
+    "2026-12-31-hidden-details-16-nehemiah-wall-52-days-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2027-01-01T02:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b36f57a392b2fb2d36e2288",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T02:15:00.000Z",
+      "permalink": null
+    },
+    "2026-12-31-hidden-details-16-nehemiah-wall-52-days-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2027-01-01T02:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b36f57b57624d7ef77a649f",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T02:30:00.000Z",
       "permalink": null
     }
   },
@@ -11748,8 +11796,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2857,
-    "resetIn": 2260557,
-    "at": "2026-12-31T20:00:59.885Z"
+    "left": 2843,
+    "resetIn": 2243915,
+    "at": "2027-01-01T00:38:19.907Z"
   }
 }
