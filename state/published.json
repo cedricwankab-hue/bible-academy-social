@@ -11261,7 +11261,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122121924177534302",
       "checkedAt": "2026-12-30T23:30:39.452Z",
       "checks": 1,
-      "at": "2026-12-30T17:36:15.283Z"
+      "at": "2026-12-30T17:36:15.283Z",
+      "metricsAt": "2027-01-01T17:02:43.696Z"
     },
     "2026-12-30-bible-quiz-18-new-name-seven-years-double-portion-tt": {
       "platform": "tt",
@@ -11275,7 +11276,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7725152282202950951",
       "checkedAt": "2026-12-30T23:30:39.587Z",
       "checks": 1,
-      "at": "2026-12-30T17:37:01.099Z"
+      "at": "2026-12-30T17:37:01.099Z",
+      "metricsAt": "2027-01-01T17:02:43.878Z"
     },
     "2026-12-30-dont-quit-your-bible-plan-by-february-2027-fb": {
       "platform": "fb",
@@ -11289,7 +11291,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122121944859534302",
       "checkedAt": "2026-12-30T23:30:39.715Z",
       "checks": 1,
-      "at": "2026-12-30T20:15:45.304Z"
+      "at": "2026-12-30T20:15:45.304Z",
+      "metricsAt": "2027-01-01T17:02:44.007Z"
     },
     "2026-12-30-dont-quit-your-bible-plan-by-february-2027-tt": {
       "platform": "tt",
@@ -11303,7 +11306,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7725197204746489127",
       "checkedAt": "2026-12-30T23:30:39.893Z",
       "checks": 1,
-      "at": "2026-12-30T20:32:09.307Z"
+      "at": "2026-12-30T20:32:09.307Z",
+      "metricsAt": "2027-01-01T17:02:44.147Z"
     },
     "2026-12-30-dont-quit-your-bible-plan-by-february-2027-ig": {
       "platform": "ig",
@@ -11333,7 +11337,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7725251294448864545",
       "checkedAt": "2026-12-31T03:35:19.751Z",
       "checks": 1,
-      "at": "2026-12-31T00:01:04.719Z"
+      "at": "2026-12-31T00:01:04.719Z",
+      "metricsAt": "2027-01-01T17:02:45.391Z"
     },
     "2026-12-30-peter-walks-on-water-fb": {
       "platform": "fb",
@@ -11347,7 +11352,8 @@
       "permalink": "https://www.facebook.com/reel/1684123273396622/",
       "checkedAt": "2026-12-31T03:35:19.901Z",
       "checks": 1,
-      "at": "2026-12-30T23:45:22.259Z"
+      "at": "2026-12-30T23:45:22.259Z",
+      "metricsAt": "2027-01-01T17:02:45.702Z"
     },
     "2026-12-30-hidden-details-15-daniel-shadrach-not-his-real-name-fb": {
       "platform": "fb",
@@ -11556,6 +11562,96 @@
       "planned": "2027-01-01T02:00:00.000Z",
       "mediaId": "18149104495615163",
       "permalink": "https://www.instagram.com/p/Dho9VyzjV1A/"
+    },
+    "2027-01-01-story-all-things-new-john-patmos-revelation-21-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2027-01-01T16:06:52.556Z",
+      "planned": "2027-01-01T13:00:00.000Z",
+      "mediaId": "18095909255243053",
+      "permalink": "https://www.instagram.com/reel/DhqMRTxvtMT/"
+    },
+    "2027-01-01-repost-story-lots-wife-looked-back-pillar-of-salt-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2027-01-01T16:08:14.405Z",
+      "planned": "2027-01-01T15:00:00.000Z",
+      "mediaId": "18136889263771611",
+      "permalink": "https://www.instagram.com/reel/DhqMbPGhLUs/"
+    },
+    "2027-01-01-bible-quiz-20-ladder-i-am-understanding-heart-ig": {
+      "platform": "ig",
+      "kind": "carousel",
+      "at": "2027-01-01T17:01:26.054Z",
+      "planned": "2027-01-01T17:00:00.000Z",
+      "mediaId": "18033404294925377",
+      "permalink": "https://www.instagram.com/p/DhqSlQjCgE2/"
+    },
+    "2027-01-01-story-all-things-new-john-patmos-revelation-21-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2027-01-01T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b37dbf1bb0f54f22d88c38d",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T17:04:26.054Z",
+      "permalink": null
+    },
+    "2027-01-01-story-all-things-new-john-patmos-revelation-21-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2027-01-01T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b37dbf7392b2fb2d3cc00ed",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T17:04:40.218Z",
+      "permalink": null
+    },
+    "2027-01-01-bible-quiz-20-ladder-i-am-understanding-heart-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2027-01-01T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b37dc0057624d7ef7d8b030",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T17:15:00.000Z",
+      "permalink": null
+    },
+    "2027-01-01-bible-quiz-20-ladder-i-am-understanding-heart-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2027-01-01T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b37dc0a57624d7ef7d8b7c9",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T17:30:00.000Z",
+      "permalink": null
+    },
+    "2027-01-01-new-year-same-faithful-god-photo-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2027-01-01T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b37dc115871fb99d58416d6",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T20:15:00.000Z",
+      "permalink": null
+    },
+    "2027-01-01-new-year-same-faithful-god-photo-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2027-01-01T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b37dc137dc5efb273543fd1",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-01T20:30:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -11813,8 +11909,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2841,
-    "resetIn": 2229616,
-    "at": "2027-01-01T04:36:39.228Z"
+    "left": 2832,
+    "resetIn": 2184885,
+    "at": "2027-01-01T17:02:12.523Z"
   }
 }
