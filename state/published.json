@@ -11511,7 +11511,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7725622575220460833",
       "checkedAt": "2027-01-01T00:38:19.742Z",
       "checks": 1,
-      "at": "2027-01-01T00:02:45.549Z"
+      "at": "2027-01-01T00:02:45.549Z",
+      "metricsAt": "2027-01-02T17:02:11.588Z"
     },
     "2026-12-31-elijah-ravens-cherith-fb": {
       "platform": "fb",
@@ -11525,7 +11526,8 @@
       "permalink": "https://www.facebook.com/reel/2257183651538126/",
       "checkedAt": "2027-01-01T00:38:19.847Z",
       "checks": 1,
-      "at": "2026-12-31T23:45:27.279Z"
+      "at": "2026-12-31T23:45:27.279Z",
+      "metricsAt": "2027-01-02T17:02:15.273Z"
     },
     "2026-12-31-elijah-ravens-cherith-ig": {
       "platform": "ig",
@@ -11547,7 +11549,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122122200471534302",
       "checkedAt": "2027-01-01T04:36:38.869Z",
       "checks": 1,
-      "at": "2027-01-01T02:15:41.980Z"
+      "at": "2027-01-01T02:15:41.980Z",
+      "metricsAt": "2027-01-02T17:02:16.072Z"
     },
     "2026-12-31-hidden-details-16-nehemiah-wall-52-days-tt": {
       "platform": "tt",
@@ -11561,7 +11564,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7725660944579202337",
       "checkedAt": "2027-01-01T04:36:39.070Z",
       "checks": 1,
-      "at": "2027-01-01T02:32:09.169Z"
+      "at": "2027-01-01T02:32:09.169Z",
+      "metricsAt": "2027-01-02T17:02:16.280Z"
     },
     "2026-12-31-hidden-details-16-nehemiah-wall-52-days-ig": {
       "platform": "ig",
@@ -11765,10 +11769,13 @@
       "planned": "2027-01-02T13:30:00.000Z",
       "via": "buffer",
       "bufferId": "6b38ca6f4ded4d9c9171ccc0",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2027-01-02T13:30:00.000Z",
-      "permalink": null
+      "permalink": "https://tiktok.com/@bibleacademy4/video/7726202335696915751",
+      "checkedAt": "2027-01-02T17:01:51.898Z",
+      "checks": 1,
+      "at": "2027-01-02T13:32:42.223Z"
     },
     "2027-01-02-story-adam-eve-where-art-thou-genesis-3-fb": {
       "platform": "fb",
@@ -11776,9 +11783,72 @@
       "planned": "2027-01-02T13:15:00.000Z",
       "via": "buffer",
       "bufferId": "6b38ca706f411e80c7fa1938",
-      "status": "scheduled",
+      "status": "sent",
       "mode": "automatic",
       "dueAt": "2027-01-02T13:15:00.000Z",
+      "permalink": "https://www.facebook.com/reel/1852079252725277/",
+      "checkedAt": "2027-01-02T17:01:53.746Z",
+      "checks": 1,
+      "at": "2027-01-02T13:15:20.604Z"
+    },
+    "2027-01-02-story-adam-eve-where-art-thou-genesis-3-ig": {
+      "platform": "ig",
+      "kind": "reel",
+      "at": "2027-01-02T16:53:27.218Z",
+      "planned": "2027-01-02T13:00:00.000Z",
+      "mediaId": "18011957411793912",
+      "permalink": "https://www.instagram.com/reel/Dhs2ZMyBxf0/"
+    },
+    "2027-01-02-bible-quiz-21-numbers-forty-four-seven-ig": {
+      "platform": "ig",
+      "kind": "carousel",
+      "at": "2027-01-02T17:00:40.255Z",
+      "planned": "2027-01-02T17:00:00.000Z",
+      "mediaId": "18204710920389054",
+      "permalink": "https://www.instagram.com/p/Dhs3TXRGmPz/"
+    },
+    "2027-01-02-bible-quiz-21-numbers-forty-four-seven-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2027-01-02T17:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b392d41392b2fb2d363f3b3",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-02T17:15:00.000Z",
+      "permalink": null
+    },
+    "2027-01-02-bible-quiz-21-numbers-forty-four-seven-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2027-01-02T17:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b392d5785d68a419ce4fd0e",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-02T17:30:00.000Z",
+      "permalink": null
+    },
+    "2027-01-02-day-2-dont-quit-lock-in-with-god-photo-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "planned": "2027-01-02T20:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b392d697dc5efb273eafc3b",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-02T20:15:00.000Z",
+      "permalink": null
+    },
+    "2027-01-02-day-2-dont-quit-lock-in-with-god-photo-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "planned": "2027-01-02T20:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b392d7a7dc5efb273eb1382",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-02T20:30:00.000Z",
       "permalink": null
     }
   },
@@ -12037,8 +12107,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2806,
-    "resetIn": 2123863,
-    "at": "2027-01-02T09:59:12.145Z"
+    "left": 2796,
+    "resetIn": 2098501,
+    "at": "2027-01-02T17:01:55.623Z"
   }
 }
