@@ -1,0 +1,102 @@
+{
+  "slug": "zacchaeus-jericho",
+  "day": "2027-01-03",
+  "scene": "ba3d_v2.py",
+  "story": "zachee",
+  "screens": {
+    "question": "episodes/zacchaeus-jericho/s1_question.png",
+    "correct": "episodes/zacchaeus-jericho/s3_correct.png",
+    "verse": "episodes/zacchaeus-jericho/s5_verse.png"
+  },
+  "answer": {
+    "letter": "B",
+    "text": "Jericho",
+    "row_y": 248
+  },
+  "props": "orbs",
+  "frames": [
+    1,
+    300
+  ],
+  "chunks": 20,
+  "samples": 24,
+  "res": [
+    1080,
+    1920
+  ],
+  "pill": "BIBLE QUIZ · LUKE 19",
+  "keys": [
+    "ZACCHAEUS",
+    "fast.",
+    "JERICHO!",
+    "RICH.",
+    "19:1"
+  ],
+  "voice": [
+    {
+      "id": "hook",
+      "at": 0.15,
+      "say": "Jesus meets Zacchaeus. But in which city?",
+      "show": [
+        "Jesus meets",
+        "ZACCHAEUS.",
+        "But in",
+        "which city?"
+      ]
+    },
+    {
+      "id": "q",
+      "at": 2.95,
+      "say": "Think fast.",
+      "show": [
+        "Think fast."
+      ]
+    },
+    {
+      "id": "lock",
+      "at": 3.8,
+      "say": "Lock in your answer.",
+      "show": [
+        "Lock in",
+        "your answer"
+      ],
+      "speed": 0.9
+    },
+    {
+      "id": "answer",
+      "at": 5.07,
+      "say": "Jericho!",
+      "show": [
+        "JERICHO!"
+      ]
+    },
+    {
+      "id": "punch",
+      "at": 5.8,
+      "say": "The chief among the tax collectors. And he was rich.",
+      "show": [
+        "The chief",
+        "tax collector.",
+        "And he was RICH."
+      ],
+      "speed": 0.92
+    },
+    {
+      "id": "ref",
+      "at": 8.4,
+      "say": "Luke, nineteen, one.",
+      "show": [
+        "Luke 19:1-2"
+      ]
+    },
+    {
+      "id": "cta",
+      "at": 10.9,
+      "say": "Bible Academy. Try it free."
+    }
+  ],
+  "caption": {
+    "ig": "He was the chief tax collector, he was rich, and he climbed a tree just to see Jesus. Do you know WHICH CITY Jesus was passing through? 🌳 Answer before the reveal 👀\n\n“And Jesus entered and passed through Jericho. And, behold, there was a man named Zaccheus, which was the chief among the publicans, and he was rich” (Luke 19:1-2).\n\nTest your Bible knowledge every day: link in bio.\n\n#bible #biblequiz #bibletrivia #christiantiktok #faith",
+    "tt": "WHICH CITY was Jesus in when He met Zacchaeus? 🌳👀 bibleacademyapp.com #bible #biblequiz #bibletrivia #christiantiktok #faith"
+  }
+}
