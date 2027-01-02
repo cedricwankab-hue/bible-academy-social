@@ -11451,7 +11451,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122122156647534302",
       "checkedAt": "2027-01-01T00:38:19.436Z",
       "checks": 1,
-      "at": "2026-12-31T20:07:40.559Z"
+      "at": "2026-12-31T20:07:40.559Z",
+      "metricsAt": "2027-01-02T09:59:25.101Z"
     },
     "2026-12-31-bible-quiz-19-baskets-sycamore-emmaus-tt": {
       "platform": "tt",
@@ -11465,7 +11466,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7725562273275645223",
       "checkedAt": "2027-01-01T00:38:19.511Z",
       "checks": 1,
-      "at": "2026-12-31T20:09:03.961Z"
+      "at": "2026-12-31T20:09:03.961Z",
+      "metricsAt": "2027-01-02T09:59:25.296Z"
     },
     "2026-12-31-your-2027-starts-tonight-faith-edition-fb": {
       "platform": "fb",
@@ -11479,7 +11481,8 @@
       "permalink": "https://www.facebook.com/122096063433534302/posts/122122158567534302",
       "checkedAt": "2027-01-01T00:38:19.585Z",
       "checks": 1,
-      "at": "2026-12-31T20:15:35.118Z"
+      "at": "2026-12-31T20:15:35.118Z",
+      "metricsAt": "2027-01-02T09:59:25.443Z"
     },
     "2026-12-31-your-2027-starts-tonight-faith-edition-tt": {
       "platform": "tt",
@@ -11493,7 +11496,8 @@
       "permalink": "https://tiktok.com/@bibleacademy4/video/7725568147243257121",
       "checkedAt": "2027-01-01T00:38:19.671Z",
       "checks": 1,
-      "at": "2026-12-31T20:31:54.525Z"
+      "at": "2026-12-31T20:31:54.525Z",
+      "metricsAt": "2027-01-02T09:59:25.610Z"
     },
     "2026-12-31-elijah-ravens-cherith-tt": {
       "platform": "tt",
@@ -11754,6 +11758,28 @@
       "planned": "2027-01-02T02:00:00.000Z",
       "mediaId": "18125296642966432",
       "permalink": "https://www.instagram.com/p/DhrWFmqlqCo/"
+    },
+    "2027-01-02-story-adam-eve-where-art-thou-genesis-3-tt": {
+      "platform": "tt",
+      "kind": "video",
+      "planned": "2027-01-02T13:30:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b38ca6f4ded4d9c9171ccc0",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-02T13:30:00.000Z",
+      "permalink": null
+    },
+    "2027-01-02-story-adam-eve-where-art-thou-genesis-3-fb": {
+      "platform": "fb",
+      "kind": "reel",
+      "planned": "2027-01-02T13:15:00.000Z",
+      "via": "buffer",
+      "bufferId": "6b38ca706f411e80c7fa1938",
+      "status": "scheduled",
+      "mode": "automatic",
+      "dueAt": "2027-01-02T13:15:00.000Z",
+      "permalink": null
     }
   },
   "errors": [
@@ -12011,8 +12037,8 @@
   "igPauseUntil": "2026-11-06T22:29:55.000Z",
   "bufferQuota": {
     "quota": 3000,
-    "left": 2812,
-    "resetIn": 2149535,
-    "at": "2027-01-02T02:51:19.744Z"
+    "left": 2806,
+    "resetIn": 2123863,
+    "at": "2027-01-02T09:59:12.145Z"
   }
 }

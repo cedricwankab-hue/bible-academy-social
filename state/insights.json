@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-02T02:51:19.906Z",
+  "at": "2027-01-02T09:59:12.605Z",
   "posts": {
     "2026-10-28-countdown-jedidiah-fb": {
       "platform": "fb",
@@ -9149,8 +9149,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2027-01-01T16:06:52.556Z",
-      "views": 3,
-      "reach": 3,
+      "views": 4,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -9161,13 +9161,13 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2027-01-01T16:08:14.405Z",
-      "views": 5,
-      "reach": 4,
-      "saved": 0,
+      "views": 7,
+      "reach": 5,
+      "saved": 1,
       "shares": 0,
       "likes": 0,
       "comments": 0,
-      "total_interactions": 0
+      "total_interactions": 1
     },
     "2027-01-01-bible-quiz-20-ladder-i-am-understanding-heart-ig": {
       "platform": "ig",
@@ -9247,8 +9247,8 @@
       "platform": "ig",
       "kind": "reel",
       "at": "2027-01-02T02:50:35.240Z",
-      "views": 0,
-      "reach": 0,
+      "views": 2,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -9266,6 +9266,56 @@
       "likes": 0,
       "comments": 0,
       "total_interactions": 0
+    },
+    "2026-12-31-bible-quiz-19-baskets-sycamore-emmaus-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "at": "2026-12-31T20:07:40.559Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-31-bible-quiz-19-baskets-sycamore-emmaus-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "at": "2026-12-31T20:09:03.961Z",
+      "reactions": 1,
+      "comments": 0,
+      "engagementRate": 0.26,
+      "views": 381,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 18.8,
+      "averageTimeWatched": 2.7
+    },
+    "2026-12-31-your-2027-starts-tonight-faith-edition-fb": {
+      "platform": "fb",
+      "kind": "carousel",
+      "at": "2026-12-31T20:15:35.118Z",
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "impressions": 0,
+      "reach": 0,
+      "shares": 0,
+      "clicks": 0
+    },
+    "2026-12-31-your-2027-starts-tonight-faith-edition-tt": {
+      "platform": "tt",
+      "kind": "photo",
+      "at": "2026-12-31T20:31:54.525Z",
+      "reactions": 5,
+      "comments": 0,
+      "engagementRate": 0.96,
+      "views": 519,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 19.98,
+      "averageTimeWatched": 2.19
     }
   }
 }
